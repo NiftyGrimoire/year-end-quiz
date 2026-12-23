@@ -3,6 +3,186 @@
   "source": "2026 Year-End Quiz — Question Bank",
   "questions": [
     {
+      "id": "q0",
+      "title": "Name a color",
+      "prompt": "Name a color.",
+      "notes": "Practice only. Illustrative scores (not survey results). Accept recognizable named colors not listed here and use your judgment for a demo score. Demonstrate a common answer, a rare answer, a zero and an incorrect answer. Practice points are removed when you leave this question.",
+      "type": "open",
+      "practice": true,
+      "answers": [
+        {
+          "id": "q0-1",
+          "answer": "Red",
+          "score": 79
+        },
+        {
+          "id": "q0-2",
+          "answer": "Blue",
+          "score": 74
+        },
+        {
+          "id": "q0-3",
+          "answer": "Green",
+          "score": 65
+        },
+        {
+          "id": "q0-4",
+          "answer": "Yellow",
+          "score": 57
+        },
+        {
+          "id": "q0-5",
+          "answer": "Black",
+          "score": 48
+        },
+        {
+          "id": "q0-6",
+          "answer": "White",
+          "score": 42
+        },
+        {
+          "id": "q0-7",
+          "answer": "Purple",
+          "score": 36
+        },
+        {
+          "id": "q0-8",
+          "answer": "Orange",
+          "score": 32
+        },
+        {
+          "id": "q0-9",
+          "answer": "Pink",
+          "score": 28
+        },
+        {
+          "id": "q0-10",
+          "answer": "Brown",
+          "score": 19
+        },
+        {
+          "id": "q0-11",
+          "answer": "Gray / Grey",
+          "score": 16
+        },
+        {
+          "id": "q0-12",
+          "answer": "Gold",
+          "score": 12
+        },
+        {
+          "id": "q0-13",
+          "answer": "Silver",
+          "score": 10
+        },
+        {
+          "id": "q0-14",
+          "answer": "Turquoise",
+          "score": 8
+        },
+        {
+          "id": "q0-15",
+          "answer": "Teal",
+          "score": 7
+        },
+        {
+          "id": "q0-16",
+          "answer": "Navy",
+          "score": 6
+        },
+        {
+          "id": "q0-17",
+          "answer": "Violet",
+          "score": 5
+        },
+        {
+          "id": "q0-18",
+          "answer": "Beige",
+          "score": 4
+        },
+        {
+          "id": "q0-19",
+          "answer": "Olive",
+          "score": 4
+        },
+        {
+          "id": "q0-20",
+          "answer": "Cyan",
+          "score": 3
+        },
+        {
+          "id": "q0-21",
+          "answer": "Lavender",
+          "score": 3
+        },
+        {
+          "id": "q0-22",
+          "answer": "Crimson",
+          "score": 3
+        },
+        {
+          "id": "q0-23",
+          "answer": "Magenta",
+          "score": 2
+        },
+        {
+          "id": "q0-24",
+          "answer": "Coral",
+          "score": 2
+        },
+        {
+          "id": "q0-25",
+          "answer": "Maroon",
+          "score": 1
+        },
+        {
+          "id": "q0-26",
+          "answer": "Indigo",
+          "score": 1
+        },
+        {
+          "id": "q0-27",
+          "answer": "Sage",
+          "score": 1
+        },
+        {
+          "id": "q0-28",
+          "answer": "Burgundy",
+          "score": 1
+        },
+        {
+          "id": "q0-29",
+          "answer": "Chartreuse",
+          "score": 0
+        },
+        {
+          "id": "q0-30",
+          "answer": "Periwinkle",
+          "score": 0
+        },
+        {
+          "id": "q0-31",
+          "answer": "Vermilion",
+          "score": 0
+        },
+        {
+          "id": "q0-32",
+          "answer": "Ochre",
+          "score": 0
+        },
+        {
+          "id": "q0-33",
+          "answer": "Cerulean",
+          "score": 0
+        },
+        {
+          "id": "q0-34",
+          "answer": "Mauve",
+          "score": 0
+        }
+      ]
+    },
+    {
       "id": "q1",
       "title": "2026 FIFA World Cup teams",
       "prompt": "Name a national team that participated in the 2026 men's FIFA World Cup.",
