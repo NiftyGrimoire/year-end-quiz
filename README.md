@@ -1,4 +1,4 @@
-# The Low Score Show
+# Washed
 
 Original year-end quiz hosting interface, inspired by least-common-answer trivia. Static browser application; no dependencies or build step.
 
@@ -10,7 +10,7 @@ node server.mjs
 Open http://localhost:4173 in your browser. Click **Open audience view** and move that window to the projector. Fullscreen it with the on-screen button or F11. Both views must use the same browser profile and origin; they share live state via localStorage and BroadcastChannel. No internet needed.
 
 ## Play
-1. Rename teams, add more, choose which team is answering.
+1. Set up teams on the opening title screen, then press **Start show** to present the selected first question.
 2. Select a question. Search the accepted answers or select a clue/tile. The audience only sees the prompt.
 3. Select a score, then reveal. Wrong answers score 100; zero is the best score.
 4. Next team clears the result but keeps used answers/totals. Undo reverses the last answer, including the total. Reveal key when the question is finished.
@@ -25,6 +25,3 @@ The project is compatible with GitHub Pages. Push it to a repository and configu
 
 ## Checks
 `node --test` runs the scoring/state tests.
-
-
-
