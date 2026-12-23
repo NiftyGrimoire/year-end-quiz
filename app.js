@@ -1,5 +1,5 @@
-import {configured,validRoom,newRoomId,audienceLink,hostRoom,watchRoom} from "./firebase-sync.js?v=20261223-pictures1";
-import {KEY,initialState,startShow,restoreState,normalize,validateScore,selectedQuestion,changeQuestion,applyAnswer,undo,nextTeam,publicState} from "./game.js?v=20261223-pictures1";
+import {configured,validRoom,newRoomId,audienceLink,hostRoom,watchRoom} from "./firebase-sync.js?v=20261223-pictures2";
+import {KEY,initialState,startShow,restoreState,normalize,validateScore,selectedQuestion,changeQuestion,applyAnswer,undo,nextTeam,publicState} from "./game.js?v=20261223-pictures2";
 const root=document.querySelector("#app");
 const params=new URLSearchParams(location.search);
 const audience=params.get("view")==="audience";
@@ -151,7 +151,7 @@ if(remoteAudience){
  addEventListener("storage",e=>{if(e.key===LIVE&&!channel)renderAudience(read(LIVE))});
 }else{
  try{
-  const data=await fetch("questions.json?v=20261223-pictures1",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error("Question bank unavailable");return r.json()});questions=data.questions;
+  const data=await fetch("questions.json?v=20261223-pictures2",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error("Question bank unavailable");return r.json()});questions=data.questions;
   state=restoreState(read(KEY)||initialState(questions));if(!questions.some(q=>q.id===state.qid))state=initialState(questions);
   save();renderHost();if(room&&configured)connectHost();root.addEventListener("click",handleHostClick);
   root.addEventListener("input",e=>{if(e.target.id==="search"){query=e.target.value;renderAnswers()}else if(e.target.id==="given")entry=e.target.value;else if(e.target.id==="points")manual=e.target.value});

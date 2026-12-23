@@ -2776,7 +2776,7 @@
           "id": "q10-3",
           "tile": "3",
           "clue": "Dog running past cross-country skiers at Olympic finish",
-          "answer": "Nazgul the dog crashed the Winter Olympic ski race (replacement proposal)",
+          "answer": "Nazgul the dog crashed the Winter Olympic ski race",
           "detail": "Accept dog joined a 2026 Olympic cross-country race",
           "score": null,
           "image": "https://www.nevasport.com/fotos/180226/1085268-Un-perro-lobo-se-cuela-en-una-carrera-olimpica-y-aparece-en-la-foto-finish.jpg"
@@ -2785,7 +2785,7 @@
           "id": "q10-4",
           "tile": "4",
           "clue": "Broadcast still of Marc Kennedy's finger near curling stone",
-          "answer": "Canadian curling double-touch controversy (replacement proposal)",
+          "answer": "Canadian curling double-touch controversy",
           "detail": "Accept Canada–Sweden curling stone-touch controversy; describe it as an allegation, not proved cheating",
           "score": null,
           "image": "https://s.yimg.com/ny/api/res/1.2/effMVYnIjz5hi48OoMQ_PQ--/YXBwaWQ9aGlnaGxhbmRlcjt3PTk2MDtoPTUyOTtjZj13ZWJw/https%3A/media.zenfs.com/en/buzzfeed_articles_778/5c3680d13446eb13c575ada7aa1d4298"
@@ -2794,7 +2794,7 @@
           "id": "q10-5",
           "tile": "5",
           "clue": "Duck wearing Mexico soccer jersey and little socks",
-          "answer": "Merlin the duck became Mexico's unofficial World Cup mascot (replacement proposal)",
+          "answer": "Merlin the duck became Mexico's unofficial World Cup mascot",
           "detail": "Accept viral Mexico World Cup duck",
           "score": null,
           "image": "https://static.srpcdigital.com/styles/1037xauto/public/2026-06/1623163.jpeg.webp"
@@ -2811,8 +2811,8 @@
         {
           "id": "q10-7",
           "tile": "7",
-          "clue": "Official launch-day GTA VI image without title or a documented release-day crowd holding copies",
-          "answer": "GTA VI finally released (replacement proposal)",
+          "clue": "Promotional GTA VI screenshot without title art",
+          "answer": "GTA VI finally released",
           "detail": "Accept the long-awaited release of Grand Theft Auto VI",
           "score": null,
           "image": "https://i.imgur.com/u4k973q.jpeg"
@@ -2821,10 +2821,10 @@
           "id": "q10-8",
           "tile": "8",
           "clue": "Original Coachella stage frame of Justin Bieber next to his laptop with an older Bieber video on the large screen",
-          "answer": "Bieberchella: Justin Bieber played and sang along with his old YouTube videos (replacement proposal)",
+          "answer": "Bieberchella: Justin Bieber played and sang along with his old YouTube videos",
           "detail": "Accept Bieber's viral Coachella laptop set; not merely Justin Bieber",
           "score": null,
-          "image": "https://img.inews.co.id/media/1200/files/inews_new/2026/04/12/justin_bieber_coachella_2026.jpg"
+          "image": "https://images.ctfassets.net/r65x6q43xsmv/37TwXasBhiYlvYN2UFeeXA/b6624dddc76af585a88e822d541981ac/JustinBieberCoachella-HERO.jpg?f=center&fm=webp&q=75&w=1536"
         },
         {
           "id": "q10-9",
@@ -2833,7 +2833,7 @@
           "answer": "Jimothy the Raccoon",
           "detail": "Accept Jimothy or viral short-spined Seattle raccoon",
           "score": null,
-          "image": "https://th-thumbnailer.cdn-si-edu.com/cMgNOZtydnvRn48bV3SzTsrn4d8%3D/1026x684/filters%3Afocal%28168x107%3A169x108%29/https%3A/tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/ce/7b/ce7b8e6c-5898-435b-a091-d728045d1e82/screenshot_2026-07-20_at_102605am.png"
+          "image": "https://cassette.sphdigital.com.sg/image/straitstimes/d40a7082f095a6d4d65442deb23528c766323514a33b5b6d21e9a783ae6466dc"
         },
         {
           "id": "q10-10",
@@ -2848,7 +2848,7 @@
           "id": "q10-11",
           "tile": "11",
           "clue": "TSA ranch dressing advisory visual or viral visitors with bottles",
-          "answer": "World Cup visitors bought ranch dressing; TSA issued advisory (replacement proposal)",
+          "answer": "World Cup visitors bought ranch dressing; TSA issued advisory",
           "detail": "Accept viral ranch dressing souvenir trend or airport confiscation warning",
           "score": null,
           "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20260622/d73b6162-c7c4-4ee8-949c-7fdbbfdb2cc0_1782157689.jpg?crop=1200%3A1200%3Bcenter%2Ctop&fit=around%7C1200%3A1200&output-quality=90"
@@ -2884,7 +2884,7 @@
           "id": "q10-15",
           "tile": "15",
           "clue": "Madison Square Garden 'Just Married' marquee, with recognizable contextual cues",
-          "answer": "Taylor Swift and Travis Kelce's wedding (replacement proposal)",
+          "answer": "Taylor Swift and Travis Kelce's wedding",
           "detail": "Accept Swift and Kelce got married; no need for venue",
           "score": null,
           "image": "https://images.ctfassets.net/pjshm78m9jt4/headerImage-9b30d0be-db32-4045-a1e3-a1099b671408/5b4934eab17a53e5a7fe2b6a5be01fe6/headerImage-9b30d0be-db32-4045-a1e3-a1099b671408?fit=fill&fm=jpg&h=900&q=80&w=1600"
@@ -2892,7 +2892,7 @@
         {
           "id": "q10-16",
           "tile": "16",
-          "clue": "Genuine 2026 Fat Bear Week photo of Bear 89 Backpack, ideally before/after summer weight-gain photographs",
+          "clue": "Full side-profile late-summer photograph of Bear 89 Backpack",
           "answer": "Backpack wins Alaska's 2026 Fat Bear Week",
           "detail": "Accept Fat Bear Week or winner of the annual fat bear contest; Backpack's name is not required",
           "score": null,
