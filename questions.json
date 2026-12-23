@@ -2751,7 +2751,7 @@
       "id": "q10",
       "title": "Picture round: 2026 in memes and headlines",
       "prompt": "From this board of 16 pictures, identify the 2026 event, headline or viral meme shown in a picture of your choice.",
-      "notes": "Category: Internet culture / Current events. Format: 4 × 4 numbered picture board, no accompanying answer text or headlines. Status: 8 retained selections and 8 replacement proposals pending host review; actual image selection and scoring pending.",
+      "notes": "Category: Internet culture / Current events. Format: 4 × 4 picture board. All 16 images selected; editorial or survey weighting pending. External image sources; use manual points until scored.",
       "type": "picture",
       "answers": [
         {
@@ -2761,7 +2761,7 @@
           "answer": "Punch the Monkey",
           "detail": "Accept Punch or lonely Japanese zoo monkey and its plush companion",
           "score": null,
-          "image": null
+          "image": "https://rmf24.rmffm.pl/attachments/000MDJYWVLFA61LX-C0.jpg"
         },
         {
           "id": "q10-2",
@@ -2770,7 +2770,7 @@
           "answer": "Alex Honnold climbed Taipei 101 without ropes",
           "detail": "Accept Taipei 101 climb; not necessarily the climber's name",
           "score": null,
-          "image": null
+          "image": "https://assets.vpm.org/dims4/default/6eb13d2/2147483647/strip/true/crop/5089x3134%2B0%2B341/resize/880x542%21/quality/90/?url=https%3A%2F%2Fnpr.brightspotcdn.com%2Fdims3%2Fdefault%2Fstrip%2Ffalse%2Fcrop%2F5089x3817+484+0%2Fresize%2F5089x3817%21%2F%3Furl%3Dhttp%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fd5%2Fb5%2Fff8f36d24aea9ebb12a15a70bb5b%2Fap26025092978764.jpg"
         },
         {
           "id": "q10-3",
@@ -2779,7 +2779,7 @@
           "answer": "Nazgul the dog crashed the Winter Olympic ski race (replacement proposal)",
           "detail": "Accept dog joined a 2026 Olympic cross-country race",
           "score": null,
-          "image": null
+          "image": "https://www.nevasport.com/fotos/180226/1085268-Un-perro-lobo-se-cuela-en-una-carrera-olimpica-y-aparece-en-la-foto-finish.jpg"
         },
         {
           "id": "q10-4",
@@ -2788,7 +2788,7 @@
           "answer": "Canadian curling double-touch controversy (replacement proposal)",
           "detail": "Accept Canada–Sweden curling stone-touch controversy; describe it as an allegation, not proved cheating",
           "score": null,
-          "image": null
+          "image": "https://s.yimg.com/ny/api/res/1.2/effMVYnIjz5hi48OoMQ_PQ--/YXBwaWQ9aGlnaGxhbmRlcjt3PTk2MDtoPTUyOTtjZj13ZWJw/https%3A/media.zenfs.com/en/buzzfeed_articles_778/5c3680d13446eb13c575ada7aa1d4298"
         },
         {
           "id": "q10-5",
@@ -2797,7 +2797,7 @@
           "answer": "Merlin the duck became Mexico's unofficial World Cup mascot (replacement proposal)",
           "detail": "Accept viral Mexico World Cup duck",
           "score": null,
-          "image": null
+          "image": "https://static.srpcdigital.com/styles/1037xauto/public/2026-06/1623163.jpeg.webp"
         },
         {
           "id": "q10-6",
@@ -2806,7 +2806,7 @@
           "answer": "Robot beat the human half-marathon record",
           "detail": "Accept humanoid robot half-marathon in China",
           "score": null,
-          "image": null
+          "image": "https://newsimg.koreatimes.co.kr/2026/04/19/67d8f30b-6059-47ff-b55a-e1367c602f44.jpg"
         },
         {
           "id": "q10-7",
@@ -2815,7 +2815,7 @@
           "answer": "GTA VI finally released (replacement proposal)",
           "detail": "Accept the long-awaited release of Grand Theft Auto VI",
           "score": null,
-          "image": null
+          "image": "https://i.imgur.com/u4k973q.jpeg"
         },
         {
           "id": "q10-8",
@@ -2824,7 +2824,7 @@
           "answer": "Bieberchella: Justin Bieber played and sang along with his old YouTube videos (replacement proposal)",
           "detail": "Accept Bieber's viral Coachella laptop set; not merely Justin Bieber",
           "score": null,
-          "image": null
+          "image": "https://img.inews.co.id/media/1200/files/inews_new/2026/04/12/justin_bieber_coachella_2026.jpg"
         },
         {
           "id": "q10-9",
@@ -2833,7 +2833,7 @@
           "answer": "Jimothy the Raccoon",
           "detail": "Accept Jimothy or viral short-spined Seattle raccoon",
           "score": null,
-          "image": null
+          "image": "https://th-thumbnailer.cdn-si-edu.com/cMgNOZtydnvRn48bV3SzTsrn4d8%3D/1026x684/filters%3Afocal%28168x107%3A169x108%29/https%3A/tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/ce/7b/ce7b8e6c-5898-435b-a091-d728045d1e82/screenshot_2026-07-20_at_102605am.png"
         },
         {
           "id": "q10-10",
@@ -2842,7 +2842,7 @@
           "answer": "Real-life Spider-Man helped a man cross an Arkansas road",
           "detail": "Accept costumed hero helping wheelchair user cross street",
           "score": null,
-          "image": null
+          "image": "https://i.abcnewsfe.com/a/692ce8f6-bb23-4617-aed0-3e09fc797d23/traffic-cam-ht-jef-260724_1784902173740_hpMain_16x9.jpg"
         },
         {
           "id": "q10-11",
@@ -2851,7 +2851,7 @@
           "answer": "World Cup visitors bought ranch dressing; TSA issued advisory (replacement proposal)",
           "detail": "Accept viral ranch dressing souvenir trend or airport confiscation warning",
           "score": null,
-          "image": null
+          "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20260622/d73b6162-c7c4-4ee8-949c-7fdbbfdb2cc0_1782157689.jpg?crop=1200%3A1200%3Bcenter%2Ctop&fit=around%7C1200%3A1200&output-quality=90"
         },
         {
           "id": "q10-12",
@@ -2860,7 +2860,7 @@
           "answer": "Restaurant staff struggled to stop a dancing robot",
           "detail": "Accept robot knocked over restaurant items while dancing",
           "score": null,
-          "image": null
+          "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202603/humanoid-robot-dance-performance-goes-wrong-191056449-1x1.png?VersionId=DEB1QscADMPk3wBKSg8X3L8dbzGf4hpk"
         },
         {
           "id": "q10-13",
@@ -2869,7 +2869,7 @@
           "answer": "Sophie Cunningham pointing meme",
           "detail": "Accept WNBA pointing meme or player calling out opponent",
           "score": null,
-          "image": null
+          "image": "https://images2.minutemediacdn.com/image/upload/c_fill%2Cw_1200%2Car_1%3A1%2Cf_auto%2Cq_auto%2Cg_auto/images/ImagnImages/mmsport/indiana_fever_on_si/01kw4x1qt94v3hrbf8hs.jpg"
         },
         {
           "id": "q10-14",
@@ -2878,7 +2878,7 @@
           "answer": "Bad Bunny's Super Bowl halftime performance",
           "detail": "Accept Bad Bunny at Super Bowl LX",
           "score": null,
-          "image": null
+          "image": "https://www.thenationalnews.com/resizer/v2/DJZHQINLVFH4DNY4BMFCZDR3BY.jpg?auth=ead7b6e6deb25f963dec420afc8871648f7d7aa53ab8cda01412e831bf41f52f"
         },
         {
           "id": "q10-15",
@@ -2887,7 +2887,7 @@
           "answer": "Taylor Swift and Travis Kelce's wedding (replacement proposal)",
           "detail": "Accept Swift and Kelce got married; no need for venue",
           "score": null,
-          "image": null
+          "image": "https://images.ctfassets.net/pjshm78m9jt4/headerImage-9b30d0be-db32-4045-a1e3-a1099b671408/5b4934eab17a53e5a7fe2b6a5be01fe6/headerImage-9b30d0be-db32-4045-a1e3-a1099b671408?fit=fill&fm=jpg&h=900&q=80&w=1600"
         },
         {
           "id": "q10-16",
@@ -2896,7 +2896,7 @@
           "answer": "Backpack wins Alaska's 2026 Fat Bear Week",
           "detail": "Accept Fat Bear Week or winner of the annual fat bear contest; Backpack's name is not required",
           "score": null,
-          "image": null
+          "image": "https://www.nps.gov/katm/images/89-Backpack-Fat_9.png?autorotate=false&format=webp&maxheight=1300&maxwidth=1300"
         }
       ]
     },

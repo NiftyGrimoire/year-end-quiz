@@ -1,5 +1,5 @@
-import {configured,validRoom,newRoomId,audienceLink,hostRoom,watchRoom} from "./firebase-sync.js?v=20261223-q0";
-import {KEY,initialState,startShow,restoreState,normalize,validateScore,selectedQuestion,changeQuestion,applyAnswer,undo,nextTeam,publicState} from "./game.js?v=20261223-q0";
+import {configured,validRoom,newRoomId,audienceLink,hostRoom,watchRoom} from "./firebase-sync.js?v=20261223-pictures1";
+import {KEY,initialState,startShow,restoreState,normalize,validateScore,selectedQuestion,changeQuestion,applyAnswer,undo,nextTeam,publicState} from "./game.js?v=20261223-pictures1";
 const root=document.querySelector("#app");
 const params=new URLSearchParams(location.search);
 const audience=params.get("view")==="audience";
@@ -111,7 +111,7 @@ function renderAudience(s){
  if(!s?.question||s.phase==="intro"){renderIntro(s);return}
  const q=s.question, r=s.last, active=s.teams.find(t=>t.id===s.activeTeam), phase=s.all?"key":s.phase, actual=r?.score??100;
  const isNew=r&&r.stamp!==lastStamp&&phase==="result";if(isNew)lastStamp=r.stamp;
- const animating=isNew && r.correct && !matchMedia("(prefers-reduced-motion: reduce)").matches; const preReveal=animating?{...s,teams:s.teams.map(t=>t.id===r.teamId?{...t,total:t.total-r.score}:t)}:s; const tiles=q.tiles.map(t=>{const used=s.reveals.find(r=>r.answerId===t.id);return `<div class="tile ${used?"used":""} ${s.focus===t.id?"focus":""}"><span class="tile-id">${esc(t.tile)}</span>${used?`<strong>${esc(used.text)}</strong><span class="tile-score">${used.score}</span>`:q.type==="picture"?(t.image?`<img alt="Picture ${esc(t.tile)}" src="${esc(t.image)}">`:'<div class="picture-placeholder">Image pending</div>'):`<p>${esc(t.clue)}</p>`}</div>`}).join("");
+ const animating=isNew && r.correct && !matchMedia("(prefers-reduced-motion: reduce)").matches; const preReveal=animating?{...s,teams:s.teams.map(t=>t.id===r.teamId?{...t,total:t.total-r.score}:t)}:s; const tiles=q.tiles.map(t=>{const used=s.reveals.find(r=>r.answerId===t.id);return `<div class="tile ${used?"used":""} ${s.focus===t.id?"focus":""}"><span class="tile-id">${esc(t.tile)}</span>${used?`<strong>${esc(used.text)}</strong><span class="tile-score">${used.score}</span>`:q.type==="picture"?(t.image?`<img alt="Picture ${esc(t.tile)}" referrerpolicy="no-referrer" decoding="async" src="${esc(t.image)}">`:'<div class="picture-placeholder">Image pending</div>'):`<p>${esc(t.clue)}</p>`}</div>`}).join("");
  const key=q.answers.map(a=>`<div class="key-item"><span>${a.tile?esc(a.tile)+" · ":""}${esc(a.answer)}</span><strong>${a.score??"—"}</strong></div>`).join("");
  root.innerHTML=`<div class="stage"><header class="stage-top"><div class="brand"><span class="brand-mark">0</span><strong>WASHED</strong></div><span class="stage-round">${q.practice?"PRACTICE · QUESTION 0":`ROUND ${s.round}`}</span><button id="full" title="Fullscreen">⤢</button></header>
  <main class="stage-main ${phase==="result"?"show-result":""}"><div class="stage-content"><div class="stage-label">${esc(layouts[q.type])}</div><h1>${esc(q.title)}</h1><p class="stage-prompt">${esc(q.prompt)}</p>
@@ -151,7 +151,7 @@ if(remoteAudience){
  addEventListener("storage",e=>{if(e.key===LIVE&&!channel)renderAudience(read(LIVE))});
 }else{
  try{
-  const data=await fetch("questions.json?v=20261223-q0",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error("Question bank unavailable");return r.json()});questions=data.questions;
+  const data=await fetch("questions.json?v=20261223-pictures1",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error("Question bank unavailable");return r.json()});questions=data.questions;
   state=restoreState(read(KEY)||initialState(questions));if(!questions.some(q=>q.id===state.qid))state=initialState(questions);
   save();renderHost();if(room&&configured)connectHost();root.addEventListener("click",handleHostClick);
   root.addEventListener("input",e=>{if(e.target.id==="search"){query=e.target.value;renderAnswers()}else if(e.target.id==="given")entry=e.target.value;else if(e.target.id==="points")manual=e.target.value});
