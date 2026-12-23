@@ -95,7 +95,21 @@ function renderAudience(s){
  if(r&&phase==="result"){const fill=document.querySelector("#fill"),number=document.querySelector("#big-score"),label=document.querySelector("#meter-result");
   function paint(v){number.textContent=Math.round(v);fill.style.height=v+"%";fill.style.background=v===0?"#55f6d1":v===100?"#ff7a89":"#37d8fa"}
   function finish(){paint(actual);label.textContent=actual===0&&r.correct?"ZERO!":r.correct?"POINTS":"100 POINTS";label.classList.toggle("zero",actual===0);document.querySelector(".stage-teams").innerHTML=teamCards(s)}
-  if(animating){const start=performance.now();const step=now=>{const f=Math.max(0,Math.min(1,(now-start)/2300));paint(100-(100-actual)*(1-Math.pow(1-f,2)));if(f<1)animation=requestAnimationFrame(step);else finish()};paint(100);animation=requestAnimationFrame(step)}else finish();
+  if(animating){
+    // A short suspense beat, then a longer fall for rarer answers.
+    const hold=650, duration=4200+(100-actual)*34;
+    const start=performance.now();
+    const step=now=>{
+      const f=Math.max(0,Math.min(1,(now-start-hold)/duration));
+      if(f>=1){finish();return}
+      const v=100-(100-actual)*(1-Math.pow(1-f,1.8));
+      paint(v);
+      // Keep the final number hidden until the reveal has actually ended.
+      number.textContent=Math.min(100,Math.max(actual+1,Math.ceil(v)));
+      animation=requestAnimationFrame(step)
+    };
+    paint(100);animation=requestAnimationFrame(step)
+  }else finish();
  }
  document.querySelector("#full")?.addEventListener("click",()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen().catch(()=>{}));
 }
