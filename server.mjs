@@ -4,7 +4,7 @@ import {fileURLToPath} from "node:url";
 import path from "node:path";
 const root=path.dirname(fileURLToPath(import.meta.url));
 const types={".html":"text/html; charset=utf-8",".js":"text/javascript; charset=utf-8",".css":"text/css; charset=utf-8",".json":"application/json; charset=utf-8",".png":"image/png",".jpg":"image/jpeg",".jpeg":"image/jpeg",".webp":"image/webp",".svg":"image/svg+xml"};
-const allowed=new Set(["index.html","app.js","game.js","styles.css","questions.json"]);
+const allowed=new Set(["index.html","play.html","app.js","game.js","styles.css","questions.json","firebase-sync.js","firebase-config.js"]);
 http.createServer(async(req,res)=>{
  try{const url=new URL(req.url,"http://localhost");const name=decodeURIComponent(url.pathname.slice(1))||"index.html";
  if(!allowed.has(name)&&!/^images\/[a-zA-Z0-9_.-]+\.(png|jpe?g|webp|svg)$/i.test(name)){res.writeHead(404);res.end("Not found");return}

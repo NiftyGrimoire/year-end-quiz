@@ -1,4 +1,4 @@
-import {firebaseConfig} from "./firebase-config.js";
+import {firebaseConfig} from "./firebase-config.js?v=20261223-q0";
 
 export const configured=Boolean(firebaseConfig?.apiKey && firebaseConfig?.databaseURL);
 export const validRoom=id=>typeof id==="string" && /^[a-f0-9]{32}$/.test(id);
