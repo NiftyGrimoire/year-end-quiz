@@ -21,7 +21,18 @@ Open http://localhost:4173 in your browser. Click **Open audience view** and mov
 `questions.json` is a snapshot of the 12 questions in the planning document. Existing points are working/proxy scores, not a real survey. Questions 10–12 use null (pending) scores; the host must enter them before revealing a correct answer. Change scores in JSON when finalized. Picture tiles show placeholders until real source photos are added to `images/` and each answer's `image` set to its relative path. Do not publish copyrighted photos without permission.
 
 ## GitHub Pages
-The project is compatible with GitHub Pages. Push it to a repository and configure Pages to serve the root of the main branch. No server needed. However, **all JSON answer keys will be downloadable by anyone with site access**, and browser-local synchronization only works on the same browser/profile. Keep the site local if surprise questions matter or use a private network server with authentication and a backend for multi-device play. This project intentionally has not been published.
+The project is compatible with GitHub Pages. Push it to a repository and configure Pages to serve the root of the main branch. No server needed. However, **all JSON answer keys will be downloadable by anyone with site access**, and browser-local synchronization only works on the same browser/profile. Keep the site local if surprise questions matter or use a private network server with authentication and a backend for multi-device play. The current public site is https://niftygrimoire.github.io/year-end-quiz/.
+
+## Phone remote control (Firebase)
+1. Create a Firebase project on the Spark (no-cost) plan at https://console.firebase.google.com/.
+2. Register a Web app, enable Authentication > Sign-in method > Anonymous. Add the Pages domain (niftygrimoire.github.io) under Authentication > Settings > Authorized domains if needed.
+3. Create a Realtime Database in locked mode. In its Rules tab publish the contents of `database.rules.json`. Do not use public test-mode rules.
+4. Copy the Web app configuration into `firebase-config.js` in place of null, including the actual Realtime Database URL. Push to Pages. Client config is public; never add private keys.
+5. Open the deployed host site on your phone, tap **Create room**, and copy the audience link to the projector browser. The phone is the sole writer and the desktop audience receives live updates.
+6. The room is retained in your phone's browser on refresh. Starting a new room does not delete older rooms. The room URL is a private viewing link; don't broadcast it to contestants. The public repository still contains the answer bank.
+
+The phone must host the session from the start. The existing same-browser desktop setup still works without Firebase. The room only contains the audience projection, not the full host state. Keep your phone browser open and connected while hosting.
 
 ## Checks
 `node --test` runs the scoring/state tests.
+

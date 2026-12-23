@@ -1,6 +1,22 @@
+import {configured,validRoom,newRoomId,audienceLink,hostRoom,watchRoom} from "./firebase-sync.js";
 import {KEY,initialState,startShow,restoreState,normalize,validateScore,selectedQuestion,changeQuestion,applyAnswer,undo,nextTeam,publicState} from "./game.js";
 const root=document.querySelector("#app");
-const audience=new URLSearchParams(location.search).get("view")==="audience";
+const params=new URLSearchParams(location.search);
+const audience=params.get("view")==="audience";
+const remoteAudience=audience&&params.has("room");
+const ROOM=KEY+":room";
+let room=readRoom(),sync=null,syncStatus="Local session",syncBusy=false;
+function readRoom(){try{const id=localStorage.getItem(ROOM);return validRoom(id)?id:null}catch{return null}}
+function liveState(){return {...publicState(state,selectedQuestion(state,questions)),focus:state.focus}}
+function status(message){syncStatus=message;const el=document.querySelector("#sync-status");if(el)el.textContent=message;}
+async function connectHost(){
+ if(syncBusy||sync)return;syncBusy=true;status("Connecting…");
+ const id=room??newRoomId();
+ try{sync=await hostRoom(id,liveState(),status);room=id;localStorage.setItem(ROOM,id);status("Room connected");await sync.publish(liveState());}
+ catch(e){sync?.disconnect();sync=null;status("Connection failed: "+e.message);}
+ finally{syncBusy=false;renderHost()}
+}
+function disconnectHost(){sync?.disconnect();sync=null;room=null;localStorage.removeItem(ROOM);status("Local session");renderHost()}
 const LIVE=KEY+":live";
 const channel=typeof BroadcastChannel!=="undefined"?new BroadcastChannel("low-score-show"):null;
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -9,7 +25,8 @@ const layouts={open:"Open answer",picture:"Picture round",classification:"Classi
 let state,questions=[],pick=null,query="",manual="",entry="",toast="",lastStamp=0,animation=0;
 function save(){
   localStorage.setItem(KEY,JSON.stringify(state));
-  const q=selectedQuestion(state,questions), live={...publicState(state,q),focus:state.focus};
+  const live=liveState();
+  if(sync)sync.publish(live).catch(e=>status("Sync failed: "+e.message));
   localStorage.setItem(LIVE,JSON.stringify(live));channel?.postMessage(live);
 }
 function flash(msg){toast=msg;const el=document.querySelector("#notice");if(el){el.textContent=msg;el.hidden=false}}
@@ -36,7 +53,7 @@ function renderHost(){
  root.innerHTML=`<div class="host-shell">
  <header class="topbar"><div class="brand"><span class="brand-mark">0</span><div><strong>WASHED</strong><small>THE 2026 QUIZ SHOW</small></div></div><div class="top-actions"><span class="live-label"><i></i> Host console</span><button id="audience" class="primary">Open audience view ↗</button></div></header>
  <div class="workspace"><aside class="sidebar"><div class="section-label">QUESTION BANK <span>${questions.length}</span></div><nav>${questions.map((item,i)=>`<button data-q="${esc(item.id)}" class="question-nav ${item.id===q.id?"selected":""}"><span class="q-num">${String(i+1).padStart(2,"0")}</span><span><b>${esc(item.title)}</b><small>${layouts[item.type]} · ${item.answers.length}</small></span></button>`).join("")}</nav><div class="side-bottom"><button id="reset" class="ghost">Reset show</button><span>Local session · autosaved</span></div></aside>
- <main class="host-main">${intro?`<section class="intro-control"><div><strong>Opening title on air</strong><p>The audience cannot see the first question yet. Set up teams, then start the show.</p></div><button id="start-show" class="primary">Start show →</button></section>`:""}<div class="question-header"><div class="eyebrow">ROUND ${state.round} &nbsp; / &nbsp; QUESTION ${index+1} <span class="tag">${layouts[q.type]}</span></div><h1>${esc(q.title)}</h1><p>${esc(q.prompt)}</p><details class="question-notes"><summary>Question bank notes</summary><p>${esc(q.notes)}</p></details><div class="question-tools"><button id="previous" ${index===0?"disabled":""}>← Previous</button><button id="next-question" ${index===questions.length-1?"disabled":""}>Next question →</button><button id="reveal-key" ${state.all||intro?"disabled":""}>Reveal answer key</button></div></div>
+ <main class="host-main"><section class="room-panel" aria-label="Phone control"><div><strong>Cross-device audience</strong><p id="sync-status" role="status">${esc(syncStatus)}</p></div><div class="room-actions">${sync?`<button id="copy-room" class="primary">Copy audience link</button><button id="disconnect-room">Disconnect room</button>`:configured?`<button id="connect-room" class="primary" ${syncBusy?"disabled":""}>${room?"Reconnect room":"Create room"}</button>`:`<span>Firebase setup required</span>`}</div>${sync?`<label class="room-link">Open this link on the projector<input id="room-url" readonly value="${esc(audienceLink(location.href,room))}"></label>`:""}</section>${intro?`<section class="intro-control"><div><strong>Opening title on air</strong><p>The audience cannot see the first question yet. Set up teams, then start the show.</p></div><button id="start-show" class="primary">Start show →</button></section>`:""}<div class="question-header"><div class="eyebrow">ROUND ${state.round} &nbsp; / &nbsp; QUESTION ${index+1} <span class="tag">${layouts[q.type]}</span></div><h1>${esc(q.title)}</h1><p>${esc(q.prompt)}</p><details class="question-notes"><summary>Question bank notes</summary><p>${esc(q.notes)}</p></details><div class="question-tools"><button id="previous" ${index===0?"disabled":""}>← Previous</button><button id="next-question" ${index===questions.length-1?"disabled":""}>Next question →</button><button id="reveal-key" ${state.all||intro?"disabled":""}>Reveal answer key</button></div></div>
  ${pending?'<div class="warning">Scores pending — enter a confirmed value for each correct answer. Picture assets may still need adding.</div>':""}
  <section class="panel answer-panel"><div class="panel-header"><div><h2>Answer key</h2><p>Private to the host · choose an answer to score it</p></div><span id="answer-count"></span></div><input id="search" type="search" placeholder="Search answers, clues or tiles…" value="${esc(query)}" aria-label="Search answer key"><div id="answers" class="answer-list"></div></section>
  <section class="panel submission"><div class="panel-header"><div><h2>Score answer</h2><p>${active?esc(active.name)+" is answering":"No active team selected"}</p></div></div><div class="selected-box">${chosen?`<strong>${esc(chosen.answer)}</strong><span>${esc(chosen.clue||chosen.detail||"")}</span>`:"Select an accepted answer or record a wrong answer."}</div><div class="form-row"><label>Given answer (optional)<input id="given" value="${esc(entry)}" placeholder="Contestant's wording"></label><label>Points<input id="points" type="number" min="0" max="100" step="1" value="${esc(manual!==""?manual:chosen?.score??"")}" placeholder="0–100"></label></div><div class="submit-row"><button id="correct" class="primary" ${!chosen||!active?.active||state.all||intro?"disabled":""}>Reveal correct answer</button><button id="wrong" class="danger" ${!active?.active||state.all||intro?"disabled":""}>Wrong · 100</button><button id="clear-pick">Clear</button></div><p id="notice" class="notice" ${toast?"":"hidden"}>${esc(toast)}</p></section>
@@ -68,7 +85,10 @@ function handleHostClick(e){
  if(toggle){const teams=state.teams.map(t=>t.id===toggle?{...t,active:!t.active}:t);const activeTeam=teams.some(t=>t.id===state.activeTeam&&t.active)?state.activeTeam:teams.find(t=>t.active)?.id??null;set({...state,teams,activeTeam});return}
  switch(b.id){
  case "start-show":clearPick();toast="";set(startShow(state));break;
- case "audience":window.open(new URL("?view=audience",location.href),"lowScoreAudience","popup,width=1200,height=800");break;
+ case "audience":window.open(audienceLink(location.href,sync?room:null),"lowScoreAudience","popup,width=1200,height=800");break;
+ case "connect-room":connectHost();break;
+ case "disconnect-room":disconnectHost();break;
+ case "copy-room":{const url=audienceLink(location.href,room);navigator.clipboard.writeText(url).then(()=>status("Audience link copied")).catch(()=>{document.querySelector("#room-url")?.select();status("Select and copy the audience link.")});break;}
  case "previous":case "next-question":{const i=questions.findIndex(q=>q.id===state.qid)+(b.id==="previous"?-1:1);if(questions[i])selectQ(questions[i].id);break}
  case "reveal-key":clearPick();set({...state,all:true,phase:"key",last:null,focus:null});break;
  case "correct":answer(true);break;
@@ -119,7 +139,12 @@ function renderAudience(s){
  }
  document.querySelector("#full")?.addEventListener("click",()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen().catch(()=>{}));
 }
-if(audience){
+if(remoteAudience){
+ renderIntro(null);
+ const footer=()=>document.querySelector(".intro-footer");
+ const audienceStatus=msg=>{const el=footer();if(el)el.textContent=msg;};
+ watchRoom(params.get("room"),s=>{renderAudience(s);if(!s)audienceStatus("Waiting for the phone host to connect");},msg=>{if(msg!=="Connected")audienceStatus(msg);}).catch(e=>audienceStatus(e.message));
+}else if(audience){
  renderAudience(read(LIVE));
  channel?.addEventListener("message",e=>renderAudience(e.data));
  addEventListener("storage",e=>{if(e.key===LIVE&&!channel)renderAudience(read(LIVE))});
@@ -127,8 +152,9 @@ if(audience){
  try{
   const data=await fetch("questions.json").then(r=>{if(!r.ok)throw new Error("Question bank unavailable");return r.json()});questions=data.questions;
   state=restoreState(read(KEY)||initialState(questions));if(!questions.some(q=>q.id===state.qid))state=initialState(questions);
-  save();renderHost();root.addEventListener("click",handleHostClick);
+  save();renderHost();if(room&&configured)connectHost();root.addEventListener("click",handleHostClick);
   root.addEventListener("input",e=>{if(e.target.id==="search"){query=e.target.value;renderAnswers()}else if(e.target.id==="given")entry=e.target.value;else if(e.target.id==="points")manual=e.target.value});
   root.addEventListener("change",e=>{if(e.target.id==="sound"){state={...state,sound:e.target.checked};save()}});
  }catch(e){root.innerHTML='<div class="waiting"><h1>Unable to load quiz</h1><p>'+esc(e.message)+'</p><p>Start the local server using node server.mjs.</p></div>'}
 }
+
