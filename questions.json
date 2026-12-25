@@ -482,8 +482,8 @@
     {
       "id": "q2",
       "title": "Box-office hits of 2026",
-      "prompt": "Name a film first released in 2026 that has grossed at least US$200 million worldwide.",
-      "notes": "Category: Movies. Status: Verified answer pool; provisional proxy scoring.",
+      "prompt": "Name a film first released in 2026 that had grossed at least US$100 million worldwide as of December 24.",
+      "notes": "Category: Movies. 55 accepted answers from The Numbers cumulative worldwide chart, checked December 24, 2026 (https://www.the-numbers.com/box-office-records/worldwide/all-movies/cumulative/released-in-2026). Detail is US$ millions. Logarithmic proxy scoring: lowest qualifying film = 0; highest = 90. Incorrect = 100.",
       "type": "open",
       "answers": [
         {
@@ -495,157 +495,325 @@
         {
           "id": "q2-2",
           "answer": "The Odyssey",
-          "detail": "1812.67",
-          "score": 78
+          "detail": "1812.77",
+          "score": 81
+        },
+        {
+          "id": "q2-4",
+          "answer": "Avengers: Doomsday",
+          "detail": "1253.04",
+          "score": 70
         },
         {
           "id": "q2-3",
           "answer": "Toy Story 5",
           "detail": "1149.68",
-          "score": 62
-        },
-        {
-          "id": "q2-4",
-          "answer": "Avengers: Doomsday",
-          "detail": "1080.22",
-          "score": 59
+          "score": 68
         },
         {
           "id": "q2-5",
           "answer": "Michael",
           "detail": "1021.43",
-          "score": 58
+          "score": 64
         },
         {
           "id": "q2-6",
           "answer": "The Super Mario Galaxy Movie",
           "detail": "1013.30",
-          "score": 57
+          "score": 64
         },
         {
           "id": "q2-7",
           "answer": "The Devil Wears Prada 2",
           "detail": "693.49",
-          "score": 44
+          "score": 54
         },
         {
           "id": "q2-8",
           "answer": "Project Hail Mary",
           "detail": "688.95",
-          "score": 43
+          "score": 53
         },
         {
           "id": "q2-9",
           "answer": "Pegasus 3",
           "detail": "641.06",
-          "score": 41
+          "score": 51
         },
         {
           "id": "q2-10",
           "answer": "The Hunger Games: Sunrise on the Reaping",
-          "detail": "575.43",
-          "score": 37
+          "detail": "579.03",
+          "score": 49
         },
         {
           "id": "q2-11",
           "answer": "Minions & Monsters",
-          "detail": "531.28",
-          "score": 34
+          "detail": "531.33",
+          "score": 46
         },
         {
           "id": "q2-12",
           "answer": "Obsession",
           "detail": "521.25",
-          "score": 34
+          "score": 46
         },
         {
           "id": "q2-13",
           "answer": "Resident Evil",
           "detail": "426.21",
-          "score": 26
+          "score": 40
         },
         {
           "id": "q2-14",
           "answer": "Backrooms",
           "detail": "400.09",
-          "score": 24
+          "score": 38
         },
         {
           "id": "q2-15",
           "answer": "Hoppers",
           "detail": "389.69",
-          "score": 23
+          "score": 37
         },
         {
           "id": "q2-16",
           "answer": "Star Wars: The Mandalorian and Grogu",
           "detail": "345.84",
-          "score": 19
+          "score": 34
         },
         {
           "id": "q2-17",
           "answer": "Once Upon a Time in the Middle East",
           "detail": "324.82",
-          "score": 17
+          "score": 32
         },
         {
           "id": "q2-18",
           "answer": "Moana",
           "detail": "323.93",
-          "score": 17
+          "score": 32
         },
         {
           "id": "q2-19",
           "answer": "Kung Fu Soccer",
           "detail": "313.44",
-          "score": 15
+          "score": 31
         },
         {
           "id": "q2-20",
           "answer": "All Wishes Come True!",
           "detail": "280.23",
-          "score": 11
+          "score": 28
         },
         {
           "id": "q2-21",
           "answer": "Dear You",
           "detail": "277.89",
-          "score": 11
+          "score": 28
+        },
+        {
+          "id": "q2-27",
+          "answer": "Dune: Part Three",
+          "detail": "251.67",
+          "score": 25
         },
         {
           "id": "q2-22",
           "answer": "Disclosure Day",
           "detail": "248.14",
-          "score": 7
+          "score": 25
         },
         {
           "id": "q2-23",
           "answer": "Wuthering Heights",
           "detail": "241.80",
-          "score": 6
+          "score": 24
         },
         {
           "id": "q2-24",
           "answer": "Scary Movie",
           "detail": "231.28",
-          "score": 5
+          "score": 23
         },
         {
           "id": "q2-25",
           "answer": "Scream 7",
           "detail": "213.84",
-          "score": 2
+          "score": 21
         },
         {
           "id": "q2-26",
           "answer": "Ramayana Part 1",
           "detail": "210.33",
+          "score": 20
+        },
+        {
+          "id": "q2-28",
+          "answer": "Blades of the Guardians",
+          "detail": "195.85",
+          "score": 18
+        },
+        {
+          "id": "q2-29",
+          "answer": "Heart of the Beast",
+          "detail": "195.38",
+          "score": 18
+        },
+        {
+          "id": "q2-30",
+          "answer": "GOAT",
+          "detail": "195.38",
+          "score": 18
+        },
+        {
+          "id": "q2-31",
+          "answer": "Scare Out",
+          "detail": "186.48",
+          "score": 17
+        },
+        {
+          "id": "q2-32",
+          "answer": "Verity",
+          "detail": "181.80",
+          "score": 16
+        },
+        {
+          "id": "q2-33",
+          "answer": "Insidious: Out of the Further",
+          "detail": "171.84",
+          "score": 14
+        },
+        {
+          "id": "q2-34",
+          "answer": "PAW Patrol: The Dino Movie",
+          "detail": "159.49",
+          "score": 12
+        },
+        {
+          "id": "q2-35",
+          "answer": "Dhurandhar: The Revenge",
+          "detail": "152.90",
+          "score": 11
+        },
+        {
+          "id": "q2-36",
+          "answer": "Ebenezer",
+          "detail": "151.38",
+          "score": 11
+        },
+        {
+          "id": "q2-37",
+          "answer": "Chiikawa the Movie: The Secret of the Mermaid Island",
+          "detail": "146.52",
+          "score": 10
+        },
+        {
+          "id": "q2-38",
+          "answer": "Boonie Bears: The Hidden Protector",
+          "detail": "143.40",
+          "score": 9
+        },
+        {
+          "id": "q2-39",
+          "answer": "Clayface",
+          "detail": "138.44",
+          "score": 8
+        },
+        {
+          "id": "q2-40",
+          "answer": "You Can See Everything",
+          "detail": "137.23",
+          "score": 8
+        },
+        {
+          "id": "q2-41",
+          "answer": "The Sheep Detectives",
+          "detail": "133.17",
+          "score": 7
+        },
+        {
+          "id": "q2-42",
+          "answer": "Mortal Kombat II",
+          "detail": "129.57",
+          "score": 7
+        },
+        {
+          "id": "q2-43",
+          "answer": "Supergirl",
+          "detail": "126.47",
+          "score": 6
+        },
+        {
+          "id": "q2-44",
+          "answer": "The King's Warden",
+          "detail": "124.72",
+          "score": 5
+        },
+        {
+          "id": "q2-45",
+          "answer": "Disney's Hexed",
+          "detail": "124.57",
+          "score": 5
+        },
+        {
+          "id": "q2-46",
+          "answer": "Coyote vs. Acme",
+          "detail": "123.89",
+          "score": 5
+        },
+        {
+          "id": "q2-47",
+          "answer": "Other Mommy",
+          "detail": "123.55",
+          "score": 5
+        },
+        {
+          "id": "q2-48",
+          "answer": "The End of Oak Street",
+          "detail": "121.63",
+          "score": 5
+        },
+        {
+          "id": "q2-49",
+          "answer": "Godzilla Minus Zero",
+          "detail": "120.87",
+          "score": 5
+        },
+        {
+          "id": "q2-50",
+          "answer": "Focker In-Law",
+          "detail": "118.72",
+          "score": 4
+        },
+        {
+          "id": "q2-51",
+          "answer": "Masters of the Universe",
+          "detail": "113.83",
+          "score": 3
+        },
+        {
+          "id": "q2-52",
+          "answer": "Traces of Justice",
+          "detail": "108.89",
+          "score": 2
+        },
+        {
+          "id": "q2-53",
+          "answer": "Practical Magic 2",
+          "detail": "106.09",
           "score": 1
         },
         {
-          "id": "q2-27",
-          "answer": "Dune: Part Three",
-          "detail": "203.70",
+          "id": "q2-54",
+          "answer": "The Drama",
+          "detail": "105.07",
+          "score": 1
+        },
+        {
+          "id": "q2-55",
+          "answer": "Street Fighter",
+          "detail": "102.59",
           "score": 0
         }
       ]
@@ -653,8 +821,8 @@
     {
       "id": "q3",
       "title": "Spotify hits of 2026",
-      "prompt": "Name a song released in 2026 that had more than 426 million worldwide Spotify streams on the December 22 chart.",
-      "notes": "Category: Music. Status: Scored (working proxy weights); 20 accepted answers.",
+      "prompt": "Name a song first released in 2026 that was in the top 50 by worldwide Spotify streams on the December 22 chart.",
+      "notes": "Category: Music. 50 accepted answers from Songray's frozen December 22, 2026 chart (https://songray.in/most-streamed-songs-released-in-2026-on-spotify/); cutoff 290.1 million streams. Detail is artist(s) and worldwide streams in millions. Artist required if title ambiguous. Earlier releases/reissues excluded. Relative stream proxy scoring: 0–90, incorrect 100.",
       "type": "open",
       "answers": [
         {
@@ -667,43 +835,43 @@
           "id": "q3-2",
           "answer": "Risk It All",
           "detail": "Bruno Mars · 789.9",
-          "score": 56
+          "score": 53
         },
         {
           "id": "q3-3",
           "answer": "the cure",
           "detail": "Olivia Rodrigo · 747.5",
-          "score": 51
+          "score": 48
         },
         {
           "id": "q3-4",
           "answer": "Self Aware",
           "detail": "Temper City · 729.0",
-          "score": 49
+          "score": 46
         },
         {
           "id": "q3-5",
           "answer": "I Just Might",
           "detail": "Bruno Mars · 692.4",
-          "score": 44
+          "score": 43
         },
         {
           "id": "q3-6",
           "answer": "hate that i made you love me",
           "detail": "Ariana Grande · 689.4",
-          "score": 44
+          "score": 42
         },
         {
           "id": "q3-7",
           "answer": "drop dead",
           "detail": "Olivia Rodrigo · 681.8",
-          "score": 43
+          "score": 41
         },
         {
           "id": "q3-8",
           "answer": "Dracula (with JENNIE)",
           "detail": "Tame Impala & JENNIE · 652.5",
-          "score": 39
+          "score": 38
         },
         {
           "id": "q3-9",
@@ -721,60 +889,240 @@
           "id": "q3-11",
           "answer": "stupid song",
           "detail": "Olivia Rodrigo · 585.0",
-          "score": 29
+          "score": 31
         },
         {
           "id": "q3-12",
           "answer": "Homewrecker",
           "detail": "sombr · 550.0",
-          "score": 23
+          "score": 28
         },
         {
           "id": "q3-13",
           "answer": "iloveitiloveitiloveit",
           "detail": "Bella Kay · 523.1",
-          "score": 18
+          "score": 25
         },
         {
           "id": "q3-14",
           "answer": "NORMAL",
           "detail": "BTS · 484.3",
-          "score": 11
+          "score": 21
         },
         {
           "id": "q3-15",
           "answer": "Body to Body",
           "detail": "BTS · 471.3",
-          "score": 9
+          "score": 19
         },
         {
           "id": "q3-16",
           "answer": "Janice STFU",
           "detail": "Drake · 455.7",
-          "score": 6
+          "score": 18
         },
         {
           "id": "q3-17",
           "answer": "Ain't In LA",
           "detail": "ADÉLA · 441.7",
-          "score": 3
+          "score": 16
         },
         {
           "id": "q3-18",
           "answer": "E85",
           "detail": "Don Toliver · 438.4",
-          "score": 2
+          "score": 16
         },
         {
           "id": "q3-19",
           "answer": "Hooligan",
           "detail": "BTS · 434.5",
-          "score": 1
+          "score": 15
         },
         {
           "id": "q3-20",
           "answer": "2.0",
           "detail": "BTS · 427.9",
+          "score": 15
+        },
+        {
+          "id": "q3-21",
+          "answer": "Sesi Potret",
+          "detail": "eńau & Ari Lesmana · 425.5",
+          "score": 14
+        },
+        {
+          "id": "q3-22",
+          "answer": "Nicole Kidman",
+          "detail": "ADÉLA · 393.4",
+          "score": 11
+        },
+        {
+          "id": "q3-23",
+          "answer": "KOKO",
+          "detail": "Omar Courtz · 388.7",
+          "score": 10
+        },
+        {
+          "id": "q3-24",
+          "answer": "Stop The Wedding!",
+          "detail": "Ashe · 383.4",
+          "score": 10
+        },
+        {
+          "id": "q3-25",
+          "answer": "American Girls",
+          "detail": "Harry Styles · 376.2",
+          "score": 9
+        },
+        {
+          "id": "q3-26",
+          "answer": "Bairan",
+          "detail": "Banjaare · 364.7",
+          "score": 8
+        },
+        {
+          "id": "q3-27",
+          "answer": "FYA",
+          "detail": "BTS · 364.3",
+          "score": 8
+        },
+        {
+          "id": "q3-28",
+          "answer": "they don't know 'bout us",
+          "detail": "BTS · 361.6",
+          "score": 8
+        },
+        {
+          "id": "q3-29",
+          "answer": "honeybee",
+          "detail": "Olivia Rodrigo · 357.0",
+          "score": 7
+        },
+        {
+          "id": "q3-30",
+          "answer": "Like Animals",
+          "detail": "BTS · 354.8",
+          "score": 7
+        },
+        {
+          "id": "q3-31",
+          "answer": "Be Her",
+          "detail": "Ella Langley · 349.8",
+          "score": 6
+        },
+        {
+          "id": "q3-32",
+          "answer": "Nalguita y Teta",
+          "detail": "Neton Vega · 349.2",
+          "score": 6
+        },
+        {
+          "id": "q3-33",
+          "answer": "Aliens",
+          "detail": "BTS · 347.7",
+          "score": 6
+        },
+        {
+          "id": "q3-34",
+          "answer": "Great Expectation",
+          "detail": "Sienna Spiro · 344.1",
+          "score": 6
+        },
+        {
+          "id": "q3-35",
+          "answer": "FEVER DREAM",
+          "detail": "Alex Warren · 343.7",
+          "score": 6
+        },
+        {
+          "id": "q3-36",
+          "answer": "Boston",
+          "detail": "Stella Lefty · 330.1",
+          "score": 4
+        },
+        {
+          "id": "q3-37",
+          "answer": "Talk To You",
+          "detail": "ANOTR & 54 Ultra · 322.3",
+          "score": 3
+        },
+        {
+          "id": "q3-38",
+          "answer": "REDRED",
+          "detail": "CORTIS · 317.9",
+          "score": 3
+        },
+        {
+          "id": "q3-39",
+          "answer": "iqro'",
+          "detail": "Raim Laode · 315.3",
+          "score": 3
+        },
+        {
+          "id": "q3-40",
+          "answer": "Merry Go Round",
+          "detail": "BTS · 313.8",
+          "score": 3
+        },
+        {
+          "id": "q3-41",
+          "answer": "Into the Sun",
+          "detail": "BTS · 308.6",
+          "score": 2
+        },
+        {
+          "id": "q3-42",
+          "answer": "Housewife",
+          "detail": "Tate McRae · 303.0",
+          "score": 1
+        },
+        {
+          "id": "q3-43",
+          "answer": "Ayúdame",
+          "detail": "Los Dos de Tamaulipas · 299.8",
+          "score": 1
+        },
+        {
+          "id": "q3-44",
+          "answer": "Please",
+          "detail": "BTS · 298.8",
+          "score": 1
+        },
+        {
+          "id": "q3-45",
+          "answer": "Jangan Paksa Rindu",
+          "detail": "Ifan Seventeen · 297.9",
+          "score": 1
+        },
+        {
+          "id": "q3-46",
+          "answer": "Orbiter",
+          "detail": "Noah Kahan · 297.8",
+          "score": 1
+        },
+        {
+          "id": "q3-47",
+          "answer": "Animal",
+          "detail": "KATSEYE · 294.9",
+          "score": 1
+        },
+        {
+          "id": "q3-48",
+          "answer": "PINKY UP",
+          "detail": "KATSEYE · 294.8",
+          "score": 0
+        },
+        {
+          "id": "q3-49",
+          "answer": "Aperture",
+          "detail": "Harry Styles · 292.4",
+          "score": 0
+        },
+        {
+          "id": "q3-50",
+          "answer": "Coming Up Roses",
+          "detail": "Harry Styles · 290.1",
           "score": 0
         }
       ]
@@ -1095,7 +1443,7 @@
       "id": "q6",
       "title": "New anime series of 2026",
       "prompt": "Name an anime series that premiered for the first time in 2026.",
-      "notes": "Category: Anime. Status: 160 candidate titles with provisional popularity weights; exhaustive first-season and franchise eligibility checks still pending. No popularity cutoff for valid answers.",
+      "notes": "Category: Anime. 179 candidate titles after December 24 audit of seasonal charts, including web-first series and shorts. Existing AniList popularity snapshot retained, supplemented with current counts for new entries; bottom 15% score 0 (cutoff 5,625 users), logarithmic 1–90 above that. Three obscure shorts without comparable counts have provisional 0. No minimum popularity for eligibility; exclude returning seasons; franchise remakes/spin-offs and adult-only releases still require host review. English and equivalent Japanese titles accepted. Sources: https://en.wikipedia.org/wiki/2026_in_anime ; https://whereanime.com/season/2026/fall ; https://whereanime.com/season/2026/summer ; https://anilist.co/anime/212888/Temppal-Item-no-Chikara/ .",
       "type": "open",
       "answers": [
         {
@@ -1108,859 +1456,907 @@
           "id": "q6-2",
           "answer": "Sentenced to Be a Hero",
           "detail": "Winter · 174,104",
-          "score": 81
+          "score": 82
         },
         {
           "id": "q6-3",
           "answer": "Daemons of the Shadow Realm",
           "detail": "Spring · 148,977",
-          "score": 77
+          "score": 78
         },
         {
           "id": "q6-4",
           "answer": "Smoking Behind the Supermarket with You",
           "detail": "Summer · 144,262",
-          "score": 76
+          "score": 77
         },
         {
           "id": "q6-5",
           "answer": "You and I Are Polar Opposites",
           "detail": "Winter · 140,263",
-          "score": 75
+          "score": 77
         },
         {
           "id": "q6-6",
           "answer": "I Made Friends with the Second Prettiest Girl in My Class",
           "detail": "Spring · 111,492",
-          "score": 69
+          "score": 71
         },
         {
           "id": "q6-7",
           "answer": "Marriagetoxin",
           "detail": "Spring · 99,863",
-          "score": 66
+          "score": 68
         },
         {
           "id": "q6-8",
           "answer": "The Ramparts of Ice",
           "detail": "Spring · 97,551",
-          "score": 65
+          "score": 68
+        },
+        {
+          "id": "q6-161",
+          "answer": "Overgeared",
+          "detail": "Fall · 96,458 · Also accept Tempal: Item no Chikara / Temppal",
+          "score": 68
         },
         {
           "id": "q6-9",
           "answer": "Chainsmoker Cat",
           "detail": "Summer · 88,531",
-          "score": 63
+          "score": 66
         },
         {
           "id": "q6-10",
           "answer": "The Exiled Heavy Knight Knows How to Game the System",
           "detail": "Summer · 83,700",
-          "score": 61
+          "score": 64
         },
         {
           "id": "q6-11",
           "answer": "Black Torch",
           "detail": "Summer · 80,688",
-          "score": 60
+          "score": 63
         },
         {
           "id": "q6-12",
           "answer": "Jack-of-All-Trades, Party of None",
           "detail": "Winter · 76,991",
-          "score": 59
+          "score": 62
         },
         {
           "id": "q6-13",
           "answer": "Gals Can't Be Kind to Otaku!?",
           "detail": "Spring · 76,443",
-          "score": 59
+          "score": 62
         },
         {
           "id": "q6-14",
           "answer": "Firefly Wedding",
           "detail": "Fall · 71,484",
-          "score": 57
+          "score": 60
         },
         {
           "id": "q6-15",
           "answer": "I Want to End This Love Game",
           "detail": "Spring · 67,728",
-          "score": 56
+          "score": 59
         },
         {
           "id": "q6-16",
           "answer": "Even the Student Council Has Its Holes!",
           "detail": "Fall · 67,543",
-          "score": 56
+          "score": 59
         },
         {
           "id": "q6-17",
           "answer": "Sparks of Tomorrow",
           "detail": "Summer · 66,644",
-          "score": 55
+          "score": 59
         },
         {
           "id": "q6-18",
           "answer": "Nippon Sangoku",
-          "detail": "Spring · 64,733",
-          "score": 55
+          "detail": "Spring · 64,733 · Also accept The Three Nations of the Crimson Sun",
+          "score": 58
         },
         {
           "id": "q6-19",
           "answer": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
           "detail": "Fall · 63,353",
-          "score": 54
+          "score": 58
         },
         {
           "id": "q6-20",
           "answer": "Fool Night",
           "detail": "Fall · 63,216",
-          "score": 54
+          "score": 58
         },
         {
           "id": "q6-21",
           "answer": "I Want to Love You Till Your Dying Day",
           "detail": "Summer · 61,828",
-          "score": 53
+          "score": 57
         },
         {
           "id": "q6-22",
           "answer": "Hell Mode",
           "detail": "Winter · 61,254",
-          "score": 53
+          "score": 57
         },
         {
           "id": "q6-23",
           "answer": "Love Unseen Beneath the Clear Night Sky",
           "detail": "Summer · 61,226",
-          "score": 53
+          "score": 57
         },
         {
           "id": "q6-24",
           "answer": "The Warrior Princess and the Barbaric King",
           "detail": "Spring · 59,870",
-          "score": 52
+          "score": 56
         },
         {
           "id": "q6-25",
           "answer": "From Overshadowed to Overpowered",
           "detail": "Summer · 59,496",
-          "score": 52
+          "score": 56
         },
         {
           "id": "q6-26",
           "answer": "Though I Am an Inept Villainess",
           "detail": "Summer · 57,367",
-          "score": 51
+          "score": 55
         },
         {
           "id": "q6-27",
           "answer": "Tune In to the Midnight Heart",
           "detail": "Winter · 57,153",
-          "score": 51
+          "score": 55
         },
         {
           "id": "q6-28",
           "answer": "Journal with Witch",
           "detail": "Winter · 55,740",
-          "score": 51
+          "score": 55
         },
         {
           "id": "q6-29",
           "answer": "Playing Death Games to Put Food on the Table",
           "detail": "Winter · 54,687",
-          "score": 50
+          "score": 54
         },
         {
           "id": "q6-30",
           "answer": "There Was a Cute Girl in the Hero's Party",
           "detail": "Winter · 53,965",
-          "score": 50
+          "score": 54
         },
         {
           "id": "q6-31",
           "answer": "Kill Blue",
           "detail": "Spring · 53,306",
-          "score": 49
+          "score": 54
         },
         {
           "id": "q6-32",
           "answer": "Mistress Kanan Is Devilishly Easy",
           "detail": "Spring · 52,929",
-          "score": 49
+          "score": 53
         },
         {
           "id": "q6-33",
           "answer": "Jaadugar: A Witch in Mongolia",
           "detail": "Summer · 50,913",
-          "score": 48
+          "score": 52
         },
         {
           "id": "q6-34",
           "answer": "Tamon's B-Side",
           "detail": "Winter · 50,772",
-          "score": 48
+          "score": 52
         },
         {
           "id": "q6-35",
           "answer": "Agents of the Four Seasons: Dance of Spring",
           "detail": "Spring · 50,623",
-          "score": 48
+          "score": 52
         },
         {
           "id": "q6-36",
           "answer": "Rich Girl Caretaker",
           "detail": "Summer · 49,620",
-          "score": 47
+          "score": 52
         },
         {
           "id": "q6-37",
           "answer": "Oh Boy, Was I Wrong About Her",
           "detail": "Summer · 47,374",
-          "score": 46
+          "score": 51
         },
         {
           "id": "q6-38",
           "answer": "Liar Game",
           "detail": "Spring · 47,040",
-          "score": 46
+          "score": 51
         },
         {
           "id": "q6-39",
           "answer": "Kaiju Girl Caramelise",
           "detail": "Summer · 46,462",
-          "score": 46
+          "score": 50
         },
         {
           "id": "q6-40",
           "answer": "I Became a Legend after My 10 Year-Long Last Stand",
           "detail": "Summer · 46,287",
-          "score": 46
+          "score": 50
         },
         {
           "id": "q6-41",
           "answer": "Noble Reincarnation",
           "detail": "Winter · 45,545",
-          "score": 45
+          "score": 50
         },
         {
           "id": "q6-42",
           "answer": "In the Clear Moonlit Dusk",
           "detail": "Winter · 44,079",
-          "score": 44
+          "score": 49
         },
         {
           "id": "q6-43",
           "answer": "Needy Girl Overdose",
           "detail": "Spring · 43,008",
-          "score": 44
+          "score": 48
         },
         {
           "id": "q6-44",
           "answer": "Akane-banashi",
           "detail": "Spring · 42,752",
-          "score": 44
+          "score": 48
         },
         {
           "id": "q6-45",
           "answer": "Hello, I am a Witch, and My Crush Wants Me to Make a Love Potion!",
           "detail": "Fall · 42,678",
-          "score": 43
+          "score": 48
         },
         {
           "id": "q6-46",
           "answer": "Easygoing Territory Defense by the Optimistic Lord",
           "detail": "Winter · 42,646",
-          "score": 43
+          "score": 48
         },
         {
           "id": "q6-47",
           "answer": "The Villager of Level 999",
           "detail": "Summer · 42,594",
-          "score": 43
+          "score": 48
         },
         {
           "id": "q6-48",
           "answer": "Love Through A Prism",
           "detail": "Winter · 42,547",
-          "score": 43
+          "score": 48
         },
         {
           "id": "q6-49",
           "answer": "The Klutzy Class Monitor and the Girl with the Short Skirt",
           "detail": "Spring · 42,257",
-          "score": 43
+          "score": 48
         },
         {
           "id": "q6-50",
           "answer": "Botan Kamiina Fully Blossoms When Drunk",
           "detail": "Spring · 40,790",
-          "score": 42
+          "score": 47
         },
         {
           "id": "q6-51",
           "answer": "Kunon the Sorcerer Can See",
           "detail": "Winter · 39,367",
-          "score": 41
+          "score": 46
         },
         {
           "id": "q6-52",
           "answer": "Goodbye, Lara",
           "detail": "Summer · 38,617",
-          "score": 41
+          "score": 46
         },
         {
           "id": "q6-53",
           "answer": "Nia Liston: The Merciless Maiden",
           "detail": "Fall · 38,269",
-          "score": 41
+          "score": 46
         },
         {
           "id": "q6-54",
           "answer": "The Frontier Lord Begins with Zero Subjects",
           "detail": "Summer · 37,480",
-          "score": 40
+          "score": 45
         },
         {
           "id": "q6-55",
           "answer": "The Strongest Job is Apparently Not a Hero or a Sage, but an Appraiser",
           "detail": "Spring · 37,461",
-          "score": 40
+          "score": 45
         },
         {
           "id": "q6-56",
           "answer": "Reborn as a Space Mercenary",
           "detail": "Fall · 37,184",
-          "score": 40
+          "score": 45
         },
         {
           "id": "q6-57",
           "answer": "I'm Dating a Dark Summoner",
           "detail": "Fall · 36,974",
-          "score": 40
+          "score": 45
         },
         {
           "id": "q6-58",
           "answer": "An Observation Log of My Fiancée Who Calls Herself a Villainess",
           "detail": "Spring · 36,236",
-          "score": 39
+          "score": 44
         },
         {
           "id": "q6-59",
           "answer": "Go For It, Nakamura-kun!!",
           "detail": "Spring · 35,809",
-          "score": 39
+          "score": 44
         },
         {
           "id": "q6-60",
           "answer": "Petals of Reincarnation",
           "detail": "Spring · 35,139",
-          "score": 38
+          "score": 44
         },
         {
           "id": "q6-61",
           "answer": "Magic Repo Man",
           "detail": "Fall · 33,606",
-          "score": 37
+          "score": 43
         },
         {
           "id": "q6-62",
           "answer": "Magical Explorer",
           "detail": "Fall · 32,890",
-          "score": 37
+          "score": 42
         },
         {
           "id": "q6-63",
           "answer": "The World's Strongest Rearguard",
           "detail": "Summer · 32,386",
-          "score": 36
+          "score": 42
         },
         {
           "id": "q6-64",
           "answer": "Young Ladies Don't Play Fighting Games",
           "detail": "Summer · 31,778",
-          "score": 36
+          "score": 41
         },
         {
           "id": "q6-65",
           "answer": "Hanaori-san Still Wants to Fight in the Next Life",
           "detail": "Summer · 31,749",
-          "score": 36
+          "score": 41
         },
         {
           "id": "q6-66",
           "answer": "You Can't Be in a Rom-Com with Your Childhood Friends!",
           "detail": "Winter · 31,116",
-          "score": 35
+          "score": 41
         },
         {
           "id": "q6-67",
           "answer": "Full Clearing Another World Under a Goddess with Zero Believers",
           "detail": "Fall · 31,045",
-          "score": 35
+          "score": 41
         },
         {
           "id": "q6-68",
           "answer": "Roll Over and Die",
           "detail": "Winter · 30,367",
-          "score": 34
+          "score": 40
         },
         {
           "id": "q6-69",
           "answer": "The Insipid Prince's Furtive Grab for The Throne",
           "detail": "Summer · 29,889",
-          "score": 34
+          "score": 40
         },
         {
           "id": "q6-70",
           "answer": "Dead Account",
           "detail": "Winter · 29,567",
-          "score": 34
+          "score": 39
         },
         {
           "id": "q6-71",
           "answer": "A Livid Lady's Guide to Getting Even",
           "detail": "Summer · 29,320",
-          "score": 34
+          "score": 39
         },
         {
           "id": "q6-72",
           "answer": "The Invisible Man and His Soon-to-Be Wife",
           "detail": "Winter · 28,990",
-          "score": 33
+          "score": 39
         },
         {
           "id": "q6-73",
           "answer": "Reincarnated as a Dragon Hatchling",
           "detail": "Winter · 28,560",
-          "score": 33
+          "score": 39
         },
         {
           "id": "q6-74",
           "answer": "So What's Wrong with Getting Reborn as a Goblin?",
           "detail": "Fall · 28,558",
-          "score": 33
+          "score": 39
         },
         {
           "id": "q6-75",
           "answer": "The Classroom of a Black Cat and a Witch",
           "detail": "Spring · 28,363",
-          "score": 33
+          "score": 39
         },
         {
           "id": "q6-76",
           "answer": "The Cat and the Dragon",
           "detail": "Summer · 28,215",
-          "score": 33
+          "score": 38
         },
         {
           "id": "q6-77",
           "answer": "Yowayowa Sensei",
           "detail": "Spring · 28,149",
-          "score": 32
+          "score": 38
         },
         {
           "id": "q6-78",
           "answer": "The World's Strongest Witch",
           "detail": "Fall · 27,980",
-          "score": 32
+          "score": 38
         },
         {
           "id": "q6-79",
           "answer": "The Cold Sato-san Is Only Sweet to Me",
           "detail": "Fall · 27,723",
-          "score": 32
+          "score": 38
         },
         {
           "id": "q6-80",
           "answer": "The Ogre's Bride",
           "detail": "Summer · 27,581",
-          "score": 32
+          "score": 38
         },
         {
           "id": "q6-81",
           "answer": "Psyren",
           "detail": "Fall · 27,540",
-          "score": 32
+          "score": 38
         },
         {
           "id": "q6-82",
           "answer": "The Darwin Incident",
           "detail": "Winter · 27,429",
-          "score": 32
+          "score": 38
         },
         {
           "id": "q6-83",
           "answer": "The Villainess Is Adored by the Prince of the Neighbor Kingdom",
           "detail": "Winter · 27,354",
-          "score": 32
+          "score": 38
         },
         {
           "id": "q6-84",
           "answer": "The Other World's Books Depend on the Bean Counter",
-          "detail": "Winter · 26,667",
-          "score": 31
+          "detail": "Winter · 26,667 · Also accept Isekai Office Worker",
+          "score": 37
         },
         {
           "id": "q6-85",
           "answer": "Kaya-chan Isn't Scary",
           "detail": "Winter · 26,320",
-          "score": 31
+          "score": 37
         },
         {
           "id": "q6-86",
           "answer": "Haibara's Teenage New Game+",
           "detail": "Spring · 26,230",
-          "score": 31
+          "score": 37
         },
         {
           "id": "q6-87",
           "answer": "The Holy Grail of Eris",
           "detail": "Winter · 25,731",
-          "score": 30
+          "score": 36
         },
         {
           "id": "q6-88",
           "answer": "Romelia War Chronicle",
           "detail": "Fall · 25,631",
-          "score": 30
+          "score": 36
         },
         {
           "id": "q6-89",
           "answer": "Heroine Saint All Works Maid",
           "detail": "Summer · 25,321",
-          "score": 30
+          "score": 36
+        },
+        {
+          "id": "q6-163",
+          "answer": "An Adventurer's Daily Grind at Age 29",
+          "detail": "Winter · 24,967 · Also accept 29-sai Dokushin Chuuken Boukensha no Nichijou",
+          "score": 35
         },
         {
           "id": "q6-90",
           "answer": "Wash It All Away",
           "detail": "Winter · 24,835",
-          "score": 29
+          "score": 35
         },
         {
           "id": "q6-91",
           "answer": "Always a Catch!",
           "detail": "Spring · 24,815",
-          "score": 29
+          "score": 35
         },
         {
           "id": "q6-92",
           "answer": "The World Is Dancing",
           "detail": "Summer · 24,092",
-          "score": 28
+          "score": 35
+        },
+        {
+          "id": "q6-165",
+          "answer": "Kamui: He's Behind You",
+          "detail": "Summer · 23,875 · Also accept Ushiro no Shoumen Kamui-san",
+          "score": 34
         },
         {
           "id": "q6-93",
           "answer": "A Tale of the Secret Saint",
           "detail": "Fall · 23,857",
-          "score": 28
+          "score": 34
         },
         {
           "id": "q6-94",
           "answer": "The Demon King's Daughter Is Too Kind!!",
           "detail": "Winter · 23,829",
-          "score": 28
+          "score": 34
         },
         {
           "id": "q6-95",
           "answer": "The Oblivious Saint Can't Contain Her Power",
           "detail": "Summer · 23,745",
-          "score": 28
+          "score": 34
         },
         {
           "id": "q6-96",
           "answer": "My Ribdiculous Reincarnation",
           "detail": "Spring · 23,336",
-          "score": 27
+          "score": 34
         },
         {
           "id": "q6-97",
           "answer": "Rooster Fighter",
           "detail": "Spring · 23,067",
-          "score": 27
+          "score": 34
         },
         {
           "id": "q6-98",
           "answer": "FX Fighter Kurumi-chan",
           "detail": "Fall · 22,461",
-          "score": 26
+          "score": 33
         },
         {
           "id": "q6-99",
           "answer": "The Vermilion Mask",
           "detail": "Fall · 21,559",
-          "score": 25
+          "score": 32
         },
         {
           "id": "q6-100",
           "answer": "Mao",
           "detail": "Spring · 21,460",
-          "score": 25
+          "score": 32
         },
         {
           "id": "q6-101",
           "answer": "Scum of the Brave",
           "detail": "Winter · 20,971",
-          "score": 25
+          "score": 31
         },
         {
           "id": "q6-102",
           "answer": "Hana-Kimi",
           "detail": "Winter · 20,858",
-          "score": 24
+          "score": 31
         },
         {
           "id": "q6-103",
           "answer": "Kusunoki's Garden of Gods",
           "detail": "Spring · 20,705",
-          "score": 24
+          "score": 31
         },
         {
           "id": "q6-104",
           "answer": "Killed Again Mr Detective",
           "detail": "Spring · 19,308",
-          "score": 22
+          "score": 29
         },
         {
           "id": "q6-105",
           "answer": "Even a Replica Can Fall in Love",
           "detail": "Spring · 18,898",
-          "score": 22
+          "score": 29
         },
         {
           "id": "q6-106",
           "answer": "Dark Moon: The Blood Altar",
           "detail": "Winter · 18,865",
-          "score": 22
+          "score": 29
         },
         {
           "id": "q6-107",
           "answer": "A Misanthrope Teaches a Class for Demi-Humans",
           "detail": "Winter · 18,657",
-          "score": 22
+          "score": 29
         },
         {
           "id": "q6-108",
           "answer": "Champignon Witch",
           "detail": "Winter · 18,332",
-          "score": 21
+          "score": 28
         },
         {
           "id": "q6-109",
           "answer": "Victoria of Many Faces",
           "detail": "Summer · 18,087",
-          "score": 21
+          "score": 28
         },
         {
           "id": "q6-110",
           "answer": "The Forsaken Saintess and Her Foodie Roadtrip in Another World",
           "detail": "Summer · 17,927",
-          "score": 20
+          "score": 28
         },
         {
           "id": "q6-111",
           "answer": "Dara-san of Reiwa",
           "detail": "Summer · 17,466",
-          "score": 20
+          "score": 27
         },
         {
           "id": "q6-112",
           "answer": "Even Though I'm a Super Timid Noble Girl",
           "detail": "Fall · 17,423",
-          "score": 20
+          "score": 27
         },
         {
           "id": "q6-113",
           "answer": "Marika's Love Meter Malfunction",
           "detail": "Spring · 17,199",
-          "score": 19
+          "score": 27
+        },
+        {
+          "id": "q6-162",
+          "answer": "A Gentle Noble's Vacation Recommendation",
+          "detail": "Winter · 16,955 · Also accept Odayaka Kizoku no Kyuuka no Susume",
+          "score": 26
         },
         {
           "id": "q6-114",
           "answer": "Kanojo no Tomodachi",
           "detail": "Fall · 16,769",
-          "score": 19
+          "score": 26
+        },
+        {
+          "id": "q6-164",
+          "answer": "Snowball Earth",
+          "detail": "Spring · 16,320",
+          "score": 25
         },
         {
           "id": "q6-115",
           "answer": "Demons' Crest",
-          "detail": "Fall · 15,676",
-          "score": 17
+          "detail": "Fall · 15,676 · Also accept Devils' Crest",
+          "score": 24
         },
         {
           "id": "q6-116",
           "answer": "Please Excuse My Younger Brothers",
           "detail": "Summer · 15,185",
-          "score": 16
+          "score": 24
         },
         {
           "id": "q6-117",
           "answer": "The Duke's Son Claims He Won't Love Me Yet Showers Me with Adoration",
           "detail": "Summer · 14,822",
-          "score": 15
+          "score": 23
         },
         {
           "id": "q6-118",
           "answer": "Draw This, Then Die!",
           "detail": "Summer · 14,739",
-          "score": 15
+          "score": 23
         },
         {
           "id": "q6-119",
           "answer": "My Stepmother and Stepsisters Aren't Wicked",
           "detail": "Summer · 14,358",
-          "score": 15
+          "score": 22
         },
         {
           "id": "q6-120",
           "answer": "Scenes From Awajima",
           "detail": "Spring · 13,973",
-          "score": 14
+          "score": 22
         },
         {
           "id": "q6-121",
           "answer": "I'm Looking for a Zombie",
           "detail": "Fall · 13,814",
-          "score": 14
+          "score": 21
         },
         {
           "id": "q6-122",
           "answer": "Iron Wok Jan",
           "detail": "Summer · 13,180",
-          "score": 12
+          "score": 20
         },
         {
           "id": "q6-123",
           "answer": "Red River",
           "detail": "Summer · 12,705",
-          "score": 11
+          "score": 19
         },
         {
           "id": "q6-124",
           "answer": "The Daily Life of a Part-time Torturer",
           "detail": "Winter · 12,377",
-          "score": 11
+          "score": 19
         },
         {
           "id": "q6-125",
           "answer": "The Food Diary of Miss Maid",
           "detail": "Spring · 12,373",
-          "score": 11
+          "score": 19
         },
         {
           "id": "q6-126",
           "answer": "Pardon the Intrusion, I'm Home!",
           "detail": "Spring · 12,261",
-          "score": 10
+          "score": 19
         },
         {
           "id": "q6-127",
           "answer": "The Case Book of Arne",
           "detail": "Winter · 11,886",
-          "score": 10
+          "score": 18
         },
         {
           "id": "q6-128",
           "answer": "Grow Up Show",
           "detail": "Summer · 11,315",
-          "score": 8
+          "score": 17
         },
         {
           "id": "q6-129",
           "answer": "Tank Chair",
           "detail": "Fall · 11,242",
-          "score": 8
+          "score": 16
         },
         {
           "id": "q6-130",
           "answer": "Kirio Fan Club",
           "detail": "Spring · 10,789",
-          "score": 7
+          "score": 15
         },
         {
           "id": "q6-131",
           "answer": "Ichijouma Mankitsu Gurashi",
           "detail": "Spring · 10,267",
-          "score": 6
+          "score": 14
         },
         {
           "id": "q6-132",
           "answer": "Eren the Southpaw",
           "detail": "Spring · 10,011",
-          "score": 5
+          "score": 14
         },
         {
           "id": "q6-133",
           "answer": "Monster Eater",
           "detail": "Spring · 9,876",
-          "score": 5
+          "score": 13
+        },
+        {
+          "id": "q6-168",
+          "answer": "Dandelion",
+          "detail": "Spring · 9,290",
+          "score": 12
+        },
+        {
+          "id": "q6-176",
+          "answer": "DemVAMPS",
+          "detail": "Fall · 9,115",
+          "score": 11
         },
         {
           "id": "q6-134",
           "answer": "The Seven Knights of the Marronnier Kingdom",
           "detail": "Fall · 8,871",
-          "score": 2
+          "score": 11
         },
         {
           "id": "q6-135",
           "answer": "Suikoden",
           "detail": "Fall · 8,708",
-          "score": 1
+          "score": 10
         },
         {
           "id": "q6-136",
           "answer": "Super Psychic Policeman Chojo",
           "detail": "Fall · 8,705",
-          "score": 1
+          "score": 10
         },
         {
           "id": "q6-137",
           "answer": "Horror Collector",
           "detail": "Fall · 8,276",
-          "score": 0
+          "score": 9
         },
         {
           "id": "q6-138",
           "answer": "Mebius Dust",
           "detail": "Summer · 8,259",
-          "score": 0
+          "score": 9
         },
         {
           "id": "q6-139",
           "answer": "Uncle's Obsession with Cute Things",
           "detail": "Fall · 7,276",
-          "score": 0
+          "score": 6
         },
         {
           "id": "q6-140",
           "answer": "From Far Away",
           "detail": "Fall · 7,140",
-          "score": 0
+          "score": 6
         },
         {
           "id": "q6-141",
           "answer": "Recommendations from Iwamoto-senpai",
           "detail": "Summer · 7,077",
-          "score": 0
+          "score": 5
         },
         {
           "id": "q6-142",
           "answer": "Let's Go Kaikigumi",
           "detail": "Summer · 6,721",
-          "score": 0
+          "score": 4
         },
         {
           "id": "q6-143",
           "answer": "Drops of God",
           "detail": "Spring · 6,416",
-          "score": 0
+          "score": 3
+        },
+        {
+          "id": "q6-167",
+          "answer": "Welsh & Shedar",
+          "detail": "Fall · 6,410 · Also accept Aoki Denshou: Welsh & Shedar",
+          "score": 3
         },
         {
           "id": "q6-144",
           "answer": "Magical Sisters LuluttoLilly",
           "detail": "Spring · 5,828",
-          "score": 0
+          "score": 1
         },
         {
           "id": "q6-145",
@@ -2011,6 +2407,12 @@
           "score": 0
         },
         {
+          "id": "q6-166",
+          "answer": "Perfect Addiction",
+          "detail": "Summer · 3,413",
+          "score": 0
+        },
+        {
           "id": "q6-153",
           "answer": "I'll Live a Long Life to Dote on My Favorite Stepbrother",
           "detail": "Winter · 2,846",
@@ -2029,15 +2431,39 @@
           "score": 0
         },
         {
+          "id": "q6-171",
+          "answer": "Ghost Meets Gal!",
+          "detail": "Summer · 2,130 · Also accept Ghost Meets Gyaru",
+          "score": 0
+        },
+        {
+          "id": "q6-173",
+          "answer": "Snack Hazama",
+          "detail": "Summer · 1,409",
+          "score": 0
+        },
+        {
           "id": "q6-156",
           "answer": "Hyakki Yakoushou",
-          "detail": "Spring · 1,383",
+          "detail": "Spring · 1,383 · Also accept Beyond Twilight",
           "score": 0
         },
         {
           "id": "q6-157",
           "answer": "Komekami Girls",
           "detail": "Spring · 1,130",
+          "score": 0
+        },
+        {
+          "id": "q6-170",
+          "answer": "Bread Thief",
+          "detail": "Fall · 647 · Also accept Pan Dorobou",
+          "score": 0
+        },
+        {
+          "id": "q6-169",
+          "answer": "Sirotan",
+          "detail": "Fall · 359",
           "score": 0
         },
         {
@@ -2056,6 +2482,42 @@
           "id": "q6-160",
           "answer": "Gel Piyo",
           "detail": "Winter · 172",
+          "score": 0
+        },
+        {
+          "id": "q6-172",
+          "answer": "Kikkun Loves Earth!",
+          "detail": "Summer · 75 · Also accept Chikyuu Daisuki! Kikkun",
+          "score": 0
+        },
+        {
+          "id": "q6-174",
+          "answer": "Pop Pap Polters",
+          "detail": "Fall · 70",
+          "score": 0
+        },
+        {
+          "id": "q6-175",
+          "answer": "Mazenchu",
+          "detail": "Fall · 64",
+          "score": 0
+        },
+        {
+          "id": "q6-177",
+          "answer": "Funbarus",
+          "detail": "Fall · AniList count unavailable (provisional 0) · Also accept The Hang-in-There Gang",
+          "score": 0
+        },
+        {
+          "id": "q6-178",
+          "answer": "At Yu's Place! by Yu-hachi",
+          "detail": "Fall · AniList count unavailable (provisional 0) · Also accept YU-SANCHi! from YU-HACHi",
+          "score": 0
+        },
+        {
+          "id": "q6-179",
+          "answer": "Plannosaurus Gachi Koseibutsu-bu",
+          "detail": "Summer · AniList count unavailable (provisional 0)",
           "score": 0
         }
       ]
@@ -2751,7 +3213,7 @@
       "id": "q10",
       "title": "Picture round: 2026 in memes and headlines",
       "prompt": "From this board of 16 pictures, identify the 2026 event, headline or viral meme shown in a picture of your choice.",
-      "notes": "Category: Internet culture / Current events. Format: 4 × 4 picture board. All 16 images selected; editorial or survey weighting pending. External image sources; use manual points until scored.",
+      "notes": "Category: Internet culture / Current events. Format: 4 × 4 picture board. Provisional editorial recognition scores (not survey results), based on prominence and difficulty of identifying the event from the image; host can adjust. Incorrect = 100. Tile 11 uses a promotional photo of a TSA-friendly ranch travel kit, not evidence of actual confiscation.",
       "type": "picture",
       "answers": [
         {
@@ -2760,7 +3222,7 @@
           "clue": "Baby macaque holding a stuffed orangutan",
           "answer": "Punch the Monkey",
           "detail": "Accept Punch or lonely Japanese zoo monkey and its plush companion",
-          "score": null,
+          "score": 80,
           "image": "https://rmf24.rmffm.pl/attachments/000MDJYWVLFA61LX-C0.jpg"
         },
         {
@@ -2769,7 +3231,7 @@
           "clue": "Free climber on the exterior of Taipei 101",
           "answer": "Alex Honnold climbed Taipei 101 without ropes",
           "detail": "Accept Taipei 101 climb; not necessarily the climber's name",
-          "score": null,
+          "score": 70,
           "image": "https://assets.vpm.org/dims4/default/6eb13d2/2147483647/strip/true/crop/5089x3134%2B0%2B341/resize/880x542%21/quality/90/?url=https%3A%2F%2Fnpr.brightspotcdn.com%2Fdims3%2Fdefault%2Fstrip%2Ffalse%2Fcrop%2F5089x3817+484+0%2Fresize%2F5089x3817%21%2F%3Furl%3Dhttp%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fd5%2Fb5%2Fff8f36d24aea9ebb12a15a70bb5b%2Fap26025092978764.jpg"
         },
         {
@@ -2778,7 +3240,7 @@
           "clue": "Dog running past cross-country skiers at Olympic finish",
           "answer": "Nazgul the dog crashed the Winter Olympic ski race",
           "detail": "Accept dog joined a 2026 Olympic cross-country race",
-          "score": null,
+          "score": 60,
           "image": "https://www.nevasport.com/fotos/180226/1085268-Un-perro-lobo-se-cuela-en-una-carrera-olimpica-y-aparece-en-la-foto-finish.jpg"
         },
         {
@@ -2787,7 +3249,7 @@
           "clue": "Broadcast still of Marc Kennedy's finger near curling stone",
           "answer": "Canadian curling double-touch controversy",
           "detail": "Accept Canada–Sweden curling stone-touch controversy; describe it as an allegation, not proved cheating",
-          "score": null,
+          "score": 65,
           "image": "https://s.yimg.com/ny/api/res/1.2/effMVYnIjz5hi48OoMQ_PQ--/YXBwaWQ9aGlnaGxhbmRlcjt3PTk2MDtoPTUyOTtjZj13ZWJw/https%3A/media.zenfs.com/en/buzzfeed_articles_778/5c3680d13446eb13c575ada7aa1d4298"
         },
         {
@@ -2796,7 +3258,7 @@
           "clue": "Duck wearing Mexico soccer jersey and little socks",
           "answer": "Merlin the duck became Mexico's unofficial World Cup mascot",
           "detail": "Accept viral Mexico World Cup duck",
-          "score": null,
+          "score": 25,
           "image": "https://static.srpcdigital.com/styles/1037xauto/public/2026-06/1623163.jpeg.webp"
         },
         {
@@ -2805,7 +3267,7 @@
           "clue": "Humanoid runner crossing Beijing half-marathon finish line",
           "answer": "Robot beat the human half-marathon record",
           "detail": "Accept humanoid robot half-marathon in China",
-          "score": null,
+          "score": 45,
           "image": "https://newsimg.koreatimes.co.kr/2026/04/19/67d8f30b-6059-47ff-b55a-e1367c602f44.jpg"
         },
         {
@@ -2814,7 +3276,7 @@
           "clue": "Promotional GTA VI screenshot without title art",
           "answer": "GTA VI finally released",
           "detail": "Accept the long-awaited release of Grand Theft Auto VI",
-          "score": null,
+          "score": 90,
           "image": "https://i.imgur.com/u4k973q.jpeg"
         },
         {
@@ -2823,7 +3285,7 @@
           "clue": "Original Coachella stage frame of Justin Bieber next to his laptop with an older Bieber video on the large screen",
           "answer": "Bieberchella: Justin Bieber played and sang along with his old YouTube videos",
           "detail": "Accept Bieber's viral Coachella laptop set; not merely Justin Bieber",
-          "score": null,
+          "score": 75,
           "image": "https://images.ctfassets.net/r65x6q43xsmv/37TwXasBhiYlvYN2UFeeXA/b6624dddc76af585a88e822d541981ac/JustinBieberCoachella-HERO.jpg?f=center&fm=webp&q=75&w=1536"
         },
         {
@@ -2832,7 +3294,7 @@
           "clue": "Round short-spined raccoon",
           "answer": "Jimothy the Raccoon",
           "detail": "Accept Jimothy or viral short-spined Seattle raccoon",
-          "score": null,
+          "score": 35,
           "image": "https://cassette.sphdigital.com.sg/image/straitstimes/d40a7082f095a6d4d65442deb23528c766323514a33b5b6d21e9a783ae6466dc"
         },
         {
@@ -2841,17 +3303,17 @@
           "clue": "Security camera still showing a costumed Spider-Man helping wheelchair user",
           "answer": "Real-life Spider-Man helped a man cross an Arkansas road",
           "detail": "Accept costumed hero helping wheelchair user cross street",
-          "score": null,
+          "score": 30,
           "image": "https://i.abcnewsfe.com/a/692ce8f6-bb23-4617-aed0-3e09fc797d23/traffic-cam-ht-jef-260724_1784902173740_hpMain_16x9.jpg"
         },
         {
           "id": "q10-11",
           "tile": "11",
-          "clue": "TSA ranch dressing advisory visual or viral visitors with bottles",
-          "answer": "World Cup visitors bought ranch dressing; TSA issued advisory",
-          "detail": "Accept viral ranch dressing souvenir trend or airport confiscation warning",
-          "score": null,
-          "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20260622/d73b6162-c7c4-4ee8-949c-7fdbbfdb2cc0_1782157689.jpg?crop=1200%3A1200%3Bcenter%2Ctop&fit=around%7C1200%3A1200&output-quality=90"
+          "clue": "Ranch dressing travel kit in an airport security screening tray",
+          "answer": "2026 World Cup visitors' ranch dressing craze and TSA advisory",
+          "detail": "Accept 2026 FIFA World Cup or the World Cup fan ranch souvenir trend; contestants must identify the World Cup connection, not just ranch dressing or TSA liquid limits. Image: Kraft promotional tray photo (The Independent).",
+          "score": 40,
+          "image": "https://static.independent.co.uk/2026/06/19/14/45/Kraft-Ranch-World-Cup.png"
         },
         {
           "id": "q10-12",
@@ -2859,7 +3321,7 @@
           "clue": "Dancing humanoid robot in chaotic restaurant scene",
           "answer": "Restaurant staff struggled to stop a dancing robot",
           "detail": "Accept robot knocked over restaurant items while dancing",
-          "score": null,
+          "score": 20,
           "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202603/humanoid-robot-dance-performance-goes-wrong-191056449-1x1.png?VersionId=DEB1QscADMPk3wBKSg8X3L8dbzGf4hpk"
         },
         {
@@ -2868,7 +3330,7 @@
           "clue": "Sophie Cunningham pointing at rival on basketball court",
           "answer": "Sophie Cunningham pointing meme",
           "detail": "Accept WNBA pointing meme or player calling out opponent",
-          "score": null,
+          "score": 15,
           "image": "https://images2.minutemediacdn.com/image/upload/c_fill%2Cw_1200%2Car_1%3A1%2Cf_auto%2Cq_auto%2Cg_auto/images/ImagnImages/mmsport/indiana_fever_on_si/01kw4x1qt94v3hrbf8hs.jpg"
         },
         {
@@ -2877,7 +3339,7 @@
           "clue": "Bad Bunny performing on the Super Bowl halftime stage",
           "answer": "Bad Bunny's Super Bowl halftime performance",
           "detail": "Accept Bad Bunny at Super Bowl LX",
-          "score": null,
+          "score": 85,
           "image": "https://www.thenationalnews.com/resizer/v2/DJZHQINLVFH4DNY4BMFCZDR3BY.jpg?auth=ead7b6e6deb25f963dec420afc8871648f7d7aa53ab8cda01412e831bf41f52f"
         },
         {
@@ -2886,7 +3348,7 @@
           "clue": "Madison Square Garden 'Just Married' marquee, with recognizable contextual cues",
           "answer": "Taylor Swift and Travis Kelce's wedding",
           "detail": "Accept Swift and Kelce got married; no need for venue",
-          "score": null,
+          "score": 90,
           "image": "https://images.ctfassets.net/pjshm78m9jt4/headerImage-9b30d0be-db32-4045-a1e3-a1099b671408/5b4934eab17a53e5a7fe2b6a5be01fe6/headerImage-9b30d0be-db32-4045-a1e3-a1099b671408?fit=fill&fm=jpg&h=900&q=80&w=1600"
         },
         {
@@ -2895,7 +3357,7 @@
           "clue": "Full side-profile late-summer photograph of Bear 89 Backpack",
           "answer": "Backpack wins Alaska's 2026 Fat Bear Week",
           "detail": "Accept Fat Bear Week or winner of the annual fat bear contest; Backpack's name is not required",
-          "score": null,
+          "score": 10,
           "image": "https://www.nps.gov/katm/images/89-Backpack-Fat_9.png?autorotate=false&format=webp&maxheight=1300&maxwidth=1300"
         }
       ]
@@ -2904,7 +3366,7 @@
       "id": "q11",
       "title": "Classification: When in 2026?",
       "prompt": "Choose one of the listed events and identify which three-month period of 2026 it took place in: January–March, April–June, July–September, or October–December.",
-      "notes": "Category: General current events. Format: Classification; 12-item board. Status: Draft for host review; dates checked, recognition scoring pending.",
+      "notes": "Category: General current events. 12-item classification board. Previously discussed provisional recognition scores (10–90); incorrect = 100. Correct quarter required.",
       "type": "classification",
       "answers": [
         {
@@ -2913,7 +3375,7 @@
           "clue": "Nancy Grace Roman Space Telescope launched",
           "answer": "Jul–Sep",
           "detail": "Aug 30",
-          "score": null
+          "score": 10
         },
         {
           "id": "q11-B",
@@ -2921,7 +3383,7 @@
           "clue": "Venezuela won the World Baseball Classic",
           "answer": "Jan–Mar",
           "detail": "Mar 17",
-          "score": null
+          "score": 45
         },
         {
           "id": "q11-C",
@@ -2929,7 +3391,7 @@
           "clue": "Eurovision Song Contest grand final in Vienna",
           "answer": "Apr–Jun",
           "detail": "May 16",
-          "score": null
+          "score": 70
         },
         {
           "id": "q11-D",
@@ -2937,7 +3399,7 @@
           "clue": "COP31 climate conference opened in Antalya",
           "answer": "Oct–Dec",
           "detail": "Nov 9",
-          "score": null
+          "score": 35
         },
         {
           "id": "q11-E",
@@ -2945,7 +3407,7 @@
           "clue": "98th Academy Awards ceremony",
           "answer": "Jan–Mar",
           "detail": "Mar 15",
-          "score": null
+          "score": 75
         },
         {
           "id": "q11-F",
@@ -2953,7 +3415,7 @@
           "clue": "Total solar eclipse crossed Greenland, Iceland and Spain",
           "answer": "Jul–Sep",
           "detail": "Aug 12",
-          "score": null
+          "score": 50
         },
         {
           "id": "q11-G",
@@ -2961,7 +3423,7 @@
           "clue": "2026 FIFA World Cup opening match",
           "answer": "Apr–Jun",
           "detail": "Jun 11",
-          "score": null
+          "score": 80
         },
         {
           "id": "q11-H",
@@ -2969,7 +3431,7 @@
           "clue": "2026 Nobel Prize announcements began",
           "answer": "Oct–Dec",
           "detail": "Oct 5",
-          "score": null
+          "score": 65
         },
         {
           "id": "q11-I",
@@ -2977,7 +3439,7 @@
           "clue": "Milan Cortina Winter Olympics opening ceremony",
           "answer": "Jan–Mar",
           "detail": "Feb 6",
-          "score": null
+          "score": 85
         },
         {
           "id": "q11-J",
@@ -2985,7 +3447,7 @@
           "clue": "USA celebrated 250 years since the Declaration of Independence",
           "answer": "Jul–Sep",
           "detail": "Jul 4",
-          "score": null
+          "score": 90
         },
         {
           "id": "q11-K",
@@ -2993,7 +3455,7 @@
           "clue": "The Met Gala with the Fashion is Art dress code",
           "answer": "Apr–Jun",
           "detail": "May 4",
-          "score": null
+          "score": 60
         },
         {
           "id": "q11-L",
@@ -3001,7 +3463,7 @@
           "clue": "Gukesh–Sindarov World Chess Championship match began",
           "answer": "Oct–Dec",
           "detail": "Nov 22 opening; Nov 24 first game",
-          "score": null
+          "score": 20
         }
       ],
       "choices": [
@@ -3015,7 +3477,7 @@
       "id": "q12",
       "title": "Clues and answers: Name the board game",
       "prompt": "Choose one description and name the board game it describes.",
-      "notes": "Category: Board games. Format: Clue board; 12 games ranging from mainstream classics to hobby games. This is a personal-interest round, not restricted to 2026. Status: Draft for host review; recognition scoring pending.",
+      "notes": "Category: Board games. Previously discussed BGG-based recognition proxy scores (0–90), with 7 Wonders = 69. This is a personal-interest round, not restricted to 2026. Incorrect = 100.",
       "type": "clues",
       "answers": [
         {
@@ -3024,7 +3486,7 @@
           "clue": "Players buy properties, charge rent, and improve complete colour groups with houses and hotels.",
           "answer": "Monopoly",
           "detail": "",
-          "score": null
+          "score": 90
         },
         {
           "id": "q12-B",
@@ -3032,7 +3494,7 @@
           "clue": "Trade sheep, wheat, wood, brick and ore to build roads, settlements and cities on a modular island.",
           "answer": "Catan (The Settlers of Catan)",
           "detail": "",
-          "score": null
+          "score": 90
         },
         {
           "id": "q12-C",
@@ -3040,7 +3502,7 @@
           "clue": "Collect coloured train cards to claim railway routes and connect cities listed on secret destination tickets.",
           "answer": "Ticket to Ride",
           "detail": "",
-          "score": null
+          "score": 60
         },
         {
           "id": "q12-D",
@@ -3048,7 +3510,7 @@
           "clue": "Two rival spymasters give one-word clues and a number to guide teammates toward their agents while avoiding an assassin.",
           "answer": "Codenames",
           "detail": "",
-          "score": null
+          "score": 65
         },
         {
           "id": "q12-E",
@@ -3056,7 +3518,7 @@
           "clue": "Draft coloured ceramic tiles from shared displays to create a patterned wall, avoiding penalties for unused tiles.",
           "answer": "Azul",
           "detail": "",
-          "score": null
+          "score": 68
         },
         {
           "id": "q12-F",
@@ -3064,7 +3526,7 @@
           "clue": "Build a wildlife reserve by attracting birds to three habitats, collecting food and laying eggs.",
           "answer": "Wingspan",
           "detail": "",
-          "score": null
+          "score": 71
         },
         {
           "id": "q12-G",
@@ -3080,7 +3542,7 @@
           "clue": "Rival corporations construct projects to raise a planet's temperature and oxygen level and increase its ocean coverage.",
           "answer": "Terraforming Mars",
           "detail": "",
-          "score": null
+          "score": 71
         },
         {
           "id": "q12-I",
@@ -3088,7 +3550,7 @@
           "clue": "Cats, birds of prey, woodland rebels and a lone adventurer compete for control of a forest using different rules.",
           "answer": "Root",
           "detail": "",
-          "score": null
+          "score": 39
         },
         {
           "id": "q12-J",
@@ -3096,7 +3558,7 @@
           "clue": "Players assemble armies of miniature figures from different worlds and battle across a custom-built landscape of interlocking hexagonal terrain.",
           "answer": "Heroscape",
           "detail": "",
-          "score": null
+          "score": 1
         },
         {
           "id": "q12-K",
@@ -3104,7 +3566,7 @@
           "clue": "Players embody powerful nature spirits, using unique abilities to protect an island and its inhabitants from colonizers.",
           "answer": "Spirit Island",
           "detail": "",
-          "score": null
+          "score": 38
         },
         {
           "id": "q12-L",
@@ -3112,7 +3574,7 @@
           "clue": "Passengers and crew aboard the SS Atlantica must survive an ocean crossing while hidden traitors sabotage the ship and sea monsters attack.",
           "answer": "Unfathomable",
           "detail": "",
-          "score": null
+          "score": 0
         }
       ]
     }
