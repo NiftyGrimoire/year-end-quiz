@@ -18,7 +18,14 @@ Open http://localhost:4173 in your browser. Click **Open audience view** and mov
 6. Reset show clears the state after confirmation. Browser refresh retains a session.
 
 ## Question bank
-`questions.json` is a snapshot of the 12 questions in the planning document plus the unscored practice round. Existing points are working/proxy scores, not a real survey. Questions 10–12 use null (pending) scores; the host must enter them before revealing a correct answer. Change scores in JSON when finalized. Picture tiles show placeholders until real source photos are added to `images/` and each answer's `image` set to its relative path. Do not publish copyrighted photos without permission.
+`questions.json` is a snapshot of the 12 questions in the planning document plus the unscored practice round. Existing points are working/proxy scores, not a real survey. Questions 10–12 have working scores: Q10 editorial recognition estimates and Q11–12 previously discussed recognition weights. Hosts can override points before revealing. Picture tiles currently reference external photos; use local images only with appropriate permission.
+
+### December 24 answer-bank revision
+- Q2: 55 films with at least US$100m worldwide per The Numbers, checked December 24; logarithmic gross-based weights (0–90).
+- Q3: 50 songs from Songray's December 22 snapshot, minimum 290.1m Spotify streams; linear relative-stream weights (0–90).
+- Q6: 179 anime candidates after checking 2026 seasonal and streaming lists, including Overgeared. Existing AniList member counts are retained and newly identified anime use available current counts; lowest 15% score zero, higher counts log-scaled. Three obscure shorts have provisional zero because comparable popularity counts are unavailable. Anime coverage remains a working list; franchise additions and adult-only eligibility need review.
+- Q10: all 16 scores are new editorial estimates, not a poll. Tile 11 uses a Kraft promotional picture of a TSA-friendly ranch kit in an airport tray (The Independent), and World Cup recognition is required.
+- Q11/Q12: prior per-clue estimates restored, with 7 Wonders scored 69. Incorrect answers still score 100.
 
 ## GitHub Pages
 The project is compatible with GitHub Pages. Push it to a repository and configure Pages to serve the root of the main branch. No server needed. However, **all JSON answer keys will be downloadable by anyone with site access**, and browser-local synchronization only works on the same browser/profile. Keep the site local if surprise questions matter or use a private network server with authentication and a backend for multi-device play. The current public site is https://niftygrimoire.github.io/year-end-quiz/.
