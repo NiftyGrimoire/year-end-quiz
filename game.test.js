@@ -5,7 +5,7 @@ import {initialState,startShow,restoreState,applyAnswer,undo,nextTeam,publicStat
 const {questions}=JSON.parse(fs.readFileSync(new URL("./questions.json",import.meta.url),"utf8").replace(/^\uFEFF/,""));
 test("all 13 questions imported with unique answer IDs and valid scores",()=>{
  assert.equal(questions.length,13);
- assert.equal(questions.reduce((sum,q)=>sum+q.answers.length,0),488);
+ assert.equal(questions.reduce((sum,q)=>sum+q.answers.length,0),565);
  const ids=new Set();
  for(const q of questions){for(const a of q.answers){assert.ok(!ids.has(a.id));ids.add(a.id);assert.ok(a.score===null||validateScore(a.score))}}
 });
@@ -70,4 +70,26 @@ test("question zero is first, and practice points never affect official totals",
  assert.equal(undo(returned),returned);
  const again=applyAnswer(returned,{answerId:"q0-2",text:"Blue",score:74});
  assert.deepEqual(changeQuestion(again,"q1").teams.map(t=>t.total),played.teams.map(t=>t.total));
+});
+
+test("expanded quiz pools, proxies and final rounds are complete",()=>{
+ const q=id=>questions.find(question=>question.id===id);
+ assert.equal(q("q2").answers.length,55);
+ assert.ok(q("q2").answers.every(a=>Number(a.detail)>=100));
+ assert.equal(q("q2").answers[0].score,90);
+ assert.equal(q("q2").answers.at(-1).score,0);
+ assert.equal(q("q3").answers.length,50);
+ assert.equal(q("q3").answers[0].score,90);
+ assert.equal(q("q3").answers.at(-1).score,0);
+ assert.ok(q("q3").answers.every(a=>Number(a.detail.split(" · ").at(-1))>=290.1));
+ assert.equal(q("q6").answers.length,179);
+ assert.ok(q("q6").answers.some(a=>a.answer==="Overgeared"&&a.detail.includes("Tempal")));
+ assert.equal(q("q6").answers.filter(a=>a.score===0).length,27);
+ for(const id of ["q2","q3","q6","q10","q11","q12"]){
+  assert.ok(q(id).answers.every(a=>Number.isInteger(a.score)&&a.score>=0&&a.score<=90));
+  assert.equal(new Set(q(id).answers.map(a=>a.answer.toLowerCase())).size,id==="q11"?4:q(id).answers.length);
+ }
+ assert.deepEqual(q("q11").answers.map(a=>a.score),[10,45,70,35,75,50,80,65,85,90,60,20]);
+ assert.deepEqual(q("q12").answers.map(a=>a.score),[90,90,60,65,68,71,69,71,39,1,38,0]);
+ assert.ok(q("q10").answers.find(a=>a.id==="q10-11").detail.includes("World Cup connection"));
 });
