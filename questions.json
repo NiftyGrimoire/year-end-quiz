@@ -1128,6 +1128,159 @@
       ]
     },
     {
+      "id": "q10",
+      "title": "Picture round: 2026 in memes and headlines",
+      "prompt": "From this board of 16 pictures, identify the 2026 event, headline or viral meme shown in a picture of your choice.",
+      "notes": "Category: Internet culture / Current events. Format: 4 × 4 picture board. Provisional editorial recognition scores (not survey results), based on prominence and difficulty of identifying the event from the image; host can adjust. Incorrect = 100. Tile 11 uses a promotional photo of a TSA-friendly ranch travel kit, not evidence of actual confiscation.",
+      "type": "picture",
+      "answers": [
+        {
+          "id": "q10-1",
+          "tile": "1",
+          "clue": "Baby macaque holding a stuffed orangutan",
+          "answer": "Punch the Monkey",
+          "detail": "Accept Punch or lonely Japanese zoo monkey and its plush companion",
+          "score": 80,
+          "image": "https://rmf24.rmffm.pl/attachments/000MDJYWVLFA61LX-C0.jpg"
+        },
+        {
+          "id": "q10-2",
+          "tile": "2",
+          "clue": "Free climber on the exterior of Taipei 101",
+          "answer": "Alex Honnold climbed Taipei 101 without ropes",
+          "detail": "Accept Taipei 101 climb; not necessarily the climber's name",
+          "score": 70,
+          "image": "https://assets.vpm.org/dims4/default/6eb13d2/2147483647/strip/true/crop/5089x3134%2B0%2B341/resize/880x542%21/quality/90/?url=https%3A%2F%2Fnpr.brightspotcdn.com%2Fdims3%2Fdefault%2Fstrip%2Ffalse%2Fcrop%2F5089x3817+484+0%2Fresize%2F5089x3817%21%2F%3Furl%3Dhttp%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fd5%2Fb5%2Fff8f36d24aea9ebb12a15a70bb5b%2Fap26025092978764.jpg"
+        },
+        {
+          "id": "q10-3",
+          "tile": "3",
+          "clue": "Dog running past cross-country skiers at Olympic finish",
+          "answer": "Nazgul the dog crashed the Winter Olympic ski race",
+          "detail": "Accept dog joined a 2026 Olympic cross-country race",
+          "score": 60,
+          "image": "https://www.nevasport.com/fotos/180226/1085268-Un-perro-lobo-se-cuela-en-una-carrera-olimpica-y-aparece-en-la-foto-finish.jpg"
+        },
+        {
+          "id": "q10-4",
+          "tile": "4",
+          "clue": "Broadcast still of Marc Kennedy's finger near curling stone",
+          "answer": "Canadian curling double-touch controversy",
+          "detail": "Accept Canada–Sweden curling stone-touch controversy; describe it as an allegation, not proved cheating",
+          "score": 65,
+          "image": "https://s.yimg.com/ny/api/res/1.2/effMVYnIjz5hi48OoMQ_PQ--/YXBwaWQ9aGlnaGxhbmRlcjt3PTk2MDtoPTUyOTtjZj13ZWJw/https%3A/media.zenfs.com/en/buzzfeed_articles_778/5c3680d13446eb13c575ada7aa1d4298"
+        },
+        {
+          "id": "q10-5",
+          "tile": "5",
+          "clue": "Duck wearing Mexico soccer jersey and little socks",
+          "answer": "Merlin the duck became Mexico's unofficial World Cup mascot",
+          "detail": "Accept viral Mexico World Cup duck",
+          "score": 25,
+          "image": "https://static.srpcdigital.com/styles/1037xauto/public/2026-06/1623163.jpeg.webp"
+        },
+        {
+          "id": "q10-6",
+          "tile": "6",
+          "clue": "Humanoid runner crossing Beijing half-marathon finish line",
+          "answer": "Robot beat the human half-marathon record",
+          "detail": "Accept humanoid robot half-marathon in China",
+          "score": 45,
+          "image": "https://newsimg.koreatimes.co.kr/2026/04/19/67d8f30b-6059-47ff-b55a-e1367c602f44.jpg"
+        },
+        {
+          "id": "q10-7",
+          "tile": "7",
+          "clue": "Promotional GTA VI screenshot without title art",
+          "answer": "GTA VI finally released",
+          "detail": "Accept the long-awaited release of Grand Theft Auto VI",
+          "score": 90,
+          "image": "https://i.imgur.com/u4k973q.jpeg"
+        },
+        {
+          "id": "q10-8",
+          "tile": "8",
+          "clue": "Original Coachella stage frame of Justin Bieber next to his laptop with an older Bieber video on the large screen",
+          "answer": "Bieberchella: Justin Bieber played and sang along with his old YouTube videos",
+          "detail": "Accept Bieber's viral Coachella laptop set; not merely Justin Bieber",
+          "score": 75,
+          "image": "https://images.ctfassets.net/r65x6q43xsmv/37TwXasBhiYlvYN2UFeeXA/b6624dddc76af585a88e822d541981ac/JustinBieberCoachella-HERO.jpg?f=center&fm=webp&q=75&w=1536"
+        },
+        {
+          "id": "q10-9",
+          "tile": "9",
+          "clue": "Round short-spined raccoon",
+          "answer": "Jimothy the Raccoon",
+          "detail": "Accept Jimothy or viral short-spined Seattle raccoon",
+          "score": 35,
+          "image": "https://cassette.sphdigital.com.sg/image/straitstimes/d40a7082f095a6d4d65442deb23528c766323514a33b5b6d21e9a783ae6466dc"
+        },
+        {
+          "id": "q10-10",
+          "tile": "10",
+          "clue": "Security camera still showing a costumed Spider-Man helping wheelchair user",
+          "answer": "Real-life Spider-Man helped a man cross an Arkansas road",
+          "detail": "Accept costumed hero helping wheelchair user cross street",
+          "score": 30,
+          "image": "https://i.abcnewsfe.com/a/692ce8f6-bb23-4617-aed0-3e09fc797d23/traffic-cam-ht-jef-260724_1784902173740_hpMain_16x9.jpg"
+        },
+        {
+          "id": "q10-11",
+          "tile": "11",
+          "clue": "Ranch dressing travel kit in an airport security screening tray",
+          "answer": "2026 World Cup visitors' ranch dressing craze and TSA advisory",
+          "detail": "Accept 2026 FIFA World Cup or the World Cup fan ranch souvenir trend; contestants must identify the World Cup connection, not just ranch dressing or TSA liquid limits. Image: Kraft promotional tray photo (The Independent).",
+          "score": 40,
+          "image": "https://static.independent.co.uk/2026/06/19/14/45/Kraft-Ranch-World-Cup.png"
+        },
+        {
+          "id": "q10-12",
+          "tile": "12",
+          "clue": "Dancing humanoid robot in chaotic restaurant scene",
+          "answer": "Restaurant staff struggled to stop a dancing robot",
+          "detail": "Accept robot knocked over restaurant items while dancing",
+          "score": 20,
+          "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202603/humanoid-robot-dance-performance-goes-wrong-191056449-1x1.png?VersionId=DEB1QscADMPk3wBKSg8X3L8dbzGf4hpk"
+        },
+        {
+          "id": "q10-13",
+          "tile": "13",
+          "clue": "Sophie Cunningham pointing at rival on basketball court",
+          "answer": "Sophie Cunningham pointing meme",
+          "detail": "Accept WNBA pointing meme or player calling out opponent",
+          "score": 15,
+          "image": "https://images2.minutemediacdn.com/image/upload/c_fill%2Cw_1200%2Car_1%3A1%2Cf_auto%2Cq_auto%2Cg_auto/images/ImagnImages/mmsport/indiana_fever_on_si/01kw4x1qt94v3hrbf8hs.jpg"
+        },
+        {
+          "id": "q10-14",
+          "tile": "14",
+          "clue": "Bad Bunny performing on the Super Bowl halftime stage",
+          "answer": "Bad Bunny's Super Bowl halftime performance",
+          "detail": "Accept Bad Bunny at Super Bowl LX",
+          "score": 85,
+          "image": "https://www.thenationalnews.com/resizer/v2/DJZHQINLVFH4DNY4BMFCZDR3BY.jpg?auth=ead7b6e6deb25f963dec420afc8871648f7d7aa53ab8cda01412e831bf41f52f"
+        },
+        {
+          "id": "q10-15",
+          "tile": "15",
+          "clue": "Madison Square Garden 'Just Married' marquee, with recognizable contextual cues",
+          "answer": "Taylor Swift and Travis Kelce's wedding",
+          "detail": "Accept Swift and Kelce got married; no need for venue",
+          "score": 90,
+          "image": "https://images.ctfassets.net/pjshm78m9jt4/headerImage-9b30d0be-db32-4045-a1e3-a1099b671408/5b4934eab17a53e5a7fe2b6a5be01fe6/headerImage-9b30d0be-db32-4045-a1e3-a1099b671408?fit=fill&fm=jpg&h=900&q=80&w=1600"
+        },
+        {
+          "id": "q10-16",
+          "tile": "16",
+          "clue": "Full side-profile late-summer photograph of Bear 89 Backpack",
+          "answer": "Backpack wins Alaska's 2026 Fat Bear Week",
+          "detail": "Accept Fat Bear Week or winner of the annual fat bear contest; Backpack's name is not required",
+          "score": 10,
+          "image": "https://www.nps.gov/katm/images/89-Backpack-Fat_9.png?autorotate=false&format=webp&maxheight=1300&maxwidth=1300"
+        }
+      ]
+    },
+    {
       "id": "q4",
       "title": "Winter Olympic disciplines",
       "prompt": "Name one of the 16 sporting disciplines contested at the 2026 Winter Olympics in Milano Cortina.",
@@ -1437,6 +1590,117 @@
           "detail": "9/10 · 85,007",
           "score": 0
         }
+      ]
+    },
+    {
+      "id": "q11",
+      "title": "Classification: When in 2026?",
+      "prompt": "Choose one of the listed events and identify which three-month period of 2026 it took place in: January–March, April–June, July–September, or October–December.",
+      "notes": "Category: General current events. 12-item classification board. Previously discussed provisional recognition scores (10–90); incorrect = 100. Correct quarter required.",
+      "type": "classification",
+      "answers": [
+        {
+          "id": "q11-A",
+          "tile": "A",
+          "clue": "Nancy Grace Roman Space Telescope launched",
+          "answer": "Jul–Sep",
+          "detail": "Aug 30",
+          "score": 10
+        },
+        {
+          "id": "q11-B",
+          "tile": "B",
+          "clue": "Venezuela won the World Baseball Classic",
+          "answer": "Jan–Mar",
+          "detail": "Mar 17",
+          "score": 45
+        },
+        {
+          "id": "q11-C",
+          "tile": "C",
+          "clue": "Eurovision Song Contest grand final in Vienna",
+          "answer": "Apr–Jun",
+          "detail": "May 16",
+          "score": 70
+        },
+        {
+          "id": "q11-D",
+          "tile": "D",
+          "clue": "COP31 climate conference opened in Antalya",
+          "answer": "Oct–Dec",
+          "detail": "Nov 9",
+          "score": 35
+        },
+        {
+          "id": "q11-E",
+          "tile": "E",
+          "clue": "98th Academy Awards ceremony",
+          "answer": "Jan–Mar",
+          "detail": "Mar 15",
+          "score": 75
+        },
+        {
+          "id": "q11-F",
+          "tile": "F",
+          "clue": "Total solar eclipse crossed Greenland, Iceland and Spain",
+          "answer": "Jul–Sep",
+          "detail": "Aug 12",
+          "score": 50
+        },
+        {
+          "id": "q11-G",
+          "tile": "G",
+          "clue": "2026 FIFA World Cup opening match",
+          "answer": "Apr–Jun",
+          "detail": "Jun 11",
+          "score": 80
+        },
+        {
+          "id": "q11-H",
+          "tile": "H",
+          "clue": "2026 Nobel Prize announcements began",
+          "answer": "Oct–Dec",
+          "detail": "Oct 5",
+          "score": 65
+        },
+        {
+          "id": "q11-I",
+          "tile": "I",
+          "clue": "Milan Cortina Winter Olympics opening ceremony",
+          "answer": "Jan–Mar",
+          "detail": "Feb 6",
+          "score": 85
+        },
+        {
+          "id": "q11-J",
+          "tile": "J",
+          "clue": "USA celebrated 250 years since the Declaration of Independence",
+          "answer": "Jul–Sep",
+          "detail": "Jul 4",
+          "score": 90
+        },
+        {
+          "id": "q11-K",
+          "tile": "K",
+          "clue": "The Met Gala with the Fashion is Art dress code",
+          "answer": "Apr–Jun",
+          "detail": "May 4",
+          "score": 60
+        },
+        {
+          "id": "q11-L",
+          "tile": "L",
+          "clue": "Gukesh–Sindarov World Chess Championship match began",
+          "answer": "Oct–Dec",
+          "detail": "Nov 22 opening; Nov 24 first game",
+          "score": 20
+        }
+      ],
+      "choices": [
+        "Jan–Mar",
+        "Apr–Jun",
+        "Jul–Sep",
+        "Oct–Dec"
       ]
     },
     {
@@ -2742,6 +3006,111 @@
       ]
     },
     {
+      "id": "q12",
+      "title": "Clues and answers: Name the board game",
+      "prompt": "Choose one description and name the board game it describes.",
+      "notes": "Category: Board games. Previously discussed BGG-based recognition proxy scores (0–90), with 7 Wonders = 69. This is a personal-interest round, not restricted to 2026. Incorrect = 100.",
+      "type": "clues",
+      "answers": [
+        {
+          "id": "q12-A",
+          "tile": "A",
+          "clue": "Players buy properties, charge rent, and improve complete colour groups with houses and hotels.",
+          "answer": "Monopoly",
+          "detail": "",
+          "score": 90
+        },
+        {
+          "id": "q12-B",
+          "tile": "B",
+          "clue": "Trade sheep, wheat, wood, brick and ore to build roads, settlements and cities on a modular island.",
+          "answer": "Catan (The Settlers of Catan)",
+          "detail": "",
+          "score": 90
+        },
+        {
+          "id": "q12-C",
+          "tile": "C",
+          "clue": "Collect coloured train cards to claim railway routes and connect cities listed on secret destination tickets.",
+          "answer": "Ticket to Ride",
+          "detail": "",
+          "score": 60
+        },
+        {
+          "id": "q12-D",
+          "tile": "D",
+          "clue": "Two rival spymasters give one-word clues and a number to guide teammates toward their agents while avoiding an assassin.",
+          "answer": "Codenames",
+          "detail": "",
+          "score": 65
+        },
+        {
+          "id": "q12-E",
+          "tile": "E",
+          "clue": "Draft coloured ceramic tiles from shared displays to create a patterned wall, avoiding penalties for unused tiles.",
+          "answer": "Azul",
+          "detail": "",
+          "score": 68
+        },
+        {
+          "id": "q12-F",
+          "tile": "F",
+          "clue": "Build a wildlife reserve by attracting birds to three habitats, collecting food and laying eggs.",
+          "answer": "Wingspan",
+          "detail": "",
+          "score": 71
+        },
+        {
+          "id": "q12-G",
+          "tile": "G",
+          "clue": "Over three ages, draft cards from a hand passed around the table to develop an ancient city, balancing commerce, science and military strength.",
+          "answer": "7 Wonders",
+          "detail": "",
+          "score": 69
+        },
+        {
+          "id": "q12-H",
+          "tile": "H",
+          "clue": "Rival corporations construct projects to raise a planet's temperature and oxygen level and increase its ocean coverage.",
+          "answer": "Terraforming Mars",
+          "detail": "",
+          "score": 71
+        },
+        {
+          "id": "q12-I",
+          "tile": "I",
+          "clue": "Cats, birds of prey, woodland rebels and a lone adventurer compete for control of a forest using different rules.",
+          "answer": "Root",
+          "detail": "",
+          "score": 39
+        },
+        {
+          "id": "q12-J",
+          "tile": "J",
+          "clue": "Players assemble armies of miniature figures from different worlds and battle across a custom-built landscape of interlocking hexagonal terrain.",
+          "answer": "Heroscape",
+          "detail": "",
+          "score": 1
+        },
+        {
+          "id": "q12-K",
+          "tile": "K",
+          "clue": "Players embody powerful nature spirits, using unique abilities to protect an island and its inhabitants from colonizers.",
+          "answer": "Spirit Island",
+          "detail": "",
+          "score": 38
+        },
+        {
+          "id": "q12-L",
+          "tile": "L",
+          "clue": "Passengers and crew aboard the SS Atlantica must survive an ocean crossing while hidden traitors sabotage the ship and sea monsters attack.",
+          "answer": "Unfathomable",
+          "detail": "",
+          "score": 0
+        }
+      ]
+    },
+    {
       "id": "q8",
       "title": "Astronauts who have travelled to the Moon",
       "prompt": "With Artemis II returning humans to the vicinity of the Moon in 2026, name any person who has travelled to or around the Moon as of December 22, 2026.",
@@ -3205,375 +3574,6 @@
           "id": "q9-47",
           "answer": "Southern Pampas cat",
           "detail": "Leopardus pajeros",
-          "score": 0
-        }
-      ]
-    },
-    {
-      "id": "q10",
-      "title": "Picture round: 2026 in memes and headlines",
-      "prompt": "From this board of 16 pictures, identify the 2026 event, headline or viral meme shown in a picture of your choice.",
-      "notes": "Category: Internet culture / Current events. Format: 4 × 4 picture board. Provisional editorial recognition scores (not survey results), based on prominence and difficulty of identifying the event from the image; host can adjust. Incorrect = 100. Tile 11 uses a promotional photo of a TSA-friendly ranch travel kit, not evidence of actual confiscation.",
-      "type": "picture",
-      "answers": [
-        {
-          "id": "q10-1",
-          "tile": "1",
-          "clue": "Baby macaque holding a stuffed orangutan",
-          "answer": "Punch the Monkey",
-          "detail": "Accept Punch or lonely Japanese zoo monkey and its plush companion",
-          "score": 80,
-          "image": "https://rmf24.rmffm.pl/attachments/000MDJYWVLFA61LX-C0.jpg"
-        },
-        {
-          "id": "q10-2",
-          "tile": "2",
-          "clue": "Free climber on the exterior of Taipei 101",
-          "answer": "Alex Honnold climbed Taipei 101 without ropes",
-          "detail": "Accept Taipei 101 climb; not necessarily the climber's name",
-          "score": 70,
-          "image": "https://assets.vpm.org/dims4/default/6eb13d2/2147483647/strip/true/crop/5089x3134%2B0%2B341/resize/880x542%21/quality/90/?url=https%3A%2F%2Fnpr.brightspotcdn.com%2Fdims3%2Fdefault%2Fstrip%2Ffalse%2Fcrop%2F5089x3817+484+0%2Fresize%2F5089x3817%21%2F%3Furl%3Dhttp%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fd5%2Fb5%2Fff8f36d24aea9ebb12a15a70bb5b%2Fap26025092978764.jpg"
-        },
-        {
-          "id": "q10-3",
-          "tile": "3",
-          "clue": "Dog running past cross-country skiers at Olympic finish",
-          "answer": "Nazgul the dog crashed the Winter Olympic ski race",
-          "detail": "Accept dog joined a 2026 Olympic cross-country race",
-          "score": 60,
-          "image": "https://www.nevasport.com/fotos/180226/1085268-Un-perro-lobo-se-cuela-en-una-carrera-olimpica-y-aparece-en-la-foto-finish.jpg"
-        },
-        {
-          "id": "q10-4",
-          "tile": "4",
-          "clue": "Broadcast still of Marc Kennedy's finger near curling stone",
-          "answer": "Canadian curling double-touch controversy",
-          "detail": "Accept Canada–Sweden curling stone-touch controversy; describe it as an allegation, not proved cheating",
-          "score": 65,
-          "image": "https://s.yimg.com/ny/api/res/1.2/effMVYnIjz5hi48OoMQ_PQ--/YXBwaWQ9aGlnaGxhbmRlcjt3PTk2MDtoPTUyOTtjZj13ZWJw/https%3A/media.zenfs.com/en/buzzfeed_articles_778/5c3680d13446eb13c575ada7aa1d4298"
-        },
-        {
-          "id": "q10-5",
-          "tile": "5",
-          "clue": "Duck wearing Mexico soccer jersey and little socks",
-          "answer": "Merlin the duck became Mexico's unofficial World Cup mascot",
-          "detail": "Accept viral Mexico World Cup duck",
-          "score": 25,
-          "image": "https://static.srpcdigital.com/styles/1037xauto/public/2026-06/1623163.jpeg.webp"
-        },
-        {
-          "id": "q10-6",
-          "tile": "6",
-          "clue": "Humanoid runner crossing Beijing half-marathon finish line",
-          "answer": "Robot beat the human half-marathon record",
-          "detail": "Accept humanoid robot half-marathon in China",
-          "score": 45,
-          "image": "https://newsimg.koreatimes.co.kr/2026/04/19/67d8f30b-6059-47ff-b55a-e1367c602f44.jpg"
-        },
-        {
-          "id": "q10-7",
-          "tile": "7",
-          "clue": "Promotional GTA VI screenshot without title art",
-          "answer": "GTA VI finally released",
-          "detail": "Accept the long-awaited release of Grand Theft Auto VI",
-          "score": 90,
-          "image": "https://i.imgur.com/u4k973q.jpeg"
-        },
-        {
-          "id": "q10-8",
-          "tile": "8",
-          "clue": "Original Coachella stage frame of Justin Bieber next to his laptop with an older Bieber video on the large screen",
-          "answer": "Bieberchella: Justin Bieber played and sang along with his old YouTube videos",
-          "detail": "Accept Bieber's viral Coachella laptop set; not merely Justin Bieber",
-          "score": 75,
-          "image": "https://images.ctfassets.net/r65x6q43xsmv/37TwXasBhiYlvYN2UFeeXA/b6624dddc76af585a88e822d541981ac/JustinBieberCoachella-HERO.jpg?f=center&fm=webp&q=75&w=1536"
-        },
-        {
-          "id": "q10-9",
-          "tile": "9",
-          "clue": "Round short-spined raccoon",
-          "answer": "Jimothy the Raccoon",
-          "detail": "Accept Jimothy or viral short-spined Seattle raccoon",
-          "score": 35,
-          "image": "https://cassette.sphdigital.com.sg/image/straitstimes/d40a7082f095a6d4d65442deb23528c766323514a33b5b6d21e9a783ae6466dc"
-        },
-        {
-          "id": "q10-10",
-          "tile": "10",
-          "clue": "Security camera still showing a costumed Spider-Man helping wheelchair user",
-          "answer": "Real-life Spider-Man helped a man cross an Arkansas road",
-          "detail": "Accept costumed hero helping wheelchair user cross street",
-          "score": 30,
-          "image": "https://i.abcnewsfe.com/a/692ce8f6-bb23-4617-aed0-3e09fc797d23/traffic-cam-ht-jef-260724_1784902173740_hpMain_16x9.jpg"
-        },
-        {
-          "id": "q10-11",
-          "tile": "11",
-          "clue": "Ranch dressing travel kit in an airport security screening tray",
-          "answer": "2026 World Cup visitors' ranch dressing craze and TSA advisory",
-          "detail": "Accept 2026 FIFA World Cup or the World Cup fan ranch souvenir trend; contestants must identify the World Cup connection, not just ranch dressing or TSA liquid limits. Image: Kraft promotional tray photo (The Independent).",
-          "score": 40,
-          "image": "https://static.independent.co.uk/2026/06/19/14/45/Kraft-Ranch-World-Cup.png"
-        },
-        {
-          "id": "q10-12",
-          "tile": "12",
-          "clue": "Dancing humanoid robot in chaotic restaurant scene",
-          "answer": "Restaurant staff struggled to stop a dancing robot",
-          "detail": "Accept robot knocked over restaurant items while dancing",
-          "score": 20,
-          "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202603/humanoid-robot-dance-performance-goes-wrong-191056449-1x1.png?VersionId=DEB1QscADMPk3wBKSg8X3L8dbzGf4hpk"
-        },
-        {
-          "id": "q10-13",
-          "tile": "13",
-          "clue": "Sophie Cunningham pointing at rival on basketball court",
-          "answer": "Sophie Cunningham pointing meme",
-          "detail": "Accept WNBA pointing meme or player calling out opponent",
-          "score": 15,
-          "image": "https://images2.minutemediacdn.com/image/upload/c_fill%2Cw_1200%2Car_1%3A1%2Cf_auto%2Cq_auto%2Cg_auto/images/ImagnImages/mmsport/indiana_fever_on_si/01kw4x1qt94v3hrbf8hs.jpg"
-        },
-        {
-          "id": "q10-14",
-          "tile": "14",
-          "clue": "Bad Bunny performing on the Super Bowl halftime stage",
-          "answer": "Bad Bunny's Super Bowl halftime performance",
-          "detail": "Accept Bad Bunny at Super Bowl LX",
-          "score": 85,
-          "image": "https://www.thenationalnews.com/resizer/v2/DJZHQINLVFH4DNY4BMFCZDR3BY.jpg?auth=ead7b6e6deb25f963dec420afc8871648f7d7aa53ab8cda01412e831bf41f52f"
-        },
-        {
-          "id": "q10-15",
-          "tile": "15",
-          "clue": "Madison Square Garden 'Just Married' marquee, with recognizable contextual cues",
-          "answer": "Taylor Swift and Travis Kelce's wedding",
-          "detail": "Accept Swift and Kelce got married; no need for venue",
-          "score": 90,
-          "image": "https://images.ctfassets.net/pjshm78m9jt4/headerImage-9b30d0be-db32-4045-a1e3-a1099b671408/5b4934eab17a53e5a7fe2b6a5be01fe6/headerImage-9b30d0be-db32-4045-a1e3-a1099b671408?fit=fill&fm=jpg&h=900&q=80&w=1600"
-        },
-        {
-          "id": "q10-16",
-          "tile": "16",
-          "clue": "Full side-profile late-summer photograph of Bear 89 Backpack",
-          "answer": "Backpack wins Alaska's 2026 Fat Bear Week",
-          "detail": "Accept Fat Bear Week or winner of the annual fat bear contest; Backpack's name is not required",
-          "score": 10,
-          "image": "https://www.nps.gov/katm/images/89-Backpack-Fat_9.png?autorotate=false&format=webp&maxheight=1300&maxwidth=1300"
-        }
-      ]
-    },
-    {
-      "id": "q11",
-      "title": "Classification: When in 2026?",
-      "prompt": "Choose one of the listed events and identify which three-month period of 2026 it took place in: January–March, April–June, July–September, or October–December.",
-      "notes": "Category: General current events. 12-item classification board. Previously discussed provisional recognition scores (10–90); incorrect = 100. Correct quarter required.",
-      "type": "classification",
-      "answers": [
-        {
-          "id": "q11-A",
-          "tile": "A",
-          "clue": "Nancy Grace Roman Space Telescope launched",
-          "answer": "Jul–Sep",
-          "detail": "Aug 30",
-          "score": 10
-        },
-        {
-          "id": "q11-B",
-          "tile": "B",
-          "clue": "Venezuela won the World Baseball Classic",
-          "answer": "Jan–Mar",
-          "detail": "Mar 17",
-          "score": 45
-        },
-        {
-          "id": "q11-C",
-          "tile": "C",
-          "clue": "Eurovision Song Contest grand final in Vienna",
-          "answer": "Apr–Jun",
-          "detail": "May 16",
-          "score": 70
-        },
-        {
-          "id": "q11-D",
-          "tile": "D",
-          "clue": "COP31 climate conference opened in Antalya",
-          "answer": "Oct–Dec",
-          "detail": "Nov 9",
-          "score": 35
-        },
-        {
-          "id": "q11-E",
-          "tile": "E",
-          "clue": "98th Academy Awards ceremony",
-          "answer": "Jan–Mar",
-          "detail": "Mar 15",
-          "score": 75
-        },
-        {
-          "id": "q11-F",
-          "tile": "F",
-          "clue": "Total solar eclipse crossed Greenland, Iceland and Spain",
-          "answer": "Jul–Sep",
-          "detail": "Aug 12",
-          "score": 50
-        },
-        {
-          "id": "q11-G",
-          "tile": "G",
-          "clue": "2026 FIFA World Cup opening match",
-          "answer": "Apr–Jun",
-          "detail": "Jun 11",
-          "score": 80
-        },
-        {
-          "id": "q11-H",
-          "tile": "H",
-          "clue": "2026 Nobel Prize announcements began",
-          "answer": "Oct–Dec",
-          "detail": "Oct 5",
-          "score": 65
-        },
-        {
-          "id": "q11-I",
-          "tile": "I",
-          "clue": "Milan Cortina Winter Olympics opening ceremony",
-          "answer": "Jan–Mar",
-          "detail": "Feb 6",
-          "score": 85
-        },
-        {
-          "id": "q11-J",
-          "tile": "J",
-          "clue": "USA celebrated 250 years since the Declaration of Independence",
-          "answer": "Jul–Sep",
-          "detail": "Jul 4",
-          "score": 90
-        },
-        {
-          "id": "q11-K",
-          "tile": "K",
-          "clue": "The Met Gala with the Fashion is Art dress code",
-          "answer": "Apr–Jun",
-          "detail": "May 4",
-          "score": 60
-        },
-        {
-          "id": "q11-L",
-          "tile": "L",
-          "clue": "Gukesh–Sindarov World Chess Championship match began",
-          "answer": "Oct–Dec",
-          "detail": "Nov 22 opening; Nov 24 first game",
-          "score": 20
-        }
-      ],
-      "choices": [
-        "Jan–Mar",
-        "Apr–Jun",
-        "Jul–Sep",
-        "Oct–Dec"
-      ]
-    },
-    {
-      "id": "q12",
-      "title": "Clues and answers: Name the board game",
-      "prompt": "Choose one description and name the board game it describes.",
-      "notes": "Category: Board games. Previously discussed BGG-based recognition proxy scores (0–90), with 7 Wonders = 69. This is a personal-interest round, not restricted to 2026. Incorrect = 100.",
-      "type": "clues",
-      "answers": [
-        {
-          "id": "q12-A",
-          "tile": "A",
-          "clue": "Players buy properties, charge rent, and improve complete colour groups with houses and hotels.",
-          "answer": "Monopoly",
-          "detail": "",
-          "score": 90
-        },
-        {
-          "id": "q12-B",
-          "tile": "B",
-          "clue": "Trade sheep, wheat, wood, brick and ore to build roads, settlements and cities on a modular island.",
-          "answer": "Catan (The Settlers of Catan)",
-          "detail": "",
-          "score": 90
-        },
-        {
-          "id": "q12-C",
-          "tile": "C",
-          "clue": "Collect coloured train cards to claim railway routes and connect cities listed on secret destination tickets.",
-          "answer": "Ticket to Ride",
-          "detail": "",
-          "score": 60
-        },
-        {
-          "id": "q12-D",
-          "tile": "D",
-          "clue": "Two rival spymasters give one-word clues and a number to guide teammates toward their agents while avoiding an assassin.",
-          "answer": "Codenames",
-          "detail": "",
-          "score": 65
-        },
-        {
-          "id": "q12-E",
-          "tile": "E",
-          "clue": "Draft coloured ceramic tiles from shared displays to create a patterned wall, avoiding penalties for unused tiles.",
-          "answer": "Azul",
-          "detail": "",
-          "score": 68
-        },
-        {
-          "id": "q12-F",
-          "tile": "F",
-          "clue": "Build a wildlife reserve by attracting birds to three habitats, collecting food and laying eggs.",
-          "answer": "Wingspan",
-          "detail": "",
-          "score": 71
-        },
-        {
-          "id": "q12-G",
-          "tile": "G",
-          "clue": "Over three ages, draft cards from a hand passed around the table to develop an ancient city, balancing commerce, science and military strength.",
-          "answer": "7 Wonders",
-          "detail": "",
-          "score": 69
-        },
-        {
-          "id": "q12-H",
-          "tile": "H",
-          "clue": "Rival corporations construct projects to raise a planet's temperature and oxygen level and increase its ocean coverage.",
-          "answer": "Terraforming Mars",
-          "detail": "",
-          "score": 71
-        },
-        {
-          "id": "q12-I",
-          "tile": "I",
-          "clue": "Cats, birds of prey, woodland rebels and a lone adventurer compete for control of a forest using different rules.",
-          "answer": "Root",
-          "detail": "",
-          "score": 39
-        },
-        {
-          "id": "q12-J",
-          "tile": "J",
-          "clue": "Players assemble armies of miniature figures from different worlds and battle across a custom-built landscape of interlocking hexagonal terrain.",
-          "answer": "Heroscape",
-          "detail": "",
-          "score": 1
-        },
-        {
-          "id": "q12-K",
-          "tile": "K",
-          "clue": "Players embody powerful nature spirits, using unique abilities to protect an island and its inhabitants from colonizers.",
-          "answer": "Spirit Island",
-          "detail": "",
-          "score": 38
-        },
-        {
-          "id": "q12-L",
-          "tile": "L",
-          "clue": "Passengers and crew aboard the SS Atlantica must survive an ocean crossing while hidden traitors sabotage the ship and sea monsters attack.",
-          "answer": "Unfathomable",
-          "detail": "",
           "score": 0
         }
       ]
