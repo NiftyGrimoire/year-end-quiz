@@ -18,7 +18,7 @@ Open http://localhost:4173 in your browser. Click **Open audience view** and mov
 6. Reset show clears the state after confirmation. Browser refresh retains a session.
 
 ## Question bank
-`questions.json` is a snapshot of the 12 questions in the planning document plus the unscored practice round. Existing points are working/proxy scores, not a real survey. The interactive rounds (stable IDs q10, q11, q12) appear at live positions 4, 7, and 10, with editorial or previously discussed recognition weights. The Q-number references below refer to stable question IDs, not their display positions. Hosts can override points before revealing. Picture tiles currently reference external photos; use local images only with appropriate permission.
+`questions.json` is a snapshot of the 13 competitive questions plus the unscored practice round. Existing points are working/proxy scores, not a real survey. The interactive rounds (stable IDs q10, q11, q12) appear at live positions 4, 7, and 10 (plus q13 at position 12), with editorial or previously discussed recognition weights. The Q-number references below refer to stable question IDs, not their display positions. Hosts can override points before revealing. Picture tiles currently reference external photos; use local images only with appropriate permission.
 
 ### December 24 answer-bank revision
 - Q2: 55 films with at least US$100m worldwide per The Numbers, checked December 24; logarithmic gross-based weights (0–90).
@@ -27,6 +27,7 @@ Open http://localhost:4173 in your browser. Click **Open audience view** and mov
 - Q5: 143 titles with a dated 2026 IGN review, including games rated below 9/10 and separately reviewed expansions/remakes. Sources: [Gamerable](https://gamerable.com/outlets/ign), [whatoplay](https://whatoplay.com/critics/ign/), [MobyGames](https://www.mobygames.com/critic/2/ign/), [La Critic](https://www.lacritic.com/critic/ign), and the [IGN Game Reviews podcast index](https://popdex.fm/publishers/youtube-at-ign/shows/ign-game-reviews-67). The archive is not exhaustive; host may accept a manually verified 2026 review and set a provisional quiz score. Old points are retained; new points are editorial recognition estimates, not IGN ratings.
 - Q6: 179 anime candidates after checking 2026 seasonal and streaming lists, including Overgeared. Existing AniList member counts are retained and newly identified anime use available current counts; lowest 15% score zero, higher counts log-scaled. Three obscure shorts have provisional zero because comparable popularity counts are unavailable. Anime coverage remains a working list; franchise additions and adult-only eligibility need review.
 - Q10: all 16 scores are new editorial estimates, not a poll. Tile 11 uses a Kraft promotional picture of a TSA-friendly ranch kit in an airport tray (The Independent), and World Cup recognition is required.
+- Q13: Possible answers board on 2026 AI-assisted math and physics results. Eight valid choices with editorial recognition scores; six decoys automatically score 100. Proposed, formally verified Millennium solutions count without implying official prize acceptance. See question notes for sources.
 - Q11/Q12: prior per-clue estimates restored, with 7 Wonders scored 69. Incorrect answers still score 100.
 
 ## GitHub Pages

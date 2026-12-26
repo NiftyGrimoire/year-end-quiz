@@ -1,11 +1,11 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
-import {initialState,startShow,restoreState,applyAnswer,undo,nextTeam,publicState,changeQuestion,validateScore,customAnswerId} from "./game.js";
+import {initialState,startShow,restoreState,applyAnswer,undo,nextTeam,publicState,changeQuestion,validateScore,customAnswerId,possibleSubmission} from "./game.js";
 const {questions}=JSON.parse(fs.readFileSync(new URL("./questions.json",import.meta.url),"utf8").replace(/^\uFEFF/,""));
-test("all 13 questions imported with unique answer IDs and valid scores",()=>{
- assert.equal(questions.length,13);
- assert.equal(questions.reduce((sum,q)=>sum+q.answers.length,0),725);
+test("all 14 questions imported with unique answer IDs and valid scores",()=>{
+ assert.equal(questions.length,14);
+ assert.equal(questions.reduce((sum,q)=>sum+q.answers.length,0),739);
  const ids=new Set();
  for(const q of questions){for(const a of q.answers){assert.ok(!ids.has(a.id));ids.add(a.id);assert.ok(a.score===null||validateScore(a.score))}}
 });
@@ -102,7 +102,7 @@ test("interactive rounds are spread out and Olympic events cover all disciplines
  assert.equal(new Set(q.answers.map(a=>a.detail.split(" · ")[0])).size,16);
  assert.equal(q.answers.filter(a=>a.answer.startsWith("Snowboarding — ")).length,6);
  assert.ok(q.answers.every(a=>Number.isInteger(a.score)&&a.score>=0&&a.score<=90));
- assert.deepEqual(questions.map((q,i)=>q.type!=="open"?i:null).filter(i=>i!==null),[4,7,10]);
+ assert.deepEqual(questions.map((q,i)=>q.type!=="open"?i:null).filter(i=>i!==null),[4,7,10,12]);
 });
 
 
@@ -120,4 +120,16 @@ test("IGN accepts all verified review scores and supports deduplicated host over
  let s=startShow(changeQuestion(initialState(questions),"q5"));
  s=applyAnswer(s,{answerId:id,text:"Unlisted verified game",score:0});
  assert.throws(()=>applyAnswer(nextTeam(s),{answerId:id,text:"Unlisted Verified Game!",score:0}),/already been used/);
+});
+
+
+test("possible answers conceal validity and force incorrect choices to 100",()=>{
+ const q=questions.find(x=>x.id==="q13");assert.equal(q.type,"possible");assert.equal(q.answers.filter(a=>a.correct).length,8);assert.equal(q.answers.filter(a=>!a.correct).length,6);
+ assert.ok(q.answers.every(a=>a.correct?a.score>=0&&a.score<=90:a.score===100));
+ const s=startShow(changeQuestion(initialState(questions),q.id));const view=publicState(s,q);
+ assert.equal(view.question.tiles.length,14);assert.equal(view.question.answers.length,0);assert.ok(view.question.tiles.every(a=>!("correct" in a)&&!("score" in a)&&!("detail" in a)));
+ const wrong=q.answers.find(a=>!a.correct);const right=q.answers.find(a=>a.correct);
+ const result=applyAnswer(s,possibleSubmission(q,wrong,0));assert.equal(result.last.correct,false);assert.equal(result.last.score,100);assert.equal(publicState(result,q).last.detail,wrong.detail);
+ const next=applyAnswer(nextTeam(result),possibleSubmission(q,right,right.score));assert.equal(next.last.correct,true);assert.equal(next.last.score,right.score);assert.equal(publicState({...next,all:true},q).question.answers.length,14);
+ assert.throws(()=>possibleSubmission(q,null,0));assert.throws(()=>applyAnswer(nextTeam(result),possibleSubmission(q,wrong,5)),/already been used/);
 });

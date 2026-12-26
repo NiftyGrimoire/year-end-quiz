@@ -4249,6 +4249,141 @@
       ]
     },
     {
+      "id": "q13",
+      "title": "AI breakthroughs in math and science",
+      "prompt": "Choose one problem for which researchers announced an AI-assisted proof, disproof or solution in 2026. Some options are decoys; partial results do not count as solving the named problem.",
+      "notes": "Category: Science & mathematics. 8 valid choices, 6 decoys. Correct options have editorial recognition estimates (0–90); decoys score 100. Includes formally verified proposed solutions under evaluation, not claims of awarded Millennium Prizes. Cutoff: December 26, 2026. Sources: https://www.claymath.org/news/millennium-prize-problems-update-2/ ; https://openai.com/index/navier-stokes-solution/ ; https://openai.com/index/model-disproves-discrete-geometry-conjecture/ ; https://www.quantamagazine.org/updates/transformation/openai-releases-three-landmark-results-in-math-physics-and-computer-science/ ; https://www.anthropic.com/research/claude-black-hole-physics ; https://mathworld.wolfram.com/MillenniumPrizeProblems.html",
+      "type": "possible",
+      "answers": [
+        {
+          "id": "q13-A",
+          "tile": "A",
+          "clue": "P versus NP",
+          "answer": "P versus NP",
+          "correct": false,
+          "score": 100,
+          "detail": "Still unsolved; no full solution to the Millennium problem had been established by December 26."
+        },
+        {
+          "id": "q13-B",
+          "tile": "B",
+          "clue": "Navier–Stokes existence and smoothness",
+          "answer": "Navier–Stokes existence and smoothness",
+          "correct": true,
+          "score": 85,
+          "detail": "September 8: OpenAI announced a finite-time singularity proof, with Lean verification. Clay is evaluating the result."
+        },
+        {
+          "id": "q13-C",
+          "tile": "C",
+          "clue": "Hawking–Page transition in a quantum-gravity model",
+          "answer": "Hawking–Page transition in a quantum-gravity model",
+          "correct": true,
+          "score": 12,
+          "detail": "November 17: Anthropic reported an AI calculation showing an abrupt phase transition in a particular quantum regime."
+        },
+        {
+          "id": "q13-D",
+          "tile": "D",
+          "clue": "Poincaré conjecture",
+          "answer": "Poincaré conjecture",
+          "correct": false,
+          "score": 100,
+          "detail": "Grigori Perelman solved it in the early 2000s, long before 2026."
+        },
+        {
+          "id": "q13-E",
+          "tile": "E",
+          "clue": "Erdős's planar unit-distance conjecture",
+          "answer": "Erdős's planar unit-distance conjecture",
+          "correct": true,
+          "score": 30,
+          "detail": "May 20: OpenAI disproved the conjectured near-linear upper bound; external mathematicians checked the proof. The exact optimum remains unknown."
+        },
+        {
+          "id": "q13-F",
+          "tile": "F",
+          "clue": "Collatz conjecture",
+          "answer": "Collatz conjecture",
+          "correct": false,
+          "score": 100,
+          "detail": "No credible complete verified proof was established by the cutoff; partial progress is not enough."
+        },
+        {
+          "id": "q13-G",
+          "tile": "G",
+          "clue": "Birch and Swinnerton-Dyer conjecture",
+          "answer": "Birch and Swinnerton-Dyer conjecture",
+          "correct": true,
+          "score": 55,
+          "detail": "December 19: OpenAI announced a proposed solution with formal verification; the Clay Mathematics Institute is evaluating it."
+        },
+        {
+          "id": "q13-H",
+          "tile": "H",
+          "clue": "Yang–Mills existence and mass gap",
+          "answer": "Yang–Mills existence and mass gap",
+          "correct": false,
+          "score": 100,
+          "detail": "AI-assisted progress on existence did not establish the full mass-gap problem."
+        },
+        {
+          "id": "q13-I",
+          "tile": "I",
+          "clue": "Local smoothing conjecture for wave equations",
+          "answer": "Local smoothing conjecture for wave equations",
+          "correct": true,
+          "score": 4,
+          "detail": "October 26: OpenAI announced a proof in all dimensions, accompanied by Lean verification."
+        },
+        {
+          "id": "q13-J",
+          "tile": "J",
+          "clue": "Fermat's last theorem",
+          "answer": "Fermat's last theorem",
+          "correct": false,
+          "score": 100,
+          "detail": "Andrew Wiles, with Richard Taylor on the final correction, completed the proof in the 1990s."
+        },
+        {
+          "id": "q13-K",
+          "tile": "K",
+          "clue": "Riemann hypothesis",
+          "answer": "Riemann hypothesis",
+          "correct": true,
+          "score": 90,
+          "detail": "November 20: Anthropic mathematician Levent Alpöge announced a Claude-assisted, formally verified proof. Clay is evaluating it."
+        },
+        {
+          "id": "q13-L",
+          "tile": "L",
+          "clue": "Exact bound in the simplest modular bootstrap for black holes",
+          "answer": "Exact bound in the simplest modular bootstrap for black holes",
+          "correct": true,
+          "score": 0,
+          "detail": "November 17: Anthropic reported a proof of an optimal bound in a simplified quantum-gravity model."
+        },
+        {
+          "id": "q13-M",
+          "tile": "M",
+          "clue": "Hodge conjecture (full generality)",
+          "answer": "Hodge conjecture (full generality)",
+          "correct": false,
+          "score": 100,
+          "detail": "Specific cases saw progress, but the full Millennium Prize problem remained open."
+        },
+        {
+          "id": "q13-N",
+          "tile": "N",
+          "clue": "Euler equations: unforced fluid regularity",
+          "answer": "Euler equations: unforced fluid regularity",
+          "correct": true,
+          "score": 20,
+          "detail": "September 8: OpenAI announced a disproof of regularity via a finite-time singularity in the unforced Euler equations."
+        }
+      ]
+    },
+    {
       "id": "q9",
       "title": "Wild cat species",
       "prompt": "In September 2026, scientists described a previously unrecognized species of wild cat in Bolivia. Name any living species of wild cat.",

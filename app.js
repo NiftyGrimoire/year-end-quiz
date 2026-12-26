@@ -1,5 +1,5 @@
-import {configured,validRoom,newRoomId,audienceLink,hostRoom,watchRoom} from "./firebase-sync.js?v=20261226-expanded";
-import {KEY,initialState,startShow,restoreState,normalize,customAnswerId,validateScore,selectedQuestion,changeQuestion,applyAnswer,undo,nextTeam,publicState} from "./game.js?v=20261226-expanded";
+import {configured,validRoom,newRoomId,audienceLink,hostRoom,watchRoom} from "./firebase-sync.js?v=20261226-possible";
+import {KEY,initialState,startShow,restoreState,normalize,customAnswerId,possibleSubmission,validateScore,selectedQuestion,changeQuestion,applyAnswer,undo,nextTeam,publicState} from "./game.js?v=20261226-possible";
 const root=document.querySelector("#app");
 const params=new URLSearchParams(location.search);
 const audience=params.get("view")==="audience";
@@ -21,7 +21,7 @@ const LIVE=KEY+":live";
 const channel=typeof BroadcastChannel!=="undefined"?new BroadcastChannel("low-score-show"):null;
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const read=k=>{try{return JSON.parse(localStorage.getItem(k))}catch{return null}};
-const layouts={open:"Open answer",picture:"Picture round",classification:"Classification",clues:"Clues & answers"};
+const layouts={open:"Open answer",picture:"Picture round",classification:"Classification",clues:"Clues & answers",possible:"Possible answers"};
 let state,questions=[],pick=null,query="",manual="",entry="",toast="",lastStamp=0,animation=0;
 function save(){
   localStorage.setItem(KEY,JSON.stringify(state));
@@ -37,7 +37,7 @@ function teamCards(s,host=false){
 }
 function hostRow(a,q){
  const used=state.reveals.some(r=>r.answerId===a.id);
- return `<button class="answer-row ${pick===a.id?"chosen":""}" data-pick="${esc(a.id)}" ${used?"disabled":""}><span class="answer-copy"><b>${a.tile?esc(a.tile)+" · ":""}${esc(a.answer)}</b><small>${esc(a.clue||a.detail||"")}</small></span><span class="score-chip ${a.score===0?"zero":""}">${used?"USED":a.score===null?"TBD":a.score}</span></button>`;
+ return `<button class="answer-row ${pick===a.id?"chosen":""}" data-pick="${esc(a.id)}" ${used?"disabled":""}><span class="answer-copy"><b>${a.tile?esc(a.tile)+" · ":""}${esc(a.answer)}</b><small>${esc(q.type==="possible"?(a.correct?"Valid · ":"Decoy · ")+a.detail:a.clue||a.detail||"")}</small></span><span class="score-chip ${a.score===0?"zero":""}">${used?"USED":a.score===null?"TBD":a.score}</span></button>`;
 }
 function renderAnswers(){
  const q=selectedQuestion(state,questions),el=document.querySelector("#answers");
@@ -57,7 +57,7 @@ function renderHost(){
  ${q.practice?'<div class="warning">Practice question · demonstration scores only. Points reset when you begin the real quiz.</div>':""}
  ${pending?'<div class="warning">Scores pending — enter a confirmed value for each correct answer. Picture assets may still need adding.</div>':""}
  <section class="panel answer-panel"><div class="panel-header"><div><h2>Answer key</h2><p>Private to the host · choose an answer to score it</p></div><span id="answer-count"></span></div><input id="search" type="search" placeholder="Search answers, clues or tiles…" value="${esc(query)}" aria-label="Search answer key"><div id="answers" class="answer-list"></div></section>
- <section class="panel submission"><div class="panel-header"><div><h2>Score answer</h2><p>${active?esc(active.name)+" is answering":"No active team selected"}</p></div></div><div class="selected-box">${chosen?`<strong>${esc(chosen.answer)}</strong><span>${esc(chosen.clue||chosen.detail||"")}</span>`:q.practice?"Select a listed color, or enter another color and its demo score.":q.allowCustomAnswer?"Select a listed game, or enter a separately verified 2026 IGN review and its score.":"Select an accepted answer or record a wrong answer."}</div><div class="form-row"><label>Given answer (optional)<input id="given" value="${esc(entry)}" placeholder="Contestant's wording"></label><label>Points<input id="points" type="number" min="0" max="100" step="1" value="${esc(manual!==""?manual:chosen?.score??"")}" placeholder="0–100"></label></div><div class="submit-row"><button id="correct" class="primary" ${(!chosen&&!q.practice&&!q.allowCustomAnswer)||!active?.active||state.all||intro?"disabled":""}>Reveal correct answer</button><button id="wrong" class="danger" ${!active?.active||state.all||intro?"disabled":""}>Wrong · 100</button><button id="clear-pick">Clear</button></div><p id="notice" class="notice" ${toast?"":"hidden"}>${esc(toast)}</p></section>
+ <section class="panel submission"><div class="panel-header"><div><h2>Score answer</h2><p>${active?esc(active.name)+" is answering":"No active team selected"}</p></div></div><div class="selected-box">${chosen?`<strong>${esc(chosen.answer)}</strong><span>${esc(q.type==="possible"?(chosen.correct?"Valid · ":"Decoy · ")+chosen.detail:chosen.clue||chosen.detail||"")}</span>`:q.practice?"Select a listed color, or enter another color and its demo score.":q.allowCustomAnswer?"Select a listed game, or enter a separately verified 2026 IGN review and its score.":"Select an accepted answer or record a wrong answer."}</div><div class="form-row">${q.type==="possible"?"":`<label>Given answer (optional)<input id="given" value="${esc(entry)}" placeholder="Contestant’s wording"></label>`}<label>Points<input id="points" type="number" min="0" max="100" step="1" ${q.type==="possible"&&chosen?.correct===false?"disabled":""} value="${esc(manual!==""?manual:chosen?.score??"")}" placeholder="0–100"></label></div><div class="submit-row"><button id="correct" class="primary" ${(!chosen&&!q.practice&&!q.allowCustomAnswer)||!active?.active||state.all||intro?"disabled":""}>${q.type==="possible"?"Reveal selection":"Reveal correct answer"}</button>${q.type==="possible"?"":`<button id="wrong" class="danger" ${!active?.active||state.all||intro?"disabled":""}>Wrong · 100</button>`}<button id="clear-pick">Clear</button></div><p id="notice" class="notice" ${toast?"":"hidden"}>${esc(toast)}</p></section>
  </main><aside class="control-side"><section class="panel on-air"><div class="section-label">AUDIENCE STATUS</div><div class="air-status"><i></i> ${intro?"TITLE SCREEN":state.all?"ANSWER KEY":state.phase==="result"?"RESULT":"QUESTION"}</div><div class="mini-score ${result?.score===0?"zero":""}">${result?result.score:"—"}</div><div class="mini-caption">${intro?"Ready to begin":result?esc(result.text):"Waiting for an answer"}</div><div class="mini-caption">${result?esc(result.teamName):"Lower is better"}</div><button id="next-team" class="primary wide" ${intro?"disabled":""}>Next team →</button><button id="undo" class="wide" ${state.history.length&&(!q.practice||state.history.at(-1).qid==="q0")?"":"disabled"}>Undo last score</button></section>
  <section class="panel"><div class="panel-header compact"><h2>Teams</h2><button id="add-team">+ Add</button></div><div class="team-list">${teamCards(state,true)}</div><button id="new-round" class="wide" ${intro||q.practice?"disabled":""}>Advance round</button><label class="switch"><input type="checkbox" id="sound" ${state.sound?"checked":""}> Play reveal sounds</label></section>
  </aside></div></div>`;
@@ -69,6 +69,7 @@ function tone(score){
 }
 function answer(correct){
  const q=selectedQuestion(state,questions),a=q.answers.find(x=>x.id===pick),v=document.querySelector("#points").value;
+ if(q.type==="possible"){try{if(a?.correct&&!validateScore(v))throw new Error("Enter an integer score from 0 to 100.");const next=applyAnswer(state,possibleSubmission(q,a,v));clearPick();toast="";set({...next,focus:null});tone(next.last.score)}catch(e){flash(e.message)}return}
  const customId=correct&&!a?customAnswerId(q,entry):null;
  if(correct&&((!a&&!customId&&!(q.practice&&entry.trim()))||!validateScore(v))){flash(q.practice?"Select or enter a color and a score from 0 to 100.":q.allowCustomAnswer?"Select a game or enter a verified reviewed title, and enter a score from 0 to 100.":"Choose an answer and enter a score from 0 to 100.");return}
  try{
@@ -113,10 +114,10 @@ function renderAudience(s){
  const q=s.question, r=s.last, active=s.teams.find(t=>t.id===s.activeTeam), phase=s.all?"key":s.phase, actual=r?.score??100;
  const isNew=r&&r.stamp!==lastStamp&&phase==="result";if(isNew)lastStamp=r.stamp;
  const animating=isNew && r.correct && !matchMedia("(prefers-reduced-motion: reduce)").matches; const preReveal=animating?{...s,teams:s.teams.map(t=>t.id===r.teamId?{...t,total:t.total-r.score}:t)}:s; const tiles=q.tiles.map(t=>{const used=s.reveals.find(r=>r.answerId===t.id);return `<div class="tile ${used?"used":""} ${s.focus===t.id?"focus":""}"><span class="tile-id">${esc(t.tile)}</span>${used?`<strong>${esc(used.text)}</strong><span class="tile-score">${used.score}</span>`:q.type==="picture"?(t.image?`<img alt="Picture ${esc(t.tile)}" referrerpolicy="no-referrer" decoding="async" src="${esc(t.image)}">`:'<div class="picture-placeholder">Image pending</div>'):`<p>${esc(t.clue)}</p>`}</div>`}).join("");
- const key=q.answers.map(a=>`<div class="key-item"><span>${a.tile?esc(a.tile)+" · ":""}${esc(a.answer)}</span><strong>${a.score??"—"}</strong></div>`).join("");
+ const key=q.answers.map(a=>`<div class="key-item"><span>${a.tile?esc(a.tile)+" · ":""}${esc(a.answer)}</span><strong class="${q.type==="possible"&&a.correct===false?"decoy-score":""}">${q.type==="possible"&&a.correct===false?"✗ ":""}${a.score??"—"}</strong></div>`).join("");
  root.innerHTML=`<div class="stage"><header class="stage-top"><div class="brand"><span class="brand-mark">0</span><strong>WASHED</strong></div><span class="stage-round">${q.practice?"PRACTICE · QUESTION 0":`ROUND ${s.round}`}</span><button id="full" title="Fullscreen">⤢</button></header>
  <main class="stage-main ${phase==="result"?"show-result":""}"><div class="stage-content"><div class="stage-label">${esc(layouts[q.type])}</div><h1>${esc(q.title)}</h1><p class="stage-prompt">${esc(q.prompt)}</p>
- ${phase==="result"&&r?`<div class="result-name">${esc(r.teamName)}</div><div class="result-answer">${esc(r.text)}</div><div class="verdict ${r.correct?"":"incorrect"}">${r.correct?"CORRECT ANSWER":"INCORRECT ANSWER"}</div>`:phase==="key"?`<div class="key-grid">${key}</div>`:q.type==="open"?`<div class="turn-label">${esc(active?.name??"")}</div><div class="revealed-answers">${s.reveals.map(a=>`<div>${esc(a.text)} <b>${a.score}</b></div>`).join("")}</div>`:`<div class="tiles ${q.type==="picture"?"pictures":""}">${tiles}</div>${q.choices?`<div class="choices">${q.choices.map(c=>`<span>${esc(c)}</span>`).join("")}</div>`:""}`}
+ ${phase==="result"&&r?`<div class="result-name">${esc(r.teamName)}</div><div class="result-answer">${esc(r.text)}</div><div class="verdict ${r.correct?"":"incorrect"}">${r.correct?"CORRECT ANSWER":"INCORRECT ANSWER"}</div>${q.type==="possible"&&r.detail?`<p class="result-detail">${esc(r.detail)}</p>`:""}`:phase==="key"?`<div class="key-grid">${key}</div>`:q.type==="open"?`<div class="turn-label">${esc(active?.name??"")}</div><div class="revealed-answers">${s.reveals.map(a=>`<div>${esc(a.text)} <b>${a.score}</b></div>`).join("")}</div>`:`<div class="tiles ${q.type==="picture"?"pictures":q.type==="possible"?"possible-tiles":""}">${tiles}</div>${q.choices?`<div class="choices">${q.choices.map(c=>`<span>${esc(c)}</span>`).join("")}</div>`:""}`}
  </div>${phase==="result"&&r?`<div class="score-display"><div class="meter-label">ANSWER SCORE</div><div class="meter"><div class="meter-fill" id="fill"></div><div class="meter-lines"></div><strong id="big-score">${isNew?100:actual}</strong></div><div id="meter-result" class="meter-result"></div></div>`:""}</main>
  <footer class="stage-footer"><div class="team-list stage-teams">${teamCards(preReveal)}</div><div class="stage-note">LOWEST SCORE WINS</div></footer></div>`;
  if(animation)cancelAnimationFrame(animation);
@@ -152,7 +153,7 @@ if(remoteAudience){
  addEventListener("storage",e=>{if(e.key===LIVE&&!channel)renderAudience(read(LIVE))});
 }else{
  try{
-  const data=await fetch("questions.json?v=20261226-expanded",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error("Question bank unavailable");return r.json()});questions=data.questions;
+  const data=await fetch("questions.json?v=20261226-possible",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error("Question bank unavailable");return r.json()});questions=data.questions;
   state=restoreState(read(KEY)||initialState(questions));if(!questions.some(q=>q.id===state.qid))state=initialState(questions);
   save();renderHost();if(room&&configured)connectHost();root.addEventListener("click",handleHostClick);
   root.addEventListener("input",e=>{if(e.target.id==="search"){query=e.target.value;renderAnswers()}else if(e.target.id==="given")entry=e.target.value;else if(e.target.id==="points")manual=e.target.value});

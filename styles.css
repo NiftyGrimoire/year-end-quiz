@@ -9,3 +9,5 @@
 
 .room-panel{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;background:#101d31;border:1px solid var(--line);border-radius:12px;padding:14px 18px}.room-panel strong{font-size:15px}.room-panel p{margin:5px 0 0;font-size:12px;color:var(--muted);overflow-wrap:anywhere}.room-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.room-actions span{font-size:12px;color:var(--muted)}.room-link{flex:1 0 100%;font-size:12px;color:var(--muted);display:grid;gap:6px}.room-link input{font-size:12px}
 @media(max-width:830px){.side-bottom{display:flex;align-items:center;justify-content:space-between;margin:0;padding:8px 0 0}.room-panel{padding:12px}.room-actions button{min-height:44px}.answer-row{min-height:48px}.submit-row button,.question-tools button{min-height:44px}}
+
+.possible-tiles .tile{align-items:center}.possible-tiles .tile p{font-size:clamp(13px,1.3vw,19px);font-weight:650}.result-detail{color:#c4d4eb;line-height:1.45;font-size:clamp(14px,1.5vw,22px);margin:18px auto 0;max-width:720px}.key-item .decoy-score{color:var(--red)}

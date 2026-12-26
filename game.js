@@ -25,6 +25,7 @@ export function changeQuestion(state, qid) {
   const history=leavingPractice?state.history.filter(h=>h.qid!=="q0"):state.history;
   return {...state,teams,history,qid,phase:state.phase==="intro"?"intro":"question",reveals:[],last:null,all:false};
 }
+export function possibleSubmission(q,a,value){if(q.type!=="possible"||!a||!q.answers.some(x=>x.id===a.id))throw new Error("Choose a listed option.");const chosen=q.answers.find(x=>x.id===a.id);return {answerId:chosen.id,text:chosen.answer,score:chosen.correct?Number(value):100,correct:chosen.correct===true};}
 export function applyAnswer(state,{answerId=null,text,score,correct=true}) {
   if (state.phase==="intro") throw new Error("Start the show before scoring an answer.");
   if (!validateScore(score)) throw new Error("Enter an integer score between 0 and 100.");
@@ -39,6 +40,6 @@ export function applyAnswer(state,{answerId=null,text,score,correct=true}) {
 export function undo(state) {if (!state.history.length || (state.qid==="q0"&&state.history.at(-1).qid!=="q0"))return state;return {...state,...state.history.at(-1),history:state.history.slice(0,-1)}}
 export function nextTeam(state) {const active=state.teams.filter(t=>t.active);if(!active.length)return state;let i=active.findIndex(t=>t.id===state.activeTeam);return {...state,activeTeam:active[(i+1)%active.length].id,phase:state.phase==="intro"?"intro":"question",last:null}}
 export function publicState(state,q) {
-  return {qid:state.qid,teams:state.teams,activeTeam:state.activeTeam,phase:state.phase,reveals:state.reveals,last:state.last,all:state.all,round:state.round,sound:state.sound,
-    question:state.phase==="intro"?null:{id:q.id,title:q.title,prompt:q.prompt,type:q.type,practice:!!q.practice,choices:q.choices,tiles:q.type==="open"?[]:q.answers.map(a=>({id:a.id,tile:a.tile,clue:q.type==="picture"?null:a.clue,image:a.image??null})),answers:state.all?q.answers.map(({id,tile,answer,score})=>({id,tile,answer,score})):[]}};
+  return {qid:state.qid,teams:state.teams,activeTeam:state.activeTeam,phase:state.phase,reveals:state.reveals,last:state.last&&q.type==="possible"?{...state.last,detail:q.answers.find(a=>a.id===state.last.answerId)?.detail}:state.last,all:state.all,round:state.round,sound:state.sound,
+    question:state.phase==="intro"?null:{id:q.id,title:q.title,prompt:q.prompt,type:q.type,practice:!!q.practice,choices:q.choices,tiles:q.type==="open"?[]:q.answers.map(a=>({id:a.id,tile:a.tile,clue:q.type==="picture"?null:a.clue,image:a.image??null})),answers:state.all?q.answers.map(({id,tile,answer,score,correct,detail})=>q.type==="possible"?{id,tile,answer,score,correct,detail}:{id,tile,answer,score}):[]}};
 }
