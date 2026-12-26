@@ -1282,105 +1282,405 @@
     },
     {
       "id": "q4",
-      "title": "Winter Olympic disciplines",
-      "prompt": "Name one of the 16 sporting disciplines contested at the 2026 Winter Olympics in Milano Cortina.",
-      "notes": "Category: Sports. Status: Scored (working weights).",
+      "title": "Winter Olympic medal events",
+      "prompt": "Name one of the 66 distinct medal-event formats contested at the 2026 Winter Olympics in Milano Cortina. Men's, women's and mixed equivalents are combined; distinct individual, team and distance formats count separately.",
+      "notes": "Category: Sports. Based on the official Milano Cortina 2026 Olympic event programme (116 medal events across 16 disciplines). Gender-equivalent formats are combined, including relays; distinct team formats and speed skating distances remain separate. Scores are provisional editorial recognition estimates (0–90), not survey results.",
       "type": "open",
       "answers": [
         {
-          "id": "q4-1",
-          "answer": "Figure skating",
-          "detail": "85%",
+          "id": "q4-event-1",
+          "answer": "Ice hockey",
+          "detail": "Ice hockey · estimated recognition weight",
           "score": 90
         },
         {
-          "id": "q4-2",
-          "answer": "Alpine skiing",
-          "detail": "83%",
-          "score": 87
+          "id": "q4-event-2",
+          "answer": "Alpine skiing — Downhill",
+          "detail": "Alpine skiing · estimated recognition weight",
+          "score": 83
         },
         {
-          "id": "q4-3",
-          "answer": "Speed skating",
-          "detail": "74%",
+          "id": "q4-event-3",
+          "answer": "Figure skating — Singles",
+          "detail": "Figure skating · estimated recognition weight",
+          "score": 82
+        },
+        {
+          "id": "q4-event-4",
+          "answer": "Snowboarding — Halfpipe",
+          "detail": "Snowboarding · estimated recognition weight",
+          "score": 79
+        },
+        {
+          "id": "q4-event-5",
+          "answer": "Figure skating — Pairs",
+          "detail": "Figure skating · estimated recognition weight",
+          "score": 77
+        },
+        {
+          "id": "q4-event-6",
+          "answer": "Alpine skiing — Slalom",
+          "detail": "Alpine skiing · estimated recognition weight",
           "score": 76
         },
         {
-          "id": "q4-4",
-          "answer": "Cross-country skiing",
-          "detail": "70%",
-          "score": 71
+          "id": "q4-event-7",
+          "answer": "Figure skating — Ice dance",
+          "detail": "Figure skating · estimated recognition weight",
+          "score": 72
         },
         {
-          "id": "q4-5",
-          "answer": "Snowboarding",
-          "detail": "67%",
-          "score": 67
+          "id": "q4-event-8",
+          "answer": "Alpine skiing — Giant slalom",
+          "detail": "Alpine skiing · estimated recognition weight",
+          "score": 70
         },
         {
-          "id": "q4-6",
-          "answer": "Bobsleigh",
-          "detail": "66%",
+          "id": "q4-event-9",
+          "answer": "Curling — Four-person team",
+          "detail": "Curling · estimated recognition weight",
           "score": 66
         },
         {
-          "id": "q4-7",
-          "answer": "Curling",
-          "detail": "64%",
-          "score": 63
+          "id": "q4-event-10",
+          "answer": "Bobsleigh — Four-person",
+          "detail": "Bobsleigh · estimated recognition weight",
+          "score": 65
         },
         {
-          "id": "q4-8",
-          "answer": "Ice hockey",
-          "detail": "64%",
-          "score": 63
+          "id": "q4-event-11",
+          "answer": "Snowboarding — Big air",
+          "detail": "Snowboarding · estimated recognition weight",
+          "score": 65
         },
         {
-          "id": "q4-9",
-          "answer": "Ski jumping",
-          "detail": "61%",
+          "id": "q4-event-12",
+          "answer": "Freestyle skiing — Moguls",
+          "detail": "Freestyle skiing · estimated recognition weight",
+          "score": 62
+        },
+        {
+          "id": "q4-event-13",
+          "answer": "Alpine skiing — Super-G",
+          "detail": "Alpine skiing · estimated recognition weight",
+          "score": 61
+        },
+        {
+          "id": "q4-event-14",
+          "answer": "Snowboarding — Slopestyle",
+          "detail": "Snowboarding · estimated recognition weight",
           "score": 60
         },
         {
-          "id": "q4-10",
-          "answer": "Biathlon",
-          "detail": "57%",
+          "id": "q4-event-15",
+          "answer": "Bobsleigh — Two-person",
+          "detail": "Bobsleigh · estimated recognition weight",
+          "score": 58
+        },
+        {
+          "id": "q4-event-16",
+          "answer": "Curling — Doubles",
+          "detail": "Curling · estimated recognition weight",
+          "score": 57
+        },
+        {
+          "id": "q4-event-17",
+          "answer": "Snowboarding — Snowboard cross",
+          "detail": "Snowboarding · estimated recognition weight",
           "score": 55
         },
         {
-          "id": "q4-11",
-          "answer": "Skeleton",
-          "detail": "55%",
-          "score": 52
+          "id": "q4-event-18",
+          "answer": "Speed skating — 500 m",
+          "detail": "Speed skating · estimated recognition weight",
+          "score": 54
         },
         {
-          "id": "q4-12",
-          "answer": "Luge",
-          "detail": "52%",
-          "score": 48
+          "id": "q4-event-19",
+          "answer": "Luge — Singles",
+          "detail": "Luge · estimated recognition weight",
+          "score": 53
         },
         {
-          "id": "q4-13",
-          "answer": "Nordic combined",
-          "detail": "40%",
-          "score": 33
+          "id": "q4-event-20",
+          "answer": "Figure skating — Team event",
+          "detail": "Figure skating · estimated recognition weight",
+          "score": 51
         },
         {
-          "id": "q4-14",
-          "answer": "Freestyle skiing",
-          "detail": "36%",
-          "score": 28
+          "id": "q4-event-21",
+          "answer": "Speed skating — 1000 m",
+          "detail": "Speed skating · estimated recognition weight",
+          "score": 51
         },
         {
-          "id": "q4-15",
-          "answer": "Short track speed skating",
-          "detail": "25%",
+          "id": "q4-event-22",
+          "answer": "Freestyle skiing — Halfpipe",
+          "detail": "Freestyle skiing · estimated recognition weight",
+          "score": 49
+        },
+        {
+          "id": "q4-event-23",
+          "answer": "Skeleton — Individual",
+          "detail": "Skeleton · estimated recognition weight",
+          "score": 49
+        },
+        {
+          "id": "q4-event-24",
+          "answer": "Freestyle skiing — Aerials",
+          "detail": "Freestyle skiing · estimated recognition weight",
+          "score": 47
+        },
+        {
+          "id": "q4-event-25",
+          "answer": "Ski jumping — Large hill individual",
+          "detail": "Ski jumping · estimated recognition weight",
+          "score": 47
+        },
+        {
+          "id": "q4-event-26",
+          "answer": "Freestyle skiing — Big air",
+          "detail": "Freestyle skiing · estimated recognition weight",
+          "score": 46
+        },
+        {
+          "id": "q4-event-27",
+          "answer": "Speed skating — 1500 m",
+          "detail": "Speed skating · estimated recognition weight",
+          "score": 45
+        },
+        {
+          "id": "q4-event-28",
+          "answer": "Short track speed skating — 500 m",
+          "detail": "Short track speed skating · estimated recognition weight",
+          "score": 44
+        },
+        {
+          "id": "q4-event-29",
+          "answer": "Ski jumping — Normal hill individual",
+          "detail": "Ski jumping · estimated recognition weight",
+          "score": 44
+        },
+        {
+          "id": "q4-event-30",
+          "answer": "Freestyle skiing — Slopestyle",
+          "detail": "Freestyle skiing · estimated recognition weight",
+          "score": 42
+        },
+        {
+          "id": "q4-event-31",
+          "answer": "Short track speed skating — 1000 m",
+          "detail": "Short track speed skating · estimated recognition weight",
+          "score": 42
+        },
+        {
+          "id": "q4-event-32",
+          "answer": "Cross-country skiing — Sprint",
+          "detail": "Cross-country skiing · estimated recognition weight",
+          "score": 40
+        },
+        {
+          "id": "q4-event-33",
+          "answer": "Freestyle skiing — Ski cross",
+          "detail": "Freestyle skiing · estimated recognition weight",
+          "score": 40
+        },
+        {
+          "id": "q4-event-34",
+          "answer": "Speed skating — 5000 m",
+          "detail": "Speed skating · estimated recognition weight",
+          "score": 39
+        },
+        {
+          "id": "q4-event-35",
+          "answer": "Luge — Doubles",
+          "detail": "Luge · estimated recognition weight",
+          "score": 38
+        },
+        {
+          "id": "q4-event-36",
+          "answer": "Snowboarding — Parallel giant slalom",
+          "detail": "Snowboarding · estimated recognition weight",
+          "score": 37
+        },
+        {
+          "id": "q4-event-37",
+          "answer": "Biathlon — Sprint",
+          "detail": "Biathlon · estimated recognition weight",
+          "score": 36
+        },
+        {
+          "id": "q4-event-38",
+          "answer": "Cross-country skiing — Relay",
+          "detail": "Cross-country skiing · estimated recognition weight",
+          "score": 35
+        },
+        {
+          "id": "q4-event-39",
+          "answer": "Short track speed skating — Relay",
+          "detail": "Short track speed skating · estimated recognition weight",
+          "score": 35
+        },
+        {
+          "id": "q4-event-40",
+          "answer": "Short track speed skating — 1500 m",
+          "detail": "Short track speed skating · estimated recognition weight",
+          "score": 34
+        },
+        {
+          "id": "q4-event-41",
+          "answer": "Speed skating — 10000 m",
+          "detail": "Speed skating · estimated recognition weight",
+          "score": 34
+        },
+        {
+          "id": "q4-event-42",
+          "answer": "Speed skating — 3000 m",
+          "detail": "Speed skating · estimated recognition weight",
+          "score": 31
+        },
+        {
+          "id": "q4-event-43",
+          "answer": "Speed skating — Team pursuit",
+          "detail": "Speed skating · estimated recognition weight",
+          "score": 31
+        },
+        {
+          "id": "q4-event-44",
+          "answer": "Bobsleigh — Monobob",
+          "detail": "Bobsleigh · estimated recognition weight",
+          "score": 29
+        },
+        {
+          "id": "q4-event-45",
+          "answer": "Cross-country skiing — 50 km mass start",
+          "detail": "Cross-country skiing · estimated recognition weight",
+          "score": 26
+        },
+        {
+          "id": "q4-event-46",
+          "answer": "Cross-country skiing — Team sprint",
+          "detail": "Cross-country skiing · estimated recognition weight",
+          "score": 26
+        },
+        {
+          "id": "q4-event-47",
+          "answer": "Speed skating — Mass start",
+          "detail": "Speed skating · estimated recognition weight",
+          "score": 25
+        },
+        {
+          "id": "q4-event-48",
+          "answer": "Biathlon — Individual",
+          "detail": "Biathlon · estimated recognition weight",
+          "score": 24
+        },
+        {
+          "id": "q4-event-49",
+          "answer": "Biathlon — Pursuit",
+          "detail": "Biathlon · estimated recognition weight",
+          "score": 24
+        },
+        {
+          "id": "q4-event-50",
+          "answer": "Biathlon — Relay",
+          "detail": "Biathlon · estimated recognition weight",
+          "score": 22
+        },
+        {
+          "id": "q4-event-51",
+          "answer": "Freestyle skiing — Dual moguls",
+          "detail": "Freestyle skiing · estimated recognition weight",
+          "score": 22
+        },
+        {
+          "id": "q4-event-52",
+          "answer": "Biathlon — Mass start",
+          "detail": "Biathlon · estimated recognition weight",
+          "score": 21
+        },
+        {
+          "id": "q4-event-53",
+          "answer": "Alpine skiing — Team combined",
+          "detail": "Alpine skiing · estimated recognition weight",
+          "score": 18
+        },
+        {
+          "id": "q4-event-54",
+          "answer": "Cross-country skiing — 10 km interval start",
+          "detail": "Cross-country skiing · estimated recognition weight",
+          "score": 18
+        },
+        {
+          "id": "q4-event-55",
+          "answer": "Snowboarding — Team snowboard cross",
+          "detail": "Snowboarding · estimated recognition weight",
+          "score": 16
+        },
+        {
+          "id": "q4-event-56",
+          "answer": "Luge — Team relay",
+          "detail": "Luge · estimated recognition weight",
+          "score": 15
+        },
+        {
+          "id": "q4-event-57",
+          "answer": "Cross-country skiing — Skiathlon",
+          "detail": "Cross-country skiing · estimated recognition weight",
           "score": 14
         },
         {
-          "id": "q4-16",
-          "answer": "Ski mountaineering",
-          "detail": "14%",
+          "id": "q4-event-58",
+          "answer": "Ski jumping — Four-person team",
+          "detail": "Ski jumping · estimated recognition weight",
+          "score": 13
+        },
+        {
+          "id": "q4-event-59",
+          "answer": "Skeleton — Team",
+          "detail": "Skeleton · estimated recognition weight",
+          "score": 12
+        },
+        {
+          "id": "q4-event-60",
+          "answer": "Freestyle skiing — Team aerials",
+          "detail": "Freestyle skiing · estimated recognition weight",
+          "score": 10
+        },
+        {
+          "id": "q4-event-61",
+          "answer": "Nordic combined — Normal hill individual / 10 km",
+          "detail": "Nordic combined · estimated recognition weight",
+          "score": 8
+        },
+        {
+          "id": "q4-event-62",
+          "answer": "Ski jumping — Super team",
+          "detail": "Ski jumping · estimated recognition weight",
+          "score": 8
+        },
+        {
+          "id": "q4-event-63",
+          "answer": "Nordic combined — Large hill individual / 10 km",
+          "detail": "Nordic combined · estimated recognition weight",
+          "score": 6
+        },
+        {
+          "id": "q4-event-64",
+          "answer": "Ski mountaineering — Sprint",
+          "detail": "Ski mountaineering · estimated recognition weight",
+          "score": 5
+        },
+        {
+          "id": "q4-event-65",
+          "answer": "Nordic combined — Team sprint",
+          "detail": "Nordic combined · estimated recognition weight",
+          "score": 3
+        },
+        {
+          "id": "q4-event-66",
+          "answer": "Ski mountaineering — Relay",
+          "detail": "Ski mountaineering · estimated recognition weight",
           "score": 0
         }
       ]
