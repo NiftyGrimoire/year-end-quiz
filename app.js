@@ -1,5 +1,5 @@
-import {configured,validRoom,newRoomId,audienceLink,hostRoom,watchRoom} from "./firebase-sync.js?v=20261223-pictures2";
-import {KEY,initialState,startShow,restoreState,normalize,validateScore,selectedQuestion,changeQuestion,applyAnswer,undo,nextTeam,publicState} from "./game.js?v=20261223-pictures2";
+import {configured,validRoom,newRoomId,audienceLink,hostRoom,watchRoom} from "./firebase-sync.js?v=20261226-expanded";
+import {KEY,initialState,startShow,restoreState,normalize,customAnswerId,validateScore,selectedQuestion,changeQuestion,applyAnswer,undo,nextTeam,publicState} from "./game.js?v=20261226-expanded";
 const root=document.querySelector("#app");
 const params=new URLSearchParams(location.search);
 const audience=params.get("view")==="audience";
@@ -57,7 +57,7 @@ function renderHost(){
  ${q.practice?'<div class="warning">Practice question · demonstration scores only. Points reset when you begin the real quiz.</div>':""}
  ${pending?'<div class="warning">Scores pending — enter a confirmed value for each correct answer. Picture assets may still need adding.</div>':""}
  <section class="panel answer-panel"><div class="panel-header"><div><h2>Answer key</h2><p>Private to the host · choose an answer to score it</p></div><span id="answer-count"></span></div><input id="search" type="search" placeholder="Search answers, clues or tiles…" value="${esc(query)}" aria-label="Search answer key"><div id="answers" class="answer-list"></div></section>
- <section class="panel submission"><div class="panel-header"><div><h2>Score answer</h2><p>${active?esc(active.name)+" is answering":"No active team selected"}</p></div></div><div class="selected-box">${chosen?`<strong>${esc(chosen.answer)}</strong><span>${esc(chosen.clue||chosen.detail||"")}</span>`:q.practice?"Select a listed color, or enter another color and its demo score.":"Select an accepted answer or record a wrong answer."}</div><div class="form-row"><label>Given answer (optional)<input id="given" value="${esc(entry)}" placeholder="Contestant's wording"></label><label>Points<input id="points" type="number" min="0" max="100" step="1" value="${esc(manual!==""?manual:chosen?.score??"")}" placeholder="0–100"></label></div><div class="submit-row"><button id="correct" class="primary" ${(!chosen&&!q.practice)||!active?.active||state.all||intro?"disabled":""}>Reveal correct answer</button><button id="wrong" class="danger" ${!active?.active||state.all||intro?"disabled":""}>Wrong · 100</button><button id="clear-pick">Clear</button></div><p id="notice" class="notice" ${toast?"":"hidden"}>${esc(toast)}</p></section>
+ <section class="panel submission"><div class="panel-header"><div><h2>Score answer</h2><p>${active?esc(active.name)+" is answering":"No active team selected"}</p></div></div><div class="selected-box">${chosen?`<strong>${esc(chosen.answer)}</strong><span>${esc(chosen.clue||chosen.detail||"")}</span>`:q.practice?"Select a listed color, or enter another color and its demo score.":q.allowCustomAnswer?"Select a listed game, or enter a separately verified 2026 IGN review and its score.":"Select an accepted answer or record a wrong answer."}</div><div class="form-row"><label>Given answer (optional)<input id="given" value="${esc(entry)}" placeholder="Contestant's wording"></label><label>Points<input id="points" type="number" min="0" max="100" step="1" value="${esc(manual!==""?manual:chosen?.score??"")}" placeholder="0–100"></label></div><div class="submit-row"><button id="correct" class="primary" ${(!chosen&&!q.practice&&!q.allowCustomAnswer)||!active?.active||state.all||intro?"disabled":""}>Reveal correct answer</button><button id="wrong" class="danger" ${!active?.active||state.all||intro?"disabled":""}>Wrong · 100</button><button id="clear-pick">Clear</button></div><p id="notice" class="notice" ${toast?"":"hidden"}>${esc(toast)}</p></section>
  </main><aside class="control-side"><section class="panel on-air"><div class="section-label">AUDIENCE STATUS</div><div class="air-status"><i></i> ${intro?"TITLE SCREEN":state.all?"ANSWER KEY":state.phase==="result"?"RESULT":"QUESTION"}</div><div class="mini-score ${result?.score===0?"zero":""}">${result?result.score:"—"}</div><div class="mini-caption">${intro?"Ready to begin":result?esc(result.text):"Waiting for an answer"}</div><div class="mini-caption">${result?esc(result.teamName):"Lower is better"}</div><button id="next-team" class="primary wide" ${intro?"disabled":""}>Next team →</button><button id="undo" class="wide" ${state.history.length&&(!q.practice||state.history.at(-1).qid==="q0")?"":"disabled"}>Undo last score</button></section>
  <section class="panel"><div class="panel-header compact"><h2>Teams</h2><button id="add-team">+ Add</button></div><div class="team-list">${teamCards(state,true)}</div><button id="new-round" class="wide" ${intro||q.practice?"disabled":""}>Advance round</button><label class="switch"><input type="checkbox" id="sound" ${state.sound?"checked":""}> Play reveal sounds</label></section>
  </aside></div></div>`;
@@ -69,9 +69,10 @@ function tone(score){
 }
 function answer(correct){
  const q=selectedQuestion(state,questions),a=q.answers.find(x=>x.id===pick),v=document.querySelector("#points").value;
- if(correct&&((!a&&!(q.practice&&entry.trim()))||!validateScore(v))){flash(q.practice?"Select or enter a color and a score from 0 to 100.":"Choose an answer and enter a score from 0 to 100.");return}
+ const customId=correct&&!a?customAnswerId(q,entry):null;
+ if(correct&&((!a&&!customId&&!(q.practice&&entry.trim()))||!validateScore(v))){flash(q.practice?"Select or enter a color and a score from 0 to 100.":q.allowCustomAnswer?"Select a game or enter a verified reviewed title, and enter a score from 0 to 100.":"Choose an answer and enter a score from 0 to 100.");return}
  try{
-  const newState=applyAnswer(state,{answerId:a?.id??null,text:entry.trim()||(correct?a.answer:"Incorrect answer"),score:correct?Number(v):100,correct});
+  const newState=applyAnswer(state,{answerId:a?.id??customId??null,text:entry.trim()||(correct?a.answer:"Incorrect answer"),score:correct?Number(v):100,correct});
   clearPick();toast="";set({...newState,focus:null});tone(newState.last.score)
  }catch(e){flash(e.message)}
 }
@@ -151,7 +152,7 @@ if(remoteAudience){
  addEventListener("storage",e=>{if(e.key===LIVE&&!channel)renderAudience(read(LIVE))});
 }else{
  try{
-  const data=await fetch("questions.json?v=20261223-pictures2",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error("Question bank unavailable");return r.json()});questions=data.questions;
+  const data=await fetch("questions.json?v=20261226-expanded",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error("Question bank unavailable");return r.json()});questions=data.questions;
   state=restoreState(read(KEY)||initialState(questions));if(!questions.some(q=>q.id===state.qid))state=initialState(questions);
   save();renderHost();if(room&&configured)connectHost();root.addEventListener("click",handleHostClick);
   root.addEventListener("input",e=>{if(e.target.id==="search"){query=e.target.value;renderAnswers()}else if(e.target.id==="given")entry=e.target.value;else if(e.target.id==="points")manual=e.target.value});

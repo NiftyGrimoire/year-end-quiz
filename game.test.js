@@ -1,11 +1,11 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
-import {initialState,startShow,restoreState,applyAnswer,undo,nextTeam,publicState,changeQuestion,validateScore} from "./game.js";
+import {initialState,startShow,restoreState,applyAnswer,undo,nextTeam,publicState,changeQuestion,validateScore,customAnswerId} from "./game.js";
 const {questions}=JSON.parse(fs.readFileSync(new URL("./questions.json",import.meta.url),"utf8").replace(/^\uFEFF/,""));
 test("all 13 questions imported with unique answer IDs and valid scores",()=>{
  assert.equal(questions.length,13);
- assert.equal(questions.reduce((sum,q)=>sum+q.answers.length,0),615);
+ assert.equal(questions.reduce((sum,q)=>sum+q.answers.length,0),725);
  const ids=new Set();
  for(const q of questions){for(const a of q.answers){assert.ok(!ids.has(a.id));ids.add(a.id);assert.ok(a.score===null||validateScore(a.score))}}
 });
@@ -103,4 +103,21 @@ test("interactive rounds are spread out and Olympic events cover all disciplines
  assert.equal(q.answers.filter(a=>a.answer.startsWith("Snowboarding — ")).length,6);
  assert.ok(q.answers.every(a=>Number.isInteger(a.score)&&a.score>=0&&a.score<=90));
  assert.deepEqual(questions.map((q,i)=>q.type!=="open"?i:null).filter(i=>i!==null),[4,7,10]);
+});
+
+
+test("IGN accepts all verified review scores and supports deduplicated host overrides",()=>{
+ const q=questions.find(q=>q.id==="q5");
+ assert.equal(q.answers.length,143);
+ assert.equal(new Set(q.answers.map(a=>a.answer.toLowerCase())).size,143);
+ assert.ok(q.answers.some(a=>a.detail.includes("4/10")));
+ assert.ok(q.answers.some(a=>a.detail.includes("10/10")));
+ assert.equal(customAnswerId(q,"CRIMSON DESERT"),q.answers.find(a=>a.answer==="Crimson Desert").id);
+ assert.equal(customAnswerId(q,""),null);
+ assert.equal(customAnswerId(questions.find(q=>q.id==="q4"),"Test"),null);
+ const id=customAnswerId(q,"Unlisted verified game");
+ assert.equal(id,customAnswerId(q," Unlisted Verified Game! "));
+ let s=startShow(changeQuestion(initialState(questions),"q5"));
+ s=applyAnswer(s,{answerId:id,text:"Unlisted verified game",score:0});
+ assert.throws(()=>applyAnswer(nextTeam(s),{answerId:id,text:"Unlisted Verified Game!",score:0}),/already been used/);
 });

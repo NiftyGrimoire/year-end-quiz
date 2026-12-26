@@ -1687,9 +1687,9 @@
     },
     {
       "id": "q5",
-      "title": "IGN's highest-rated games of 2026",
-      "prompt": "Name a video game released in 2026 that IGN rated at least 9 out of 10.",
-      "notes": "Category: Video games. Status: 33 candidate answers with provisional popularity-proxy scores; final archive cross-check pending.",
+      "title": "Games reviewed by IGN in 2026",
+      "prompt": "Name a video game that received a published IGN review in 2026, regardless of its review score. Separately reviewed expansions and remakes count; previews and reviews still in progress do not.",
+      "notes": "Category: Video games. 143 deduplicated titles checked against dated review indexes (Gamerable, whatoplay, MobyGames, La Critic, IGN review podcast and syndicated reviews). Platform variants combined. Previously assigned quiz scores retained; new entries use provisional editorial recognition estimates, not IGN verdicts. Host may manually accept other verified 2026 IGN reviews.",
       "type": "open",
       "answers": [
         {
@@ -1699,16 +1699,58 @@
           "score": 90
         },
         {
+          "id": "q5-68",
+          "answer": "Call of Duty: Modern Warfare 4",
+          "detail": "IGN 7/10 · estimated popularity",
+          "score": 68
+        },
+        {
+          "id": "q5-58",
+          "answer": "Marvel's Wolverine",
+          "detail": "IGN 6/10 · estimated popularity",
+          "score": 63
+        },
+        {
           "id": "q5-2",
           "answer": "The Legend of Zelda: Ocarina of Time (2026 remake)",
           "detail": "9/10 · 2,221,551",
           "score": 63
         },
         {
+          "id": "q5-110",
+          "answer": "Crimson Desert",
+          "detail": "IGN 6/10 · estimated popularity",
+          "score": 59
+        },
+        {
+          "id": "q5-69",
+          "answer": "Palworld",
+          "detail": "IGN 8/10 · estimated popularity",
+          "score": 58
+        },
+        {
+          "id": "q5-91",
+          "answer": "Subnautica 2",
+          "detail": "IGN 7/10 · estimated popularity",
+          "score": 56
+        },
+        {
+          "id": "q5-70",
+          "answer": "Halo: Campaign Evolved",
+          "detail": "IGN 7/10 · estimated popularity",
+          "score": 55
+        },
+        {
           "id": "q5-3",
           "answer": "Phantom Blade Zero",
           "detail": "9/10 · 1,230,318",
           "score": 52
+        },
+        {
+          "id": "q5-86",
+          "answer": "LEGO Batman: Legacy of the Dark Knight",
+          "detail": "IGN 8/10 · estimated popularity",
+          "score": 50
         },
         {
           "id": "q5-4",
@@ -1723,6 +1765,18 @@
           "score": 49
         },
         {
+          "id": "q5-99",
+          "answer": "Pokémon Champions",
+          "detail": "IGN 6/10 · estimated popularity",
+          "score": 49
+        },
+        {
+          "id": "q5-8",
+          "answer": "Fire Emblem: Fortune’s Weave",
+          "detail": "10/10 · 982,401",
+          "score": 48
+        },
+        {
           "id": "q5-6",
           "answer": "Forza Horizon 6",
           "detail": "10/10 · 1,022,412",
@@ -1735,15 +1789,21 @@
           "score": 48
         },
         {
-          "id": "q5-8",
-          "answer": "Fire Emblem: Fortune’s Weave",
-          "detail": "10/10 · 982,401",
-          "score": 48
+          "id": "q5-107",
+          "answer": "Super Mario Bros. Wonder: Nintendo Switch 2 Edition + Meetup in Bellabel Park",
+          "detail": "IGN 8/10 · estimated popularity",
+          "score": 47
         },
         {
-          "id": "q5-9",
-          "answer": "Resident Evil Requiem",
-          "detail": "9/10 · 926,103",
+          "id": "q5-52",
+          "answer": "Minecraft Dungeons 2",
+          "detail": "IGN 6/10 · estimated popularity",
+          "score": 46
+        },
+        {
+          "id": "q5-61",
+          "answer": "NBA 2K27",
+          "detail": "IGN 6/10 · estimated popularity",
           "score": 46
         },
         {
@@ -1753,15 +1813,81 @@
           "score": 46
         },
         {
+          "id": "q5-9",
+          "answer": "Resident Evil Requiem",
+          "detail": "9/10 · 926,103",
+          "score": 46
+        },
+        {
           "id": "q5-11",
           "answer": "Star Wars Zero Company",
           "detail": "9/10 · 858,240",
           "score": 45
         },
         {
+          "id": "q5-114",
+          "answer": "World of Warcraft: Midnight",
+          "detail": "IGN 9/10 · estimated popularity",
+          "score": 45
+        },
+        {
+          "id": "q5-53",
+          "answer": "EA Sports FC 27",
+          "detail": "IGN 7/10 · estimated popularity",
+          "score": 44
+        },
+        {
+          "id": "q5-113",
+          "answer": "Tomodachi Life: Living the Dream",
+          "detail": "IGN 7/10 · estimated popularity",
+          "score": 44
+        },
+        {
+          "id": "q5-129",
+          "answer": "Hytale",
+          "detail": "IGN 7/10 · estimated popularity",
+          "score": 43
+        },
+        {
+          "id": "q5-97",
+          "answer": "Diablo IV: Lord of Hatred",
+          "detail": "IGN 8/10 · estimated popularity",
+          "score": 42
+        },
+        {
+          "id": "q5-45",
+          "answer": "Final Fantasy Resonance",
+          "detail": "IGN 8/10 · estimated popularity",
+          "score": 42
+        },
+        {
+          "id": "q5-44",
+          "answer": "Nintendo Switch Sports Resort",
+          "detail": "IGN 7/10 · estimated popularity",
+          "score": 42
+        },
+        {
+          "id": "q5-30",
+          "answer": "Slay the Spire 2",
+          "detail": "9/10 · 108,115",
+          "score": 40
+        },
+        {
+          "id": "q5-137",
+          "answer": "Madden NFL 27",
+          "detail": "IGN 8/10 · estimated popularity",
+          "score": 39
+        },
+        {
           "id": "q5-12",
           "answer": "007 First Light",
           "detail": "9/10 · 602,436",
+          "score": 38
+        },
+        {
+          "id": "q5-121",
+          "answer": "Arknights: Endfield",
+          "detail": "IGN 7/10 · estimated popularity",
           "score": 38
         },
         {
@@ -1771,10 +1897,40 @@
           "score": 37
         },
         {
+          "id": "q5-117",
+          "answer": "God of War: Sons of Sparta",
+          "detail": "IGN 6/10 · estimated popularity",
+          "score": 36
+        },
+        {
+          "id": "q5-102",
+          "answer": "Pragmata",
+          "detail": "IGN 8/10 · estimated popularity",
+          "score": 36
+        },
+        {
+          "id": "q5-55",
+          "answer": "Silent Hill: Townfall",
+          "detail": "IGN 8/10 · estimated popularity",
+          "score": 36
+        },
+        {
           "id": "q5-14",
           "answer": "Gears of War: E-Day",
           "detail": "9/10 · 525,048",
           "score": 35
+        },
+        {
+          "id": "q5-74",
+          "answer": "Star Fox",
+          "detail": "IGN 8/10 · estimated popularity",
+          "score": 35
+        },
+        {
+          "id": "q5-56",
+          "answer": "Control Resonant",
+          "detail": "IGN 8/10 · estimated popularity",
+          "score": 34
         },
         {
           "id": "q5-15",
@@ -1789,10 +1945,58 @@
           "score": 31
         },
         {
+          "id": "q5-85",
+          "answer": "Yoshi and the Mysterious Book",
+          "detail": "IGN 6/10 · estimated popularity",
+          "score": 31
+        },
+        {
+          "id": "q5-90",
+          "answer": "Saros",
+          "detail": "IGN 7/10 · estimated popularity",
+          "score": 30
+        },
+        {
           "id": "q5-17",
           "answer": "Splatoon Raiders",
           "detail": "9/10 · 389,852",
           "score": 30
+        },
+        {
+          "id": "q5-140",
+          "answer": "College Football 27",
+          "detail": "IGN 7/10 · estimated popularity",
+          "score": 29
+        },
+        {
+          "id": "q5-139",
+          "answer": "Doom: The Dark Ages – Revelations",
+          "detail": "IGN 9/10 · estimated popularity",
+          "score": 29
+        },
+        {
+          "id": "q5-49",
+          "answer": "Dragon's Dogma 2: Dark Arisen",
+          "detail": "IGN 8/10 · estimated popularity",
+          "score": 29
+        },
+        {
+          "id": "q5-126",
+          "answer": "Mario Tennis Fever",
+          "detail": "IGN 7/10 · estimated popularity",
+          "score": 29
+        },
+        {
+          "id": "q5-111",
+          "answer": "MLB The Show 26",
+          "detail": "IGN 6/10 · estimated popularity",
+          "score": 29
+        },
+        {
+          "id": "q5-39",
+          "answer": "The Wolf Among Us Remastered",
+          "detail": "IGN 8/10 · estimated popularity",
+          "score": 29
         },
         {
           "id": "q5-18",
@@ -1807,10 +2011,58 @@
           "score": 27
         },
         {
+          "id": "q5-51",
+          "answer": "Star Wars: Galactic Racer",
+          "detail": "IGN 8/10 · estimated popularity",
+          "score": 27
+        },
+        {
+          "id": "q5-115",
+          "answer": "WWE 2K26",
+          "detail": "IGN 7/10 · estimated popularity",
+          "score": 27
+        },
+        {
+          "id": "q5-135",
+          "answer": "Yakuza Kiwami 3 & Dark Ties",
+          "detail": "IGN 7/10 · estimated popularity",
+          "score": 27
+        },
+        {
+          "id": "q5-47",
+          "answer": "Castlevania: Belmont's Curse",
+          "detail": "IGN 8/10 · estimated popularity",
+          "score": 26
+        },
+        {
+          "id": "q5-118",
+          "answer": "High on Life 2",
+          "detail": "IGN 6/10 · estimated popularity",
+          "score": 26
+        },
+        {
+          "id": "q5-104",
+          "answer": "Life is Strange: Reunion",
+          "detail": "IGN 8/10 · estimated popularity",
+          "score": 26
+        },
+        {
           "id": "q5-20",
           "answer": "Marvel Tōkon: Fighting Souls",
           "detail": "9/10 · 320,235",
           "score": 26
+        },
+        {
+          "id": "q5-60",
+          "answer": "NHL 27",
+          "detail": "IGN 6/10 · estimated popularity",
+          "score": 26
+        },
+        {
+          "id": "q5-122",
+          "answer": "Dragon Quest VII Reimagined",
+          "detail": "IGN 7/10 · estimated popularity",
+          "score": 25
         },
         {
           "id": "q5-21",
@@ -1819,10 +2071,52 @@
           "score": 25
         },
         {
+          "id": "q5-77",
+          "answer": "Paralives",
+          "detail": "IGN 7/10 · estimated popularity",
+          "score": 25
+        },
+        {
+          "id": "q5-35",
+          "answer": "Attack on Titan 3",
+          "detail": "IGN 7/10 · estimated popularity",
+          "score": 24
+        },
+        {
           "id": "q5-22",
           "answer": "Mina the Hollower",
           "detail": "10/10 · 291,292",
           "score": 24
+        },
+        {
+          "id": "q5-48",
+          "answer": "Planet Zoo 2",
+          "detail": "IGN 9/10 · estimated popularity",
+          "score": 24
+        },
+        {
+          "id": "q5-131",
+          "answer": "Professor Layton and the New World of Steam",
+          "detail": "IGN 7/10 · estimated popularity",
+          "score": 24
+        },
+        {
+          "id": "q5-134",
+          "answer": "Avatar: Frontiers of Pandora – From the Ashes",
+          "detail": "IGN 7/10 · estimated popularity",
+          "score": 23
+        },
+        {
+          "id": "q5-38",
+          "answer": "Godzilla: Destroy All Monsters Melee Remastered",
+          "detail": "IGN 7/10 · estimated popularity",
+          "score": 23
+        },
+        {
+          "id": "q5-138",
+          "answer": "Monster Hunter Outlanders",
+          "detail": "IGN review verified · score not captured · estimated popularity",
+          "score": 23
         },
         {
           "id": "q5-23",
@@ -1831,16 +2125,166 @@
           "score": 22
         },
         {
+          "id": "q5-75",
+          "answer": "EA Sports UFC 6",
+          "detail": "IGN 8/10 · estimated popularity",
+          "score": 22
+        },
+        {
+          "id": "q5-76",
+          "answer": "Gothic 1 Remake",
+          "detail": "IGN 7/10 · estimated popularity",
+          "score": 22
+        },
+        {
+          "id": "q5-63",
+          "answer": "Resonance: A Plague Tale Legacy",
+          "detail": "IGN 6/10 · estimated popularity",
+          "score": 22
+        },
+        {
+          "id": "q5-96",
+          "answer": "Windrose",
+          "detail": "IGN 7/10 · estimated popularity",
+          "score": 21
+        },
+        {
+          "id": "q5-128",
+          "answer": "Code Vein 2",
+          "detail": "IGN 6/10 · estimated popularity",
+          "score": 20
+        },
+        {
+          "id": "q5-89",
+          "answer": "Invincible VS",
+          "detail": "IGN 7/10 · estimated popularity",
+          "score": 20
+        },
+        {
+          "id": "q5-103",
+          "answer": "The Seven Deadly Sins: Origin",
+          "detail": "IGN 5/10 · estimated popularity",
+          "score": 20
+        },
+        {
+          "id": "q5-71",
+          "answer": "Avatar Legends: The Fighting Game",
+          "detail": "IGN 8/10 · estimated popularity",
+          "score": 19
+        },
+        {
+          "id": "q5-136",
+          "answer": "Ghost of Yotei: Echoes of Sekigahara and Most Wanted",
+          "detail": "IGN 8/10 · estimated popularity",
+          "score": 19
+        },
+        {
+          "id": "q5-94",
+          "answer": "Heroes of Might and Magic: Olden Era",
+          "detail": "IGN 7/10 · estimated popularity",
+          "score": 19
+        },
+        {
+          "id": "q5-67",
+          "answer": "Beast of Reincarnation",
+          "detail": "IGN 6/10 · estimated popularity",
+          "score": 17
+        },
+        {
+          "id": "q5-119",
+          "answer": "Highguard",
+          "detail": "IGN 7/10 · estimated popularity",
+          "score": 17
+        },
+        {
           "id": "q5-24",
           "answer": "Monster Hunter Stories 3: Twisted Reflection",
           "detail": "9/10 · 199,785",
           "score": 17
         },
         {
+          "id": "q5-73",
+          "answer": "Dead or Alive 6 Last Round",
+          "detail": "IGN 6/10 · estimated popularity",
+          "score": 16
+        },
+        {
+          "id": "q5-59",
+          "answer": "Aliens: Fireteam Elite 2",
+          "detail": "IGN 7/10 · estimated popularity",
+          "score": 15
+        },
+        {
           "id": "q5-25",
           "answer": "Denshattack!",
           "detail": "9/10 · 180,903",
           "score": 15
+        },
+        {
+          "id": "q5-143",
+          "answer": "Halloween: The Game",
+          "detail": "IGN review verified · score not captured · estimated popularity",
+          "score": 15
+        },
+        {
+          "id": "q5-101",
+          "answer": "Mouse: P.I. for Hire",
+          "detail": "IGN 6/10 · estimated popularity",
+          "score": 15
+        },
+        {
+          "id": "q5-105",
+          "answer": "Super Meat Boy 3D",
+          "detail": "IGN 8/10 · estimated popularity",
+          "score": 15
+        },
+        {
+          "id": "q5-65",
+          "answer": "Mortal Shell 2",
+          "detail": "IGN 8/10 · estimated popularity",
+          "score": 14
+        },
+        {
+          "id": "q5-46",
+          "answer": "Warhammer 40,000: Boltgun 2",
+          "detail": "IGN 8/10 · estimated popularity",
+          "score": 14
+        },
+        {
+          "id": "q5-92",
+          "answer": "Directive 8020",
+          "detail": "IGN 8/10 · estimated popularity",
+          "score": 13
+        },
+        {
+          "id": "q5-108",
+          "answer": "Mega Man Star Force Legacy Collection",
+          "detail": "IGN 8/10 · estimated popularity",
+          "score": 13
+        },
+        {
+          "id": "q5-100",
+          "answer": "Replaced",
+          "detail": "IGN 7/10 · estimated popularity",
+          "score": 13
+        },
+        {
+          "id": "q5-124",
+          "answer": "Scott Pilgrim EX",
+          "detail": "IGN 8/10 · estimated popularity",
+          "score": 13
+        },
+        {
+          "id": "q5-64",
+          "answer": "The Sinking City 2",
+          "detail": "IGN 8/10 · estimated popularity",
+          "score": 13
+        },
+        {
+          "id": "q5-133",
+          "answer": "The Legend of Heroes: Trails Beyond the Horizon",
+          "detail": "IGN 8/10 · estimated popularity",
+          "score": 12
         },
         {
           "id": "q5-26",
@@ -1855,9 +2299,63 @@
           "score": 11
         },
         {
-          "id": "q5-28",
-          "answer": "Marathon",
-          "detail": "9/10 · 124,850",
+          "id": "q5-116",
+          "answer": "Fatal Frame II: Crimson Butterfly Remake",
+          "detail": "IGN 8/10 · estimated popularity",
+          "score": 11
+        },
+        {
+          "id": "q5-41",
+          "answer": "Dragon Quest Monsters: The Withered World",
+          "detail": "IGN 7/10 · estimated popularity",
+          "score": 10
+        },
+        {
+          "id": "q5-82",
+          "answer": "NBA The Run",
+          "detail": "IGN 7/10 · estimated popularity",
+          "score": 9
+        },
+        {
+          "id": "q5-43",
+          "answer": "One Piece: Grand Gourmet",
+          "detail": "IGN 6/10 · estimated popularity",
+          "score": 9
+        },
+        {
+          "id": "q5-109",
+          "answer": "Screamer",
+          "detail": "IGN 8/10 · estimated popularity",
+          "score": 9
+        },
+        {
+          "id": "q5-81",
+          "answer": "The Adventures of Elliot: The Millennium Tales",
+          "detail": "IGN 8/10 · estimated popularity",
+          "score": 9
+        },
+        {
+          "id": "q5-142",
+          "answer": "Backyard Baseball (2026)",
+          "detail": "IGN 5/10 · estimated popularity",
+          "score": 8
+        },
+        {
+          "id": "q5-132",
+          "answer": "Clive Barker's Hellraiser: Revival",
+          "detail": "IGN 6/10 · estimated popularity",
+          "score": 8
+        },
+        {
+          "id": "q5-93",
+          "answer": "Dead as Disco",
+          "detail": "IGN 8/10 · estimated popularity",
+          "score": 8
+        },
+        {
+          "id": "q5-87",
+          "answer": "Battlestar Galactica: Scattered Hopes",
+          "detail": "IGN 8/10 · estimated popularity",
           "score": 7
         },
         {
@@ -1867,10 +2365,106 @@
           "score": 7
         },
         {
-          "id": "q5-30",
-          "answer": "Slay the Spire 2",
-          "detail": "9/10 · 108,115",
-          "score": 40
+          "id": "q5-72",
+          "answer": "Echoes of Aincrad",
+          "detail": "IGN 6/10 · estimated popularity",
+          "score": 7
+        },
+        {
+          "id": "q5-57",
+          "answer": "Hot Wheels Infinite Rush",
+          "detail": "IGN 6/10 · estimated popularity",
+          "score": 7
+        },
+        {
+          "id": "q5-28",
+          "answer": "Marathon",
+          "detail": "9/10 · 124,850",
+          "score": 7
+        },
+        {
+          "id": "q5-125",
+          "answer": "Styx: Blades of Greed",
+          "detail": "IGN 6/10 · estimated popularity",
+          "score": 7
+        },
+        {
+          "id": "q5-141",
+          "answer": "Teenage Mutant Ninja Turtles: Empire City",
+          "detail": "IGN 5/10 · estimated popularity",
+          "score": 7
+        },
+        {
+          "id": "q5-36",
+          "answer": "Hela: of Mice & Magic",
+          "detail": "IGN 8/10 · estimated popularity",
+          "score": 6
+        },
+        {
+          "id": "q5-127",
+          "answer": "Menace",
+          "detail": "IGN 8/10 · estimated popularity",
+          "score": 6
+        },
+        {
+          "id": "q5-80",
+          "answer": "Moss: The Forgotten Relic",
+          "detail": "IGN 8/10 · estimated popularity",
+          "score": 6
+        },
+        {
+          "id": "q5-42",
+          "answer": "Barbie Rewind",
+          "detail": "IGN 6/10 · estimated popularity",
+          "score": 5
+        },
+        {
+          "id": "q5-106",
+          "answer": "Darwin's Paradox!",
+          "detail": "IGN 7/10 · estimated popularity",
+          "score": 5
+        },
+        {
+          "id": "q5-62",
+          "answer": "Orbitals",
+          "detail": "IGN 8/10 · estimated popularity",
+          "score": 5
+        },
+        {
+          "id": "q5-40",
+          "answer": "Cronos: The New Dawn – Lazarus",
+          "detail": "IGN 7/10 · estimated popularity",
+          "score": 4
+        },
+        {
+          "id": "q5-120",
+          "answer": "Romeo is a Dead Man",
+          "detail": "IGN 7/10 · estimated popularity",
+          "score": 4
+        },
+        {
+          "id": "q5-98",
+          "answer": "Samson",
+          "detail": "IGN 4/10 · estimated popularity",
+          "score": 4
+        },
+        {
+          "id": "q5-37",
+          "answer": "Tanuki: Pon's Summer",
+          "detail": "IGN 7/10 · estimated popularity",
+          "score": 4
+        },
+        {
+          "id": "q5-84",
+          "answer": "Thick as Thieves",
+          "detail": "IGN 7/10 · estimated popularity",
+          "score": 4
+        },
+        {
+          "id": "q5-83",
+          "answer": "Bubsy 4D",
+          "detail": "IGN 7/10 · estimated popularity",
+          "score": 3
         },
         {
           "id": "q5-31",
@@ -1879,10 +2473,76 @@
           "score": 3
         },
         {
+          "id": "q5-123",
+          "answer": "Minishoot' Adventures",
+          "detail": "IGN 9/10 · estimated popularity",
+          "score": 3
+        },
+        {
+          "id": "q5-95",
+          "answer": "Tides of Tomorrow",
+          "detail": "IGN 7/10 · estimated popularity",
+          "score": 3
+        },
+        {
+          "id": "q5-50",
+          "answer": "TOEM 2",
+          "detail": "IGN 8/10 · estimated popularity",
+          "score": 3
+        },
+        {
+          "id": "q5-88",
+          "answer": "Call of the Elder Gods",
+          "detail": "IGN 8/10 · estimated popularity",
+          "score": 2
+        },
+        {
+          "id": "q5-54",
+          "answer": "End of Abyss",
+          "detail": "IGN 6/10 · estimated popularity",
+          "score": 2
+        },
+        {
           "id": "q5-32",
           "answer": "Rhythm Heaven Groove",
           "detail": "9/10 · 93,720",
           "score": 2
+        },
+        {
+          "id": "q5-34",
+          "answer": "Stage Tour",
+          "detail": "IGN 6/10 · estimated popularity",
+          "score": 2
+        },
+        {
+          "id": "q5-79",
+          "answer": "The Mound: Omen of Cthulhu",
+          "detail": "IGN 7/10 · estimated popularity",
+          "score": 2
+        },
+        {
+          "id": "q5-78",
+          "answer": "The Relic: First Guardian",
+          "detail": "IGN 4/10 · estimated popularity",
+          "score": 2
+        },
+        {
+          "id": "q5-66",
+          "answer": "Wild Blue Skies",
+          "detail": "IGN 5/10 · estimated popularity",
+          "score": 1
+        },
+        {
+          "id": "q5-112",
+          "answer": "1348: Ex Voto",
+          "detail": "IGN 4/10 · estimated popularity",
+          "score": 0
+        },
+        {
+          "id": "q5-130",
+          "answer": "Code Violet",
+          "detail": "IGN 4/10 · estimated popularity",
+          "score": 0
         },
         {
           "id": "q5-33",
@@ -1890,7 +2550,8 @@
           "detail": "9/10 · 85,007",
           "score": 0
         }
-      ]
+      ],
+      "allowCustomAnswer": true
     },
     {
       "id": "q11",

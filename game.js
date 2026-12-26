@@ -3,6 +3,7 @@ export function initialState(questions) {
   return { qid: questions[0]?.id ?? "", practiceReady:true, teams:[{id:"a",name:"Team A",total:0,active:true},{id:"b",name:"Team B",total:0,active:true},{id:"c",name:"Team C",total:0,active:true}], activeTeam:"a", phase:"intro", started:false, reveals:[], history:[], last:null, all:false, round:1, sound:false };
 }
 export function normalize(s) {return String(s).toLowerCase().normalize("NFKD").replace(/\p{Diacritic}/gu,"").replace(/[^a-z0-9]+/g," ").trim()}
+export function customAnswerId(question,text) {const normalized=normalize(text);if(!question.allowCustomAnswer||!normalized)return null;return question.answers.find(a=>normalize(a.answer)===normalized)?.id??`${question.id}-custom-${normalized.replace(/ /g,"-")}`;}
 export function validateScore(value) {return value !== null && value !== "" && Number.isInteger(Number(value)) && Number(value)>=0 && Number(value)<=100}
 export function selectedQuestion(state, questions) {return questions.find(q=>q.id===state.qid)??questions[0]}
 export function startShow(state) {return {...state,started:true,phase:"question",last:null,focus:null}}
