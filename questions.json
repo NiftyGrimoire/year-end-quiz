@@ -1339,7 +1339,7 @@
       "id": "q4",
       "title": "Winter Olympic sports and event groups",
       "prompt": "Name a sport or event group contested at the 2026 Winter Olympics. For alpine skiing, figure skating, freestyle skiing and snowboarding, name a specific event format; other sports are grouped together. Men's, women's and mixed versions count as one.",
-      "notes": "Based on the official Milano Cortina 2026 Olympic event programme. There are 32 accepted groups covering all 16 disciplines. All distances, team formats and variants in curling, bobsleigh, speed skating (long track), short track, luge, skeleton, ski jumping, cross-country skiing, biathlon, Nordic combined and ski mountaineering count under their sport. In freestyle skiing, moguls and dual moguls count together, and individual and team aerials count together. In snowboarding, individual and team snowboard cross count together. Alpine skiing and figure skating retain distinct formats, including their combined/team events. Any listed variant maps to the same group and may not be reused. Scores are editorial recognition estimates (0–90), not survey results.",
+      "notes": "Based on the official Milano Cortina 2026 Olympic event programme. There are 30 accepted groups covering all 16 disciplines. All distances, team formats and variants in curling, bobsleigh, speed skating (long track), short track, luge, skeleton, ski jumping, cross-country skiing, biathlon, Nordic combined and ski mountaineering count under their sport. In freestyle skiing, moguls and dual moguls count together, and individual and team aerials count together. In snowboarding, individual and team snowboard cross count together. Alpine skiing groups slalom, giant slalom and Super-G together; downhill and team combined remain separate. Figure skating retains distinct formats, including its team event. Any listed variant maps to the same group and may not be reused. Scores are editorial recognition estimates (0–90), not survey results.",
       "type": "open",
       "answers": [
         {
@@ -1374,8 +1374,8 @@
         },
         {
           "id": "q4-event-6",
-          "answer": "Alpine skiing — Slalom",
-          "detail": "Alpine skiing · estimated recognition weight",
+          "answer": "Alpine skiing — Slalom (all variants)",
+          "detail": "Alpine skiing · includes slalom; giant slalom; Super-G (super giant slalom)",
           "score": 76
         },
         {
@@ -1395,12 +1395,6 @@
           "answer": "Curling",
           "detail": "Curling · includes Four-person team; Doubles",
           "score": 72
-        },
-        {
-          "id": "q4-event-8",
-          "answer": "Alpine skiing — Giant slalom",
-          "detail": "Alpine skiing · estimated recognition weight",
-          "score": 70
         },
         {
           "id": "q4-event-18",
@@ -1425,12 +1419,6 @@
           "answer": "Ski jumping",
           "detail": "Ski jumping · includes Large hill individual; Normal hill individual; Four-person team; Super team",
           "score": 62
-        },
-        {
-          "id": "q4-event-13",
-          "answer": "Alpine skiing — Super-G",
-          "detail": "Alpine skiing · estimated recognition weight",
-          "score": 61
         },
         {
           "id": "q4-event-14",
