@@ -10,7 +10,7 @@ node server.mjs
 Open http://localhost:4173 in your browser. Click **Open audience view** and move that window to the projector. Fullscreen it with the on-screen button or F11. Both views must use the same browser profile and origin; they share live state via localStorage and BroadcastChannel. No internet needed.
 
 ## Play
-1. Set up teams on the opening title screen, then press **Start show** to present Question 0, “Name a color”. Demonstrate scoring with the illustrative practice weights; **Begin real quiz** removes all practice points and opens Question 1.
+1. Set up teams on the opening title screen, then press **Start show** to present Question 0, “Name a fruit”. Demonstrate scoring with the illustrative practice weights; **Begin real quiz** removes all practice points and opens Question 1.
 2. Select a question. Search the accepted answers or select a clue/tile. The audience only sees the prompt.
 3. Select a score, then reveal. Wrong answers score 100; zero is the best score.
 4. Next team clears the result but keeps used answers/totals. Undo reverses the last answer, including the total. Reveal key when the question is finished.
@@ -18,7 +18,10 @@ Open http://localhost:4173 in your browser. Click **Open audience view** and mov
 6. Reset show clears the state after confirmation. Browser refresh retains a session.
 
 ## Question bank
-`questions.json` is a snapshot of the 13 competitive questions plus the unscored practice round. Existing points are working/proxy scores, not a real survey. The interactive rounds (stable IDs q10, q11, q12) appear at live positions 4, 7, and 10 (plus q13 at position 12), with editorial or previously discussed recognition weights. The Q-number references below refer to stable question IDs, not their display positions. Hosts can override points before revealing. Picture tiles currently reference external photos; use local images only with appropriate permission.
+`questions.json` is a snapshot of the 12 competitive questions plus the unscored practice round. Existing points are working/proxy scores, not a real survey. The interactive rounds (stable IDs q10, q11, q12) appear at live positions 4, 7, and 9 (plus q13 at position 11), with editorial or previously discussed recognition weights. The Q-number references below refer to stable question IDs, not their display positions. Hosts can override points before revealing. Picture tiles currently reference external photos; use local images only with appropriate permission.
+
+### December 27 practice and question-bank revision
+- Q0: 45 culinary fruits with illustrative practice scores; named varieties count as the parent fruit. Q7 (AI language models) removed; Q13 (AI-assisted mathematics and physics) retained.
 
 ### December 24 answer-bank revision
 - Q2: 55 films with at least US$100m worldwide per The Numbers, checked December 24; logarithmic gross-based weights (0–90).

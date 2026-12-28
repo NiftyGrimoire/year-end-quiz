@@ -3,9 +3,9 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import {initialState,startShow,restoreState,applyAnswer,undo,nextTeam,publicState,changeQuestion,validateScore,customAnswerId,possibleSubmission} from "./game.js";
 const {questions}=JSON.parse(fs.readFileSync(new URL("./questions.json",import.meta.url),"utf8").replace(/^\uFEFF/,""));
-test("all 14 questions imported with unique answer IDs and valid scores",()=>{
- assert.equal(questions.length,14);
- assert.equal(questions.reduce((sum,q)=>sum+q.answers.length,0),739);
+test("all 13 questions imported with unique answer IDs and valid scores",()=>{
+ assert.equal(questions.length,13);
+ assert.equal(questions.reduce((sum,q)=>sum+q.answers.length,0),715);
  const ids=new Set();
  for(const q of questions){for(const a of q.answers){assert.ok(!ids.has(a.id));ids.add(a.id);assert.ok(a.score===null||validateScore(a.score))}}
 });
@@ -57,10 +57,15 @@ test("title screen hides questions until host starts; setup does not start the s
 test("question zero is first, and practice points never affect official totals",()=>{
  const s=startShow(initialState(questions));
  assert.equal(s.qid,"q0");
+ assert.equal(questions[0].title,"Name a fruit");
+ assert.equal(questions[0].answers.length,45);
+ assert.ok(questions[0].answers.some(a=>a.answer==="Apple"&&a.score===79));
+ assert.ok(questions[0].answers.some(a=>a.score===0));
+ assert.ok(!questions.some(q=>q.id==="q7"));
  assert.equal(publicState(s,questions[0]).question.practice,true);
- const demo=applyAnswer(s,{answerId:"q0-1",text:"Red",score:79});
+ const demo=applyAnswer(s,{answerId:"q0-1",text:"Apple",score:79});
  assert.equal(demo.teams[0].total,79);
- const demoWrong=applyAnswer(nextTeam(demo),{text:"Not a color",score:100,correct:false});
+ const demoWrong=applyAnswer(nextTeam(demo),{text:"Carrot",score:100,correct:false});
  const game=changeQuestion(demoWrong,"q1");
  assert.deepEqual(game.teams.map(t=>t.total),[0,0,0]);
  assert.equal(game.history.length,0);
@@ -68,7 +73,7 @@ test("question zero is first, and practice points never affect official totals",
  const played=applyAnswer(game,{answerId:"q1-1",text:"United States",score:90});
  const returned=changeQuestion(played,"q0");
  assert.equal(undo(returned),returned);
- const again=applyAnswer(returned,{answerId:"q0-2",text:"Blue",score:74});
+ const again=applyAnswer(returned,{answerId:"q0-2",text:"Banana",score:74});
  assert.deepEqual(changeQuestion(again,"q1").teams.map(t=>t.total),played.teams.map(t=>t.total));
 });
 
@@ -102,7 +107,7 @@ test("interactive rounds are spread out and Olympic events cover all disciplines
  assert.equal(new Set(q.answers.map(a=>a.detail.split(" · ")[0])).size,16);
  assert.equal(q.answers.filter(a=>a.answer.startsWith("Snowboarding — ")).length,6);
  assert.ok(q.answers.every(a=>Number.isInteger(a.score)&&a.score>=0&&a.score<=90));
- assert.deepEqual(questions.map((q,i)=>q.type!=="open"?i:null).filter(i=>i!==null),[4,7,10,12]);
+ assert.deepEqual(questions.map((q,i)=>q.type!=="open"?i:null).filter(i=>i!==null),[4,7,9,11]);
 });
 
 

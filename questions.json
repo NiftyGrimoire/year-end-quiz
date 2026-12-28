@@ -4,180 +4,235 @@
   "questions": [
     {
       "id": "q0",
-      "title": "Name a color",
-      "prompt": "Name a color.",
-      "notes": "Practice only. Illustrative scores (not survey results). Accept recognizable named colors not listed here and use your judgment for a demo score. Demonstrate a common answer, a rare answer, a zero and an incorrect answer. Practice points are removed when you leave this question.",
+      "title": "Name a fruit",
+      "prompt": "Name an edible culinary fruit (not a vegetable or a named variety).",
+      "notes": "Practice only. Accept fruits commonly used as fruit in cooking or eaten as fruit, including citrus and coconut; exclude culinary vegetables such as tomatoes and cucumbers. Named varieties (e.g. Granny Smith) count as the parent fruit; alternate names count as the same answer. Other genuine culinary fruits may be accepted by the host with an illustrative score. These points are not survey results. Demonstrate a common answer, a rare answer, a zero and an incorrect answer. Practice points are removed when you leave this question.",
       "type": "open",
       "practice": true,
       "answers": [
         {
           "id": "q0-1",
-          "answer": "Red",
+          "answer": "Apple",
           "score": 79
         },
         {
           "id": "q0-2",
-          "answer": "Blue",
+          "answer": "Banana",
           "score": 74
         },
         {
           "id": "q0-3",
-          "answer": "Green",
+          "answer": "Orange",
           "score": 65
         },
         {
           "id": "q0-4",
-          "answer": "Yellow",
+          "answer": "Strawberry",
           "score": 57
         },
         {
           "id": "q0-5",
-          "answer": "Black",
+          "answer": "Grape",
           "score": 48
         },
         {
           "id": "q0-6",
-          "answer": "White",
+          "answer": "Watermelon",
           "score": 42
         },
         {
           "id": "q0-7",
-          "answer": "Purple",
+          "answer": "Mango",
           "score": 36
         },
         {
           "id": "q0-8",
-          "answer": "Orange",
+          "answer": "Pineapple",
           "score": 32
         },
         {
           "id": "q0-9",
-          "answer": "Pink",
+          "answer": "Pear",
           "score": 28
         },
         {
           "id": "q0-10",
-          "answer": "Brown",
-          "score": 19
+          "answer": "Peach",
+          "score": 24
         },
         {
           "id": "q0-11",
-          "answer": "Gray / Grey",
-          "score": 16
+          "answer": "Blueberry",
+          "score": 20
         },
         {
           "id": "q0-12",
-          "answer": "Gold",
-          "score": 12
+          "answer": "Cherry",
+          "score": 18
         },
         {
           "id": "q0-13",
-          "answer": "Silver",
-          "score": 10
+          "answer": "Kiwi / Kiwifruit",
+          "score": 16
         },
         {
           "id": "q0-14",
-          "answer": "Turquoise",
-          "score": 8
+          "answer": "Raspberry",
+          "score": 14
         },
         {
           "id": "q0-15",
-          "answer": "Teal",
-          "score": 7
+          "answer": "Lemon",
+          "score": 12
         },
         {
           "id": "q0-16",
-          "answer": "Navy",
-          "score": 6
+          "answer": "Plum",
+          "score": 11
         },
         {
           "id": "q0-17",
-          "answer": "Violet",
-          "score": 5
+          "answer": "Blackberry",
+          "score": 10
         },
         {
           "id": "q0-18",
-          "answer": "Beige",
-          "score": 4
+          "answer": "Cantaloupe",
+          "score": 9
         },
         {
           "id": "q0-19",
-          "answer": "Olive",
-          "score": 4
+          "answer": "Lime",
+          "score": 8
         },
         {
           "id": "q0-20",
-          "answer": "Cyan",
-          "score": 3
+          "answer": "Grapefruit",
+          "score": 7
         },
         {
           "id": "q0-21",
-          "answer": "Lavender",
-          "score": 3
+          "answer": "Pomegranate",
+          "score": 7
         },
         {
           "id": "q0-22",
-          "answer": "Crimson",
-          "score": 3
+          "answer": "Papaya",
+          "score": 6
         },
         {
           "id": "q0-23",
-          "answer": "Magenta",
-          "score": 2
+          "answer": "Coconut",
+          "score": 6
         },
         {
           "id": "q0-24",
-          "answer": "Coral",
-          "score": 2
+          "answer": "Apricot",
+          "score": 5
         },
         {
           "id": "q0-25",
-          "answer": "Maroon",
-          "score": 1
+          "answer": "Cranberry",
+          "score": 5
         },
         {
           "id": "q0-26",
-          "answer": "Indigo",
-          "score": 1
+          "answer": "Fig",
+          "score": 4
         },
         {
           "id": "q0-27",
-          "answer": "Sage",
-          "score": 1
+          "answer": "Date",
+          "score": 4
         },
         {
           "id": "q0-28",
-          "answer": "Burgundy",
-          "score": 1
+          "answer": "Guava",
+          "score": 3
         },
         {
           "id": "q0-29",
-          "answer": "Chartreuse",
-          "score": 0
+          "answer": "Passion fruit",
+          "score": 3
         },
         {
           "id": "q0-30",
-          "answer": "Periwinkle",
-          "score": 0
+          "answer": "Dragon fruit / Pitaya",
+          "score": 3
         },
         {
           "id": "q0-31",
-          "answer": "Vermilion",
-          "score": 0
+          "answer": "Lychee",
+          "score": 2
         },
         {
           "id": "q0-32",
-          "answer": "Ochre",
-          "score": 0
+          "answer": "Persimmon",
+          "score": 2
         },
         {
           "id": "q0-33",
-          "answer": "Cerulean",
-          "score": 0
+          "answer": "Honeydew",
+          "score": 2
         },
         {
           "id": "q0-34",
-          "answer": "Mauve",
+          "answer": "Quince",
+          "score": 1
+        },
+        {
+          "id": "q0-35",
+          "answer": "Star fruit / Carambola",
+          "score": 1
+        },
+        {
+          "id": "q0-36",
+          "answer": "Durian",
+          "score": 1
+        },
+        {
+          "id": "q0-37",
+          "answer": "Jackfruit",
+          "score": 1
+        },
+        {
+          "id": "q0-38",
+          "answer": "Rambutan",
+          "score": 0
+        },
+        {
+          "id": "q0-39",
+          "answer": "Mangosteen",
+          "score": 0
+        },
+        {
+          "id": "q0-40",
+          "answer": "Longan",
+          "score": 0
+        },
+        {
+          "id": "q0-41",
+          "answer": "Cherimoya",
+          "score": 0
+        },
+        {
+          "id": "q0-42",
+          "answer": "Feijoa",
+          "score": 0
+        },
+        {
+          "id": "q0-43",
+          "answer": "Jabuticaba",
+          "score": 0
+        },
+        {
+          "id": "q0-44",
+          "answer": "Salak / Snake fruit",
+          "score": 0
+        },
+        {
+          "id": "q0-45",
+          "answer": "Loquat",
           "score": 0
         }
       ]
@@ -3743,225 +3798,6 @@
           "id": "q6-179",
           "answer": "Plannosaurus Gachi Koseibutsu-bu",
           "detail": "Summer · AniList count unavailable (provisional 0)",
-          "score": 0
-        }
-      ]
-    },
-    {
-      "id": "q7",
-      "title": "AI language models of 2026",
-      "prompt": "Name an AI language model released in 2026 that appears in the frozen December 22 ModelCap benchmark snapshot.",
-      "notes": "Category: Science / Technology. Status: 35 candidate model names; individual initial-release dates still need checking. Draft scores are editorial estimates, not crowd-sourced.",
-      "type": "open",
-      "answers": [
-        {
-          "id": "q7-1",
-          "answer": "GPT-6.3 Astra",
-          "detail": "OpenAI",
-          "score": 90
-        },
-        {
-          "id": "q7-2",
-          "answer": "GPT-6.2 Sol",
-          "detail": "OpenAI",
-          "score": 80
-        },
-        {
-          "id": "q7-3",
-          "answer": "Claude Opus 5.6",
-          "detail": "Anthropic",
-          "score": 75
-        },
-        {
-          "id": "q7-4",
-          "answer": "Gemini 4 Neon",
-          "detail": "Google",
-          "score": 70
-        },
-        {
-          "id": "q7-5",
-          "answer": "GPT-6.1 Terra",
-          "detail": "OpenAI",
-          "score": 65
-        },
-        {
-          "id": "q7-6",
-          "answer": "Claude Sonnet 5.6",
-          "detail": "Anthropic",
-          "score": 65
-        },
-        {
-          "id": "q7-7",
-          "answer": "Grok 4.7",
-          "detail": "xAI",
-          "score": 65
-        },
-        {
-          "id": "q7-8",
-          "answer": "Gemini 4 Carbon",
-          "detail": "Google",
-          "score": 55
-        },
-        {
-          "id": "q7-9",
-          "answer": "GPT-6 Luna",
-          "detail": "OpenAI",
-          "score": 50
-        },
-        {
-          "id": "q7-10",
-          "answer": "Gemini Helium",
-          "detail": "Google",
-          "score": 45
-        },
-        {
-          "id": "q7-11",
-          "answer": "Gemini 4 Hydrogen",
-          "detail": "Google",
-          "score": 40
-        },
-        {
-          "id": "q7-12",
-          "answer": "DeepSeek V4.1 Flash 1214",
-          "detail": "DeepSeek",
-          "score": 40
-        },
-        {
-          "id": "q7-13",
-          "answer": "Claude Haiku 5.5",
-          "detail": "Anthropic",
-          "score": 35
-        },
-        {
-          "id": "q7-14",
-          "answer": "Qwen4 Max",
-          "detail": "Qwen",
-          "score": 30
-        },
-        {
-          "id": "q7-15",
-          "answer": "Claude Fable 5.2",
-          "detail": "Anthropic",
-          "score": 25
-        },
-        {
-          "id": "q7-16",
-          "answer": "Mistral Large 4",
-          "detail": "Mistral AI",
-          "score": 25
-        },
-        {
-          "id": "q7-17",
-          "answer": "Kimi K3.1 Pro",
-          "detail": "Moonshot AI",
-          "score": 20
-        },
-        {
-          "id": "q7-18",
-          "answer": "Muse Wonder",
-          "detail": "Meta",
-          "score": 20
-        },
-        {
-          "id": "q7-19",
-          "answer": "MiniMax M4",
-          "detail": "MiniMax",
-          "score": 15
-        },
-        {
-          "id": "q7-20",
-          "answer": "Mistral 5 Flash",
-          "detail": "Mistral AI",
-          "score": 15
-        },
-        {
-          "id": "q7-21",
-          "answer": "Qwen4 35B A3B",
-          "detail": "Qwen",
-          "score": 10
-        },
-        {
-          "id": "q7-22",
-          "answer": "Mistral 5 Nano",
-          "detail": "Mistral AI",
-          "score": 10
-        },
-        {
-          "id": "q7-23",
-          "answer": "Muse Ember 1.1",
-          "detail": "Meta",
-          "score": 10
-        },
-        {
-          "id": "q7-24",
-          "answer": "GLM 5.3 Flash",
-          "detail": "Z.ai",
-          "score": 10
-        },
-        {
-          "id": "q7-25",
-          "answer": "ERNIE-5.5-Flash-Preview",
-          "detail": "Baidu",
-          "score": 10
-        },
-        {
-          "id": "q7-26",
-          "answer": "Muse Glimmer 1.5",
-          "detail": "Meta",
-          "score": 5
-        },
-        {
-          "id": "q7-27",
-          "answer": "MiMo-V2.6-Pro",
-          "detail": "Xiaomi",
-          "score": 5
-        },
-        {
-          "id": "q7-28",
-          "answer": "Nemotron 3.5 Super VL",
-          "detail": "NVIDIA",
-          "score": 5
-        },
-        {
-          "id": "q7-29",
-          "answer": "Command A+",
-          "detail": "Cohere",
-          "score": 5
-        },
-        {
-          "id": "q7-30",
-          "answer": "Inkling 2 Small",
-          "detail": "Thinking Machines",
-          "score": 5
-        },
-        {
-          "id": "q7-31",
-          "answer": "North Mini Code",
-          "detail": "Cohere",
-          "score": 0
-        },
-        {
-          "id": "q7-32",
-          "answer": "Inkling 2 Mini",
-          "detail": "Thinking Machines",
-          "score": 0
-        },
-        {
-          "id": "q7-33",
-          "answer": "Ling 3.2 Flash",
-          "detail": "InclusionAI",
-          "score": 0
-        },
-        {
-          "id": "q7-34",
-          "answer": "Solar Mini 4.5",
-          "detail": "Upstage",
-          "score": 0
-        },
-        {
-          "id": "q7-35",
-          "answer": "SubQ Savant 1.5",
-          "detail": "Subquadratic",
           "score": 0
         }
       ]
