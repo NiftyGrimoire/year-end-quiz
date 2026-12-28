@@ -5,7 +5,7 @@ import {initialState,startShow,restoreState,applyAnswer,undo,nextTeam,publicStat
 const {questions}=JSON.parse(fs.readFileSync(new URL("./questions.json",import.meta.url),"utf8").replace(/^\uFEFF/,""));
 test("all 13 questions imported with unique answer IDs and valid scores",()=>{
  assert.equal(questions.length,13);
- assert.equal(questions.reduce((sum,q)=>sum+q.answers.length,0),715);
+ assert.equal(questions.reduce((sum,q)=>sum+q.answers.length,0),681);
  const ids=new Set();
  for(const q of questions){for(const a of q.answers){assert.ok(!ids.has(a.id));ids.add(a.id);assert.ok(a.score===null||validateScore(a.score))}}
 });
@@ -102,11 +102,17 @@ test("expanded quiz pools, proxies and final rounds are complete",()=>{
 
 test("interactive rounds are spread out and Olympic events cover all disciplines",()=>{
  const q=questions.find(q=>q.id==="q4");
- assert.equal(q.answers.length,66);
- assert.equal(new Set(q.answers.map(a=>a.answer)).size,66);
+ assert.equal(q.answers.length,32);
+ assert.equal(new Set(q.answers.map(a=>a.answer)).size,32);
  assert.equal(new Set(q.answers.map(a=>a.detail.split(" · ")[0])).size,16);
- assert.equal(q.answers.filter(a=>a.answer.startsWith("Snowboarding — ")).length,6);
+ assert.equal(q.answers.filter(a=>a.answer.startsWith("Snowboarding — ")).length,5);
  assert.ok(q.answers.every(a=>Number.isInteger(a.score)&&a.score>=0&&a.score<=90));
+ assert.equal(q.answers.filter(a=>a.answer.startsWith("Freestyle skiing — ")).length,6);
+ assert.ok(q.answers.find(a=>a.answer==="Speed skating").detail.includes("500 m"));
+ assert.ok(q.answers.find(a=>a.answer==="Speed skating").detail.includes("10000 m"));
+ assert.ok(q.answers.find(a=>a.answer==="Snowboarding — Snowboard cross").detail.includes("Team snowboard cross"));
+ assert.ok(q.answers.find(a=>a.answer==="Freestyle skiing — Moguls").detail.includes("Dual moguls"));
+ assert.ok(q.answers.some(a=>a.score===0));
  assert.deepEqual(questions.map((q,i)=>q.type!=="open"?i:null).filter(i=>i!==null),[4,7,9,11]);
 });
 
